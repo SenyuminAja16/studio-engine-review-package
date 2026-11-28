@@ -1,0 +1,26 @@
+{
+ "video": [
+  {
+   "jenis": "asli",
+   "berkas": "~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4",
+   "sha256": "2d02874234b41b1f019741fa63690ccc15802e4e29abce2fdbb8b495ee8ca6cc",
+   "ukuran": 106981359,
+   "build_id": "P4-209fd24445",
+   "sumber_sha256": null,
+   "sumber": null,
+   "catatan": "rakitan make.py mode=penuh; provenance PASS",
+   "dibuat": "2026-11-28T10:50:09+0700"
+  },
+  {
+   "jenis": "asli",
+   "berkas": "~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4",
+   "sha256": "ed0ef1688d4884c9660b30c6f75cb424171af4c27e348df62b96de688dd8cec7",
+   "ukuran": 106981359,
+   "build_id": "P4-ac73423d85",
+   "sumber_sha256": null,
+   "sumber": null,
+   "catatan": "rakitan make.py mode=penuh; provenance PASS",
+   "dibuat": "2026-11-28T10:56:59+0700"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+[
+ {
+  "scope": "contact_sheet",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "rain streaks near camera fixed (engine: rain fades within 1.2-2.8 m of camera); sky_light 1.4 brighter; shot 2 now full camera, both characters whole, but lower half is empty road (camera sits in the road). Repair budget for shot 2 used (distance 1.3, then camera.compare -> full)",
+  "shot_ids": [
+   "shot_002"
+  ],
+  "evidence": "projects/brief_the_umbrella/output/brief_the_umbrella_cek.png",
+  "at": "2026-11-28T10:16:51"
+ },
+ {
+  "scope": "characters",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "maya's bob now side-parted (chars v21); no longer reads as a helmet",
+  "shot_ids": [
+   "shot_003",
+   "shot_004"
+  ],
+  "evidence": "projects/brief_the_umbrella/build/cek/graded_04.png",
+  "at": "2026-11-28T10:16:51"
+ }
+]

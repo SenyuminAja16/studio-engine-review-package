@@ -1,0 +1,4855 @@
+[
+ {
+  "id": "asset.generate",
+  "group": "asset",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Generate a 3D asset with AI",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "no generative 3D in the pipeline; license provenance required",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "asset.import",
+  "group": "asset",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:91",
+  "inputs": {
+   "asset_id": {
+    "type": "str",
+    "required": true,
+    "help": "Poly Haven id"
+   },
+   "kind": {
+    "type": "str",
+    "required": false,
+    "default": "model",
+    "choices": [
+     "model",
+     "tekstur"
+    ]
+   },
+   "usage": {
+    "type": "str",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Download a CC0 asset from Poly Haven (glTF/texture data only, no scripts) into assets/external and record source + license",
+  "cost": "network",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "assets/external/polyhaven/<id>/",
+   "assets/external/aset.json"
+  ],
+  "example": "python -m studio tools run asset.import --asset_id wooden_table_02",
+  "limits": "Poly Haven only (CC0). Changing aset.json changes the asset_manifest_hash -> next scene build of every project gets a new build id (conservative; frame reuse then needs fingerprint proof).",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "asset.inspect",
+  "group": "asset",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:72",
+  "inputs": {
+   "asset": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Full metadata of one asset",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run asset.inspect --asset prop.kitchen_island",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "asset.normalize",
+  "group": "asset",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Normalize scale/pivot/materials of an imported asset",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "asset.import (Poly Haven) normalizes size on import; arbitrary files not supported",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "asset.register",
+  "group": "asset",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:82",
+  "inputs": {
+   "entry": {
+    "type": "dict",
+    "required": true,
+    "help": "JSON object"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Register/replace a curated asset entry (requires id, category, source, license, version, styles)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "assets/catalog/assets.yaml"
+  ],
+  "example": "python -m studio tools run asset.register --entry '{\"id\":\"prop.x\",\"category\":\"prop\",...}'",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "asset.search",
+  "group": "asset",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:60",
+  "inputs": {
+   "query": {
+    "type": "str",
+    "required": false,
+    "help": "words that must all appear"
+   },
+   "category": {
+    "type": "str",
+    "required": false,
+    "help": "environment | prop | holdable | model | texture | character_preset"
+   },
+   "style": {
+    "type": "str",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Search the asset registry (curated + external + style capabilities)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run asset.search --query \"table anchor\"",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "audio.generate",
+  "group": "audio",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:267",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Generate narration/dialogue TTS + word timestamps (edge-tts; cached per line)",
+  "cost": "network",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/audio/<line>.mp3",
+   "build/audio/timeline.json"
+  ],
+  "example": "",
+  "limits": "edge-tts uses Microsoft Edge's online read-aloud service (unofficial client): needs internet, sends narration text to Microsoft, and commercial-use terms are NOT granted -- see docs/studio/VOICE.md",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "audio.inspect",
+  "group": "audio",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/render.py:298",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Durations of narration timeline vs mix vs plan; integrated loudness of the mix",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "audio.mix",
+  "group": "audio",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:282",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Mix narration + synthesized music + ambience + sfx -> build/audio/mix.wav",
+  "cost": "cpu_light",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/audio/mix.wav"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "audio.music_generate",
+  "group": "audio",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Generate music",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "music is synthesized procedurally from chord/melody tables (engine/audio.py, project-original); no free-form or AI music generation",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "cache.fingerprint",
+  "group": "cache",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/cache.py:56",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Compute per-frame scene fingerprints of the current build (enables safe frame reuse after later edits)",
+  "cost": "cpu_light",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/fingerprints/<build>.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 11
+ },
+ {
+  "id": "cache.reuse_frames",
+  "group": "cache",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/cache.py:77",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "dry_run": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Carry rendered frames of earlier builds over to the current build where the scene fingerprint proves they are identical; report the frames that still need rendering",
+  "cost": "cpu_light",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 2
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.check_continuity",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:142",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "180-degree rule / screen direction across cuts (wraps qc.continuity)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.check_occlusion",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:133",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Face/subject occlusion per shot (wraps qc.occlusion)",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.compare",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "rebuilds the scene per candidate (cost 1-3 min each)",
+  "implementation": "studio/tools/camera.py:225",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "candidates": {
+    "type": "str",
+    "required": false,
+    "help": "JSON list of shot overrides (production vocabulary); default: current, angle +/-25, alt framing"
+   },
+   "pct": {
+    "type": "int",
+    "required": false,
+    "default": 40
+   },
+   "samples": {
+    "type": "int",
+    "required": false,
+    "default": 12
+   },
+   "apply": {
+    "type": "int",
+    "required": false,
+    "help": "candidate index to write into production.yaml (after viewing)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Compare camera candidates for ONE shot without re-rendering the episode: each candidate is planned + built in a temp workspace (exact: solver, composition, sprite views) and its mid frame rendered",
+  "cost": "gpu_local",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/camera_compare_shotNNN.png"
+  ],
+  "example": "python -m studio tools run camera.compare --project ep1 --shot 5",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "ERROR": 1,
+   "OK": 2
+  },
+  "executed_internal_count": 1
+ },
+ {
+  "id": "camera.compose",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:50",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "camera": {
+    "type": "str",
+    "required": false
+   },
+   "subject": {
+    "type": "str",
+    "required": false
+   },
+   "toward": {
+    "type": "str",
+    "required": false
+   },
+   "angle": {
+    "type": "float",
+    "required": false
+   },
+   "distance": {
+    "type": "float",
+    "required": false
+   },
+   "height": {
+    "type": "float",
+    "required": false
+   },
+   "lens": {
+    "type": "float",
+    "required": false
+   },
+   "move": {
+    "type": "list",
+    "required": false
+   },
+   "shoulder": {
+    "type": "str",
+    "required": false,
+    "help": "over_shoulder side",
+    "choices": [
+     "left",
+     "right"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Edit a shot's framing: camera type, subject, toward (two-shot/OTS), angle, distance, height, lens, move",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run camera.compose --project ep1 --shot 4 --camera medium_closeup --angle 20",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 3
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.crane",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:87",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "direction": {
+    "type": "str",
+    "required": false,
+    "default": "up",
+    "choices": [
+     "up",
+     "down"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Crane up or down over the shot",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.dolly",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:76",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "direction": {
+    "type": "str",
+    "required": false,
+    "default": "right",
+    "choices": [
+     "left",
+     "right"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Lateral dolly while aiming at the subject",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.handheld_custom",
+  "group": "camera",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Custom handheld noise profile",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "only the built-in 'shake' move",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.inspect",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:115",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": false,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Shot list with frames, camera type, subjects, and the Blender solver/composition report",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.orbit",
+  "group": "camera",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Orbit around the subject",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "sprite characters are 2D cards: a large orbit reveals their flatness; use dolly/pan or cut between angles",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.pan_tilt",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:93",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "move": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "pan_left",
+     "pan_right",
+     "rise",
+     "push",
+     "pull",
+     "static",
+     "zoom",
+     "shake"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Pan left/right, rise, push/pull or static move for the shot",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.preview",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:151",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "frame": {
+    "type": "int",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render the mid frame (or given frame) of one shot as a graded still (local)",
+  "cost": "gpu_local",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.reframe",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:100",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "subject_height": {
+    "type": "list",
+    "required": false
+   },
+   "center_y": {
+    "type": "list",
+    "required": false
+   },
+   "head_y": {
+    "type": "list",
+    "required": false
+   },
+   "eye_y": {
+    "type": "list",
+    "required": false
+   },
+   "off": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Override composition bands for a shot (subject height fraction, centre/head/eye screen y)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.set_focus",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:70",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "fstop": {
+    "type": "float",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Set aperture (f-stop) for depth of field (focus distance follows the subject automatically)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.set_lens",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:64",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "lens": {
+    "type": "float",
+    "required": true
+   },
+   "lens_end": {
+    "type": "float",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Set focal length (mm) of a shot, or a start->end zoom",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.split_screen",
+  "group": "camera",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Split-screen / picture-in-picture",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "single camera per frame",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.suggest",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "EXPERIMENTAL",
+  "review_status_reason": "heuristic shot list from beats; never used for the pilot shot list",
+  "implementation": "studio/tools/camera.py:163",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "apply": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Suggest a coverage shot list from narration, speakers and action beats (does not apply unless --apply true)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "camera.track",
+  "group": "camera",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/camera.py:82",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Side tracking shot following a walking subject",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.create",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:20",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Generate character art + layered rigs for the project's cast (engine chars stage; cached per look spec)",
+  "cost": "cpu_light",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/chars/<name>/"
+  ],
+  "example": "python -m studio tools run character.create --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.create_from_image",
+  "group": "character",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Build a character from a reference image",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "characters are procedural (engine/chars.py); no image-to-rig pipeline",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.face_target",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:128",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "who": {
+    "type": "str",
+    "required": true
+   },
+   "start": {
+    "type": "str",
+    "required": true,
+    "help": "cue"
+   },
+   "until": {
+    "type": "str",
+    "required": false,
+    "help": "cue"
+   },
+   "target": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Turn a character's body toward a cast member, prop, [x,y] or 'camera' from a cue",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.inspect",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:68",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Normalized look spec, available presets and generated variants for a cast member",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.look_at",
+  "group": "character",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Aim head/eyes at an arbitrary world point",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "gaze targets are characters/props (character.face_target); arbitrary points not exposed",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.presets",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:84",
+  "inputs": {
+   "style": {
+    "type": "str",
+    "required": false,
+    "default": "hybrid_cartoon"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "List style character presets (international appearance archetypes)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.preview",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:32",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "expressions": {
+    "type": "list",
+    "required": false,
+    "default": "neutral,smile,talk,surprised,sad,back"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Contact sheet of each cast member (expressions + back view) without Blender",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/character_preview.png"
+  ],
+  "example": "python -m studio tools run character.preview --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.set_expression",
+  "group": "character",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:115",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "who": {
+    "type": "str",
+    "required": true
+   },
+   "start": {
+    "type": "str",
+    "required": true,
+    "help": "cue"
+   },
+   "until": {
+    "type": "str",
+    "required": false,
+    "help": "cue"
+   },
+   "expression": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "idle",
+     "smile",
+     "sad",
+     "angry",
+     "surprised",
+     "sleepy",
+     "look",
+     "point",
+     "wave"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Add an expression/gesture beat (smile, sad, angry, surprised, sleepy, look, point, wave, idle)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "character.set_pose",
+  "group": "character",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Free-form pose a character (arbitrary joint angles)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "2D sprite rig: poses are a fixed library (variants); use motion.apply with a supported action",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "crowd.populate",
+  "group": "crowd",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Background crowd",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "no crowd system; cast is explicit (<= 4 recommended)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "environment.create",
+  "group": "environment",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Create a new environment from a description",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "new sets are Python modules in engine/sets (see environment-design skill); not generated at runtime",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "environment.decorate",
+  "group": "environment",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Auto-dress a set with props",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "props are placed explicitly with scene.place",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "environment.inspect",
+  "group": "environment",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:34",
+  "inputs": {
+   "environment": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Environment details: coordinate frame, camera bounds, options, recommended staging",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run environment.inspect --environment modern_apartment",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "environment.layout",
+  "group": "environment",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rearrange a set's furniture layout",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "modern_apartment exposes named layouts via setting.options.layout; free layout editing not built",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "environment.list",
+  "group": "environment",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:19",
+  "inputs": {
+   "style": {
+    "type": "str",
+    "required": false,
+    "default": "hybrid_cartoon"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "List environments (locations) for a style with family, interior flag and status",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run environment.list",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "grade.apply",
+  "group": "grade",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:259",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "values": {
+    "type": "dict",
+    "required": true
+   },
+   "shot": {
+    "type": "int",
+    "required": false,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Set grade values globally or for one shot (saturation, contrast, brightness, vignette, orange_teal, lift_blacks, sharpen, grain)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "grade.inspect",
+  "group": "grade",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:246",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": false,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Show the final ffmpeg grading chain for a shot (base grade + per-shot auto/override)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "interaction.grip",
+  "group": "interaction",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Custom grip pose per object",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "grip points are per object type in engine/plan.py HOLDABLE",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "interaction.handover",
+  "group": "interaction",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:173",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "who": {
+    "type": "str",
+    "required": true
+   },
+   "start": {
+    "type": "str",
+    "required": true,
+    "help": "cue"
+   },
+   "until": {
+    "type": "str",
+    "required": false,
+    "help": "cue"
+   },
+   "object": {
+    "type": "str",
+    "required": true
+   },
+   "to": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Add a handover: <who> gives <object> to <to> at cue (requires the giver holds/picks it)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "interaction.inspect",
+  "group": "interaction",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:160",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Hand/prop interaction report from the last scene build (grips, residuals, handovers, seats, collisions) -- build/interaksi.json",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "interaction.reach",
+  "group": "interaction",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "IK reach to an arbitrary point",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "hands follow prop anchors only (pick/put/give)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "interaction.release",
+  "group": "interaction",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Drop/throw an object with physics",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "no rigid-body simulation; use put",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.add_light",
+  "group": "lighting",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Add a practical light",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "practicals come with props (floor_lamp, pendant) and sets",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.apply_preset",
+  "group": "lighting",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:228",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "preset": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "morning_clear",
+     "day_clear",
+     "day_overcast",
+     "golden_hour",
+     "night_clear",
+     "night_rain",
+     "indoor_warm",
+     "indoor_cool"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Force a lighting preset for the project",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.compare",
+  "group": "lighting",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render the same shot under several lighting presets",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "same mechanism as camera.compare; not wired yet (use lighting.apply_preset + camera.preview per preset)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.inspect",
+  "group": "lighting",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:204",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Resolved lighting for a project (preset, time, weather, interior)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.list",
+  "group": "lighting",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:196",
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Lighting presets (style names -> engine presets) and the automatic choice per time/weather",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run lighting.list",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.set_time",
+  "group": "lighting",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:234",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "time": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "morning",
+     "day",
+     "noon",
+     "afternoon",
+     "golden_hour",
+     "sunset",
+     "dusk",
+     "evening",
+     "night"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Set time of day",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "lighting.set_weather",
+  "group": "lighting",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:240",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "weather": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "clear",
+     "sunny",
+     "overcast",
+     "cloudy",
+     "rain",
+     "rainy",
+     "after_rain",
+     "wet",
+     "fog",
+     "foggy"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Set weather",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "material.assign",
+  "group": "material",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Assign a material to an object",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "props take 'color'; full material assignment not exposed",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "material.create",
+  "group": "material",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Create a material",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "materials are code (engine/bl_utils.mat); no material tool",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "material.inspect",
+  "group": "material",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Inspect materials of the scene",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "use Blender on build/scene.blend",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "motion.apply",
+  "group": "motion",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:136",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "action": {
+    "type": "dict",
+    "required": true,
+    "help": "production action, e.g. {\"who\":\"sam\",\"do\":\"walk\",\"from\":\"n2\",\"to\":[0,2]}"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Add any supported action (validated against the style capability catalog)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "ERROR": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "motion.blend",
+  "group": "motion",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Blend/crossfade two actions",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "sprite variants switch on frames; no pose interpolation",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "motion.inspect",
+  "group": "motion",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/character.py:146",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Resolved per-character timeline from build/plan.json (rig actions, walks, expression events)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "motion.lip_sync_phonemes",
+  "group": "motion",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Phoneme-accurate mouth shapes",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "mouths open/close on TTS word timestamps; no phoneme visemes (perceptual lip-sync is NOT_TESTED)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "motion.retime",
+  "group": "motion",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Retime an action curve (ease, hold, speed)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "actions are timed by cues (from/to); per-action easing curves are not exposed",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "pipeline.resume",
+  "group": "pipeline",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/pipeline.py:124",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "until": {
+    "type": "str",
+    "required": false,
+    "default": "contact",
+    "choices": [
+     "validate",
+     "voice",
+     "characters",
+     "plan",
+     "scene",
+     "contact",
+     "audio",
+     "subtitles",
+     "render",
+     "video",
+     "qc"
+    ]
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Continue from the first missing artifact (uses caches; renders only missing frames)",
+  "cost": "cpu_heavy",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio resume ep1 --until video",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "pipeline.run",
+  "group": "pipeline",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/pipeline.py:45",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "stages": {
+    "type": "list",
+    "required": false,
+    "help": "comma list or preset: plan | preview | render"
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": true,
+    "help": "render stage on Colab (project policy)"
+   },
+   "fingerprint": {
+    "type": "bool",
+    "required": false,
+    "default": true,
+    "help": "compute per-frame fingerprints after scene build"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Run production stages in order (validate, voice, characters, plan, scene, contact, audio, subtitles, render, video, qc). Stops at the first error, BLOCKER finding or budget block.",
+  "cost": "cpu_heavy",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio preview ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "ERROR": 2,
+   "OK": 3
+  },
+  "executed_internal_count": 12
+ },
+ {
+  "id": "project.archive",
+  "group": "project",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Archive a finished project (build caches pruned, deliveries kept)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "manual for now: delete projects/<id>/build after export; deliveries/ is the archive",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "project.create",
+  "group": "project",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/project.py:11",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "new project id (lowercase, digits, _ -)"
+   },
+   "style": {
+    "type": "str",
+    "required": false,
+    "default": "hybrid_cartoon",
+    "help": "style pack id"
+   },
+   "title": {
+    "type": "str",
+    "required": false,
+    "help": "working title"
+   },
+   "locale": {
+    "type": "str",
+    "required": false,
+    "default": "en-US",
+    "help": "language locale"
+   },
+   "mode": {
+    "type": "str",
+    "required": false,
+    "default": "standard",
+    "choices": [
+     "draft",
+     "preview",
+     "standard",
+     "high_quality"
+    ]
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Create an independent episode workspace (project.yaml + production.yaml template)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "projects/<id>/project.yaml",
+   "projects/<id>/production.yaml"
+  ],
+  "example": "python -m studio project create episode_0001 --style hybrid_cartoon",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": true,
+  "executed_direct_cli": {
+   "OK": 2
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "project.inspect",
+  "group": "project",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/project.py:36",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Show project metadata, style, budget and file layout",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run project.inspect --project episode_0001",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "project.list",
+  "group": "project",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/project.py:30",
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "List studio projects",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run project.list",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "project.publish",
+  "group": "project",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Upload a delivery to a platform",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "publishing to external platforms needs explicit authorization per upload; the studio never publishes",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "project.status",
+  "group": "project",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/project.py:45",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Pipeline progress (which artifacts exist), build id, budget usage",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio project status episode_0001",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 4
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.aesthetic_score",
+  "group": "qc",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Automatic aesthetic scoring",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "no validated metric; use qc.review with a human/AI look",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.alpha_outline",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:377",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Heuristic speckle/dither artifacts on ink outlines; missing-texture magenta",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.assets",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/qc.py:459",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Assets used by the project exist and carry source + license records",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.audio",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:388",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Video vs audio vs plan duration (+ mix loudness via audio.inspect)",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.black_crush",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:367",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Shadow detail lost by grading (raw vs graded)",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.blink",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:124",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Plan-level performance: mouth events per dialogue line, blinks during long open-eye emotions",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.body_intersection",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:113",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "3D objects penetrating a character's sprite silhouette (candidate clipping)",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.camera_clipping",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:224",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Camera inside geometry / geometry closer than the near clip at sampled frames of every shot",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_camera_clip.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.collision",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:174",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Held props vs world collision proxies + handover path clearance (from the scene build report)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.config",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/catalog.py:74",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Level-1 QC: configuration validity (alias of story.validate)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.contact",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:118",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Contacts: cup/spoon to mouth, gaze at target while eating/cooking, surface contact on pick/put",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.continuity",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "PARTIALLY_IMPLEMENTED",
+  "review_status_reason": "180-degree line between a shot's two named subjects + held-prop jumps; no eyeline/costume/lighting continuity",
+  "implementation": "studio/tools/qc.py:277",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Cut continuity: 180-degree line between the two subjects across consecutive shots, and held-prop jumps at camera cuts (presentation shift)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.flicker",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:393",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "source": {
+    "type": "str",
+    "required": false,
+    "default": "auto",
+    "choices": [
+     "auto",
+     "frames",
+     "video"
+    ]
+   },
+   "start": {
+    "type": "int",
+    "required": false
+   },
+   "end": {
+    "type": "int",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Temporal light flicker inside shots (2nd derivative of luma, global + tiles), from rendered frames or the final video",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_flicker.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.foot_sliding",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "PARTIALLY_IMPLEMENTED",
+  "review_status_reason": "plan-level heuristic (translation without walk cycle), not measured on rendered feet",
+  "implementation": "studio/tools/qc.py:244",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "threshold_m": {
+    "type": "float",
+    "required": false,
+    "default": 0.05
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Characters translating while not in a walk cycle (sliding) or walking in place -- from plan.json",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.frames",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:362",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rendered frame completeness/readability/size + duplicated consecutive frames",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.framing",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "PARTIALLY_IMPLEMENTED",
+  "review_status_reason": "vertical composition bands only; no horizontal/head-room-at-edge check (removed after false positives)",
+  "implementation": "studio/tools/qc.py:206",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Composition bands per shot type (occupancy, headroom, eye line) + action visibility in framing shots",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/validasi_kamera.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 2
+  },
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.grip",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:100",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Held-object grip checks: floating, grip point in hand, hidden arm, orientation, handovers, utensil in wok",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "python -m studio tools run qc.grip --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 18
+ },
+ {
+  "id": "qc.highlights",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:372",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Highlight clipping fraction",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.lip_sync",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "PARTIALLY_IMPLEMENTED",
+  "review_status_reason": "timing/onset alignment only; perceptual lip-sync always NOT_TESTED",
+  "implementation": "studio/tools/qc.py:382",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "str",
+    "required": false,
+    "help": "frame range a-b of build/frames_penuh (default all)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Dialogue timing: animation word events vs TTS timestamps and audio onsets. Perceptual lip-sync stays NOT_TESTED (needs a human/visual review)",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.lip_sync_perceptual",
+  "group": "qc",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Perceptual lip-sync scoring",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "needs a visual model/human; the studio reports NOT_TESTED, never PASS",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.occlusion",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:130",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Subject faces hidden by objects/characters/effects (ray cast + sprite alpha) and face-away checks",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.provenance",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/qc.py:430",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Frame provenance: every frame from the current build, chunk metadata + checksums intact",
+  "cost": "cpu_light",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 2
+  },
+  "executed_internal_count": 2
+ },
+ {
+  "id": "qc.report",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/qc.py:490",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "levels": {
+    "type": "list",
+    "required": false,
+    "default": "1,2,4,5"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 2,
+    "help": "frame step for Blender validators"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Run the QC levels whose inputs exist and write an aggregated report (JSON + Markdown) with findings per shot",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "studio/qc/report_<build>.json",
+   "studio/qc/report_<build>.md"
+  ],
+  "example": "python -m studio qc ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 5
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.review",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/qc.py:562",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "scope": {
+    "type": "str",
+    "required": true,
+    "help": "e.g. contact_sheet, shot_004, clip_100_220"
+   },
+   "status": {
+    "type": "str",
+    "required": true,
+    "choices": [
+     "PASS",
+     "WARN",
+     "FAIL"
+    ]
+   },
+   "severity": {
+    "type": "str",
+    "required": false,
+    "default": "INFO",
+    "choices": [
+     "BLOCKER",
+     "MAJOR",
+     "MINOR",
+     "INFO"
+    ]
+   },
+   "note": {
+    "type": "str",
+    "required": true
+   },
+   "shots": {
+    "type": "list",
+    "required": false
+   },
+   "evidence": {
+    "type": "str",
+    "required": false,
+    "help": "artifact path that was inspected"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Record a perceptual review verdict (from looking at stills/clips) so it enters qc.report",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 14
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "qc.seating",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:107",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "step": {
+    "type": "int",
+    "required": false,
+    "default": 1,
+    "help": "frame step (1 = all frames; temporal checks need 1)"
+   },
+   "refresh": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Seated characters: hips on the world seat surface (screen-measured), stool not cutting the sprite",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/studio_validasi.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "qc.z_fighting",
+  "group": "qc",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/qc.py:180",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "min_area": {
+    "type": "float",
+    "required": false,
+    "default": 0.004,
+    "help": "m^2 reported as MAJOR above this"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Coplanar overlapping faces of different visible meshes (z-fighting candidates) -- Blender scan",
+  "cost": "cpu_heavy",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/sebidang.json"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.animatic",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:238",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Low-res whole-episode preview video (540x960, 12 samples) for motion & timing",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/<id>_pratinjau.mp4"
+  ],
+  "example": "",
+  "limits": "renders every frame at 50% -- still a full-length render job; prefer render.clip on the risky span",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.cancel",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:225",
+  "inputs": {
+   "session": {
+    "type": "str",
+    "required": false,
+    "help": "COLAB_SESSION name (default: main session)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Stop the Colab VM(s) used for rendering (prevents idle compute-unit burn)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run render.cancel",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "ERROR": 1,
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.clip",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:161",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "start": {
+    "type": "int",
+    "required": true
+   },
+   "end": {
+    "type": "int",
+    "required": true
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render a frame range and assemble a graded clip with audio+subtitles (motion/timing check)",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/<id>_klip_A_B.mp4"
+  ],
+  "example": "python -m studio tools run render.clip --project ep1 --start 100 --end 220 --colab true",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.contact_sheet",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:78",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "pct": {
+    "type": "int",
+    "required": false
+   },
+   "samples": {
+    "type": "int",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "One graded still per shot (mid frame) + labelled sheet; cheapest visual preview",
+  "cost": "gpu_local",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/<id>_cek.png",
+   "build/cek/graded_NN.png"
+  ],
+  "example": "python -m studio tools run render.contact_sheet --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 9
+ },
+ {
+  "id": "render.cycles",
+  "group": "render",
+  "registry_status": "unsupported",
+  "review_status": "NOT_SUPPORTED",
+  "review_status_reason": "registered as unsupported",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render with Cycles",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "the studio backend is Eevee only (style manifest)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.distributed",
+  "group": "render",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render across several machines",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "the engine can split a range between 2 Colab sessions (scripts/colab); not exposed as a tool",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.estimate",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/render.py:32",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "int",
+    "required": false,
+    "help": "frame count (default: whole plan)"
+   },
+   "location": {
+    "type": "str",
+    "required": false,
+    "default": "colab_G4",
+    "help": "colab_G4|colab_A100|colab_L4|colab_T4|local"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Estimate render time/cost for frames or the whole episode from measured throughput",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run render.estimate --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 2
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.final",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:183",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render all missing/stale frames of the episode (resumable; cached frames of the same build are kept). Counts against max_full_renders.",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/frames_penuh/"
+  ],
+  "example": "python -m studio render ep1 --colab",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 1
+ },
+ {
+  "id": "render.resume",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:203",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Resume an interrupted render: renders only frames missing for the current build id",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.shot",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:142",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shots": {
+    "type": "list",
+    "required": true
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   },
+   "force": {
+    "type": "bool",
+    "required": false,
+    "default": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render (or force re-render) all frames of one or more shots",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/frames_penuh/f_XXXX.png"
+  ],
+  "example": "python -m studio tools run render.shot --project ep1 --shots 4 --colab true",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "render.still",
+  "group": "render",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:49",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "frames": {
+    "type": "list",
+    "required": true,
+    "help": "comma list"
+   },
+   "pct": {
+    "type": "int",
+    "required": false,
+    "help": "resolution percent (default from mode)"
+   },
+   "samples": {
+    "type": "int",
+    "required": false,
+    "help": "Eevee samples (default from mode)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Render graded full-res stills of specific frames locally (Eevee) -> output/still/",
+  "cost": "gpu_local",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/still/f_XXXX.png"
+  ],
+  "example": "python -m studio tools run render.still --project ep1 --frames 120,300",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 2
+ },
+ {
+  "id": "repair.blocking",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:97",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   },
+   "dx": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "dy": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "check": {
+    "type": "str",
+    "required": false,
+    "default": "blocking"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Move a cast member's start position by a delta (counts as a repair attempt)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.camera",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:70",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shot": {
+    "type": "int",
+    "required": true,
+    "help": "shot number (1-based, as in plan.json / contact sheet)"
+   },
+   "check": {
+    "type": "str",
+    "required": false,
+    "default": "camera"
+   },
+   "angle": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "distance": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "height": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "lens": {
+    "type": "float",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Nudge one shot's camera (angle/distance/height/lens deltas) -- counts as a repair attempt",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 3
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.interaction",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:138",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "action": {
+    "type": "int",
+    "required": true,
+    "help": "index in actions (0-based)"
+   },
+   "hand": {
+    "type": "str",
+    "required": false,
+    "choices": [
+     "left",
+     "right"
+    ]
+   },
+   "at": {
+    "type": "str",
+    "required": false
+   },
+   "check": {
+    "type": "str",
+    "required": false,
+    "default": "grip"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Change the hand used by an action or its target anchor (counts as a repair attempt)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.lighting",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:116",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "preset": {
+    "type": "str",
+    "required": false
+   },
+   "fill_light": {
+    "type": "float",
+    "required": false
+   },
+   "check": {
+    "type": "str",
+    "required": false,
+    "default": "lighting"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Switch the lighting preset or scale the camera fill light (counts as a repair attempt)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.preview",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:158",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "shots": {
+    "type": "list",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rebuild plan+scene after a repair and render a still of each affected shot (local)",
+  "cost": "gpu_local",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.rerender_affected",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "EXPERIMENTAL",
+  "review_status_reason": "never executed end to end; its parts (scene rebuild, cache.reuse_frames, render) were run separately",
+  "implementation": "studio/tools/repair.py:192",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "colab": {
+    "type": "bool",
+    "required": false,
+    "default": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rebuild the scene, reuse every cached frame whose per-frame scene fingerprint is unchanged, and render only the frames that changed",
+  "cost": "gpu_remote",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.rollback",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/repair.py:173",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "snapshot": {
+    "type": "str",
+    "required": false,
+    "help": "snapshot folder name"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Restore production/story/project files from a snapshot (default: the latest)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "repair.suggest",
+  "group": "repair",
+  "registry_status": "implemented",
+  "review_status": "PARTIALLY_IMPLEMENTED",
+  "review_status_reason": "static recipe table keyed by check id; no ranking or cost estimate",
+  "implementation": "studio/tools/repair.py:39",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Suggest scoped repairs for the latest QC report (does not change anything)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run repair.suggest --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "research.collect",
+  "group": "research",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Collect sources for factual content",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "use the research-and-script skill: sources are recorded by hand in sources.yaml and checked by story.validate",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "scene.check_collision",
+  "group": "scene",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/environment.py:187",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "World-collision audit from the last scene build (props vs world proxies, handovers) -- reads build/interaksi.json written by the Blender build",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run scene.check_collision --project ep1",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "scene.move",
+  "group": "scene",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:153",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   },
+   "x": {
+    "type": "float",
+    "required": true
+   },
+   "y": {
+    "type": "float",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Move a named prop or cast member to [x, y]",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run scene.move --project ep1 --name counter --x 0.5 --y 2.8",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "scene.place",
+  "group": "scene",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:133",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "type": {
+    "type": "str",
+    "required": true
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   },
+   "x": {
+    "type": "float",
+    "required": true
+   },
+   "y": {
+    "type": "float",
+    "required": true
+   },
+   "rotation": {
+    "type": "float",
+    "required": false,
+    "default": 0.0
+   },
+   "color": {
+    "type": "str",
+    "required": false
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Add a named prop to the project's setting",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run scene.place --project ep1 --type chair --name chair2 --x 1 --y 2",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "scene.remove",
+  "group": "scene",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:177",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Remove a named prop",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "scene.rotate",
+  "group": "scene",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/environment.py:167",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "name": {
+    "type": "str",
+    "required": true
+   },
+   "rotation": {
+    "type": "float",
+    "required": true
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rotate a named prop (degrees)",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "story.compile",
+  "group": "story",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/story.py:20",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Compile production.yaml (English, studio.production/1) into the engine story.yaml",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "projects/<id>/story.yaml"
+  ],
+  "example": "python -m studio tools run story.compile --project episode_0001",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "story.validate",
+  "group": "story",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/story.py:174",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Level-1 configuration QC: schema, style capabilities, references, cues, sources, voice, duration; plus an engine dry-run plan when the narration timeline exists",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run story.validate --project episode_0001",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": true,
+  "executed_direct_cli": {
+   "OK": 4
+  },
+  "executed_internal_count": 9
+ },
+ {
+  "id": "style.inspect",
+  "group": "style",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/project.py:69",
+  "inputs": {
+   "style": {
+    "type": "str",
+    "required": true,
+    "help": "style id"
+   },
+   "section": {
+    "type": "str",
+    "required": false,
+    "help": "only this capabilities section (actions, cameras, objects, props, locations, character, compositions, lighting, audio)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Show a style's manifest and capability catalog (actions, cameras, props, locations, ...)",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio styles inspect hybrid_cartoon --section actions",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": true,
+  "executed_direct_cli": {
+   "NOT_SUPPORTED": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "style.list",
+  "group": "style",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/project.py:62",
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "List style packs and their availability",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio styles list",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": true,
+  "executed_direct_cli": {
+   "OK": 1
+  },
+  "executed_internal_count": 0
+ },
+ {
+  "id": "subtitle.generate",
+  "group": "subtitle",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:322",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Word-highlight subtitles (ASS) from the narration timeline",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "build/captions.ass"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "timeline.inspect",
+  "group": "timeline",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/story.py:266",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Narration timeline: line/word timestamps (ms) and frames",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run timeline.inspect --project episode_0001",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "timeline.resolve_cue",
+  "group": "timeline",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/story.py:278",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   },
+   "cue": {
+    "type": "str",
+    "required": true,
+    "help": "cue expression"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Resolve a cue (n2, n2:word, n2:word.end+0.2, end) to seconds and frame",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "python -m studio tools run timeline.resolve_cue --project episode_0001 --cue n2:coffee",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": true,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "vfx.particles",
+  "group": "vfx",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Rain/snow/dust particles",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "rain exists via weather: rain; snow/custom particles not built",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "video.assemble",
+  "group": "video",
+  "registry_status": "implemented",
+  "review_status": "WRAPPER_EXISTING",
+  "review_status_reason": "delegates to legacy engine / Phase scripts",
+  "implementation": "studio/tools/render.py:331",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Assemble graded frames + audio + subtitles into the final MP4 (provenance-checked)",
+  "cost": "cpu_heavy",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "output/<id>.mp4"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 2
+ },
+ {
+  "id": "video.export",
+  "group": "video",
+  "registry_status": "implemented",
+  "review_status": "FULLY_IMPLEMENTED",
+  "review_status_reason": "native studio implementation",
+  "implementation": "studio/tools/render.py:341",
+  "inputs": {
+   "project": {
+    "type": "str",
+    "required": true,
+    "help": "project id (projects/<id>) or legacy story path (stories/<name>)"
+   }
+  },
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Copy the delivered MP4 + checksum + provenance summary into projects/<id>/deliveries/",
+  "cost": "free",
+  "mutates": true,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [
+   "deliveries/<id>_<build>.mp4"
+  ],
+  "example": "",
+  "limits": "",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "video.localize",
+  "group": "video",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Re-voice/caption for another locale",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "change locale/voices in project.yaml/production.yaml and re-run voice/audio/subtitles (frames reusable only if timing is unchanged)",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ },
+ {
+  "id": "video.thumbnail",
+  "group": "video",
+  "registry_status": "deferred",
+  "review_status": "PLACEHOLDER",
+  "review_status_reason": "registered as deferred (no implementation)",
+  "implementation": null,
+  "inputs": {},
+  "output": "ToolResult JSON (tool_id, status, qc_status, findings, artifacts, metrics, resource_usage, ...)",
+  "purpose": "Make a thumbnail",
+  "cost": "free",
+  "mutates": false,
+  "styles": [
+   "*"
+  ],
+  "dependencies": null,
+  "artifacts": [],
+  "example": "",
+  "limits": "use render.still on a chosen frame",
+  "error_handling": "registry.run(): argument validation -> ERROR; exception -> ERROR with message; placeholders -> NOT_SUPPORTED",
+  "unit_tested_by_name": false,
+  "executed_direct_cli": {},
+  "executed_internal_count": 0
+ }
+]

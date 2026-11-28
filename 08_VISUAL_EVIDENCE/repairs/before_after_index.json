@@ -1,0 +1,47 @@
+[
+ {
+  "file": "repairs/before_after_face_cut_shots6-7.jpg",
+  "title": "Repair: Priya's face cut by frame edge in MCU shots 6-7 (repair.camera distance x1.25)",
+  "sources": [
+   "2026-11-28T0227_pilot_spare_cup_cek_4dee4647.jpeg",
+   "2026-11-28T0230_pilot_spare_cup_cek_37420990.jpeg"
+  ],
+  "sha256": "ad26c8d26ad611bbbed279f037cde87942cbeda39621fcc3ca4e570059e9545d",
+  "bytes": 484104,
+  "note": "composed from images viewed during the session; build mapping by time, see 08 README"
+ },
+ {
+  "file": "repairs/before_after_180_line_shot5.jpg",
+  "title": "Repair: 180-degree line shots 4->5 (attempt 2 OTS via camera.compose -> attempt 3 shoulder: left)",
+  "sources": [
+   "2026-11-28T0232_pilot_spare_cup_cek_26d0c317.jpeg",
+   "2026-11-28T0254_pilot_spare_cup_cek_461e1433.jpeg"
+  ],
+  "sha256": "02ce1d7b590b804f926d18fc5d22aed5d0be392fd0b4dfe2e06e61c73119b601",
+  "bytes": 468300,
+  "note": "composed from images viewed during the session; build mapping by time, see 08 README"
+ },
+ {
+  "file": "repairs/before_after_rim_light_pilot.jpg",
+  "title": "Engine fix: rim light only on inked edges (sleeve blotches)",
+  "sources": [
+   "2026-11-28T0254_pilot_spare_cup_cek_461e1433.jpeg",
+   "2026-11-28T0310_pilot_spare_cup_cek_5c9048ca.jpeg"
+  ],
+  "sha256": "15c5d5533cf4d4c5b055606c4af07ea8f152a8a3f3ca67734cf754bf629268a6",
+  "bytes": 444514,
+  "note": "composed from images viewed during the session; build mapping by time, see 08 README"
+ },
+ {
+  "file": "repairs/before_after_brief_rain_bob.jpg",
+  "title": "Brief: rain fade near camera + bob side part (engine) + sky_light/rain_density + shot 2 camera (project)",
+  "sources": [
+   "2026-11-28T0254_brief_the_umbrella_cek_f6b1a160.jpeg",
+   "2026-11-28T0310_brief_the_umbrella_cek_755b7c1c.jpeg",
+   "2026-11-28T0316_brief_the_umbrella_cek_c04c737b.jpeg"
+  ],
+  "sha256": "0fbbe5a8d4cfdcc4401d0fd23a429c2d8eaf1639258b93de75717d63c4596fb2",
+  "bytes": 585196,
+  "note": "composed from images viewed during the session; build mapping by time, see 08 README"
+ }
+]

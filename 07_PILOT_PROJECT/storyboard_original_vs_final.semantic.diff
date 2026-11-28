@@ -1,0 +1,30 @@
+# semantic diff (both files normalized with yaml.safe_dump): ORIGINAL first plan (snapshot before repair 1) -> FINAL
+--- original_first_plan
++++ final
+@@ -1,4 +1,4 @@
+ actions:
+-- at: island.meja1
++- at: island.meja2
+   do: pick
+   from: n2:spare
+@@ -102,13 +102,16 @@
+   subject: priya
+   toward: sam
+-- angle: 15
+-  camera: medium
++- angle: 0.0
++  camera: over_shoulder
++  shoulder: left
+   start: n5
+-  subject: priya
+-  toward: sam
++  subject: sam
++  toward: priya
+ - camera: medium_closeup
++  distance: 1.25
+   start: n5:nerves
+   subject: priya
+ - camera: medium_closeup
++  distance: 1.25
+   start: n6
+   subject: priya

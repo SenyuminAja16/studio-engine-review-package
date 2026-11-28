@@ -1,0 +1,28 @@
+[
+ {
+  "scope": "shot_005",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "shoulder: left (3rd attempt, approved by user): sam stays screen-left in 4 and 5; qc.continuity PASS. Minor: kitchen island fills the lower foreground",
+  "shot_ids": [
+   "shot_004",
+   "shot_005"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T09:55:19"
+ },
+ {
+  "scope": "arms",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "light camouflage-like blotches on sleeves persist with window sun OFF: cause is the engine rim-light shader (bl_utils._rim_nodes, 44 px offset sampling crosses thin arm outlines), not the sun",
+  "shot_ids": [
+   "shot_002",
+   "shot_004",
+   "shot_006",
+   "shot_007"
+  ],
+  "evidence": "projects/pilot_spare_cup/build/cek/graded_02.png",
+  "at": "2026-11-28T09:55:20"
+ }
+]

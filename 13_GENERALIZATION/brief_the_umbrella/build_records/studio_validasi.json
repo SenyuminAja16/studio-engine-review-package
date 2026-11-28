@@ -1,0 +1,142 @@
+{
+ "frame": [
+  1,
+  581,
+  2
+ ],
+ "ringkasan": {
+  "wajah_terhalang_shot2": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 9
+  },
+  "wajah_terhalang_shot3": {
+   "min": 0.0,
+   "maks": 0.2222,
+   "rata2": 0.0185,
+   "n": 12
+  },
+  "wajah_terhalang_shot6": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 4
+  }
+ },
+ "jumlah_pelanggaran": {
+  "wajah_terhalang": 1
+ },
+ "pelanggaran": {
+  "wajah_terhalang": [
+   [
+    275,
+    3,
+    "maya",
+    0.22,
+    [
+     "tetes_hujan"
+    ]
+   ]
+  ]
+ },
+ "lompatan_benda_di_potongan_kamera_m": {},
+ "ik_meleset": 0,
+ "status": {
+  "lapisan:lapisan+lapisan_belakang": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "geometri",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "melayang:melayang": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "layar",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "genggam:genggam_meleset+telapak_genggam_tersembunyi": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "layar",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "lapisan:lengan_tersembunyi_saat_memegang": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "layar",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "sutil:sutil_di_luar_wajan": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "geometri",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "dudukan:pantat_tidak_di_dudukan+dingklik_memotong_tokoh": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "geometri",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "tembus:tembus_tubuh": {
+   "status": "PASS",
+   "kategori": "geometri",
+   "pelanggaran": 0,
+   "sampel": 2
+  },
+  "wajah:wajah_terhalang": {
+   "status": "WARN",
+   "kategori": "layar",
+   "pelanggaran": 1,
+   "sampel": 25
+  },
+  "pandang:pandang_ke_kamera_saat_masak": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "performa",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "efek_wajah:efek_menutupi_wajah": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 58
+  },
+  "temporal:lompatan_benda": {
+   "status": "NOT_TESTED",
+   "kategori": "temporal",
+   "alasan": "butuh frame berurutan (langkah 1)"
+  },
+  "rencana_mulut:dialog_tanpa_gerak_mulut": {
+   "status": "PASS",
+   "kategori": "rencana",
+   "pelanggaran": 0,
+   "sampel": 2
+  },
+  "kedip:emosi_tanpa_kedip": {
+   "status": "PASS",
+   "kategori": "rencana",
+   "pelanggaran": 0,
+   "sampel": 1
+  },
+  "render_crush": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  },
+  "render_alpha": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  },
+  "audio_sinkron": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  }
+ },
+ "status_ringkas": {
+  "PASS": 4,
+  "WARN": 1,
+  "FAIL": 0,
+  "NOT_TESTED": 4,
+  "NOT_APPLICABLE": 7
+ },
+ "efek_jaga_wajah_build": null,
+ "build_id": "P4-b398d0ee63",
+ "catatan": "PASS validator bukan bukti visual: lihat still diagnostik dengan build_id yang sama."
+}

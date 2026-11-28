@@ -1,0 +1,139 @@
+asset.generate                   unsupported  free          Generate a 3D asset with AI
+asset.import                     implemented  network    M  Download a CC0 asset from Poly Haven (glTF/texture data only, no scripts) into assets/exte
+asset.inspect                    implemented  free          Full metadata of one asset
+asset.normalize                  deferred     free          Normalize scale/pivot/materials of an imported asset
+asset.register                   implemented  free       M  Register/replace a curated asset entry (requires id, category, source, license, version, s
+asset.search                     implemented  free          Search the asset registry (curated + external + style capabilities)
+audio.generate                   implemented  network    M  Generate narration/dialogue TTS + word timestamps (edge-tts; cached per line)
+audio.inspect                    implemented  cpu_light     Durations of narration timeline vs mix vs plan; integrated loudness of the mix
+audio.mix                        implemented  cpu_light  M  Mix narration + synthesized music + ambience + sfx -> build/audio/mix.wav
+audio.music_generate             unsupported  free          Generate music
+cache.fingerprint                implemented  cpu_light  M  Compute per-frame scene fingerprints of the current build (enables safe frame reuse after 
+cache.reuse_frames               implemented  cpu_light  M  Carry rendered frames of earlier builds over to the current build where the scene fingerpr
+camera.check_continuity          implemented  free          180-degree rule / screen direction across cuts (wraps qc.continuity)
+camera.check_occlusion           implemented  cpu_heavy     Face/subject occlusion per shot (wraps qc.occlusion)
+camera.compare                   implemented  gpu_local     Compare camera candidates for ONE shot without re-rendering the episode: each candidate is
+camera.compose                   implemented  free       M  Edit a shot's framing: camera type, subject, toward (two-shot/OTS), angle, distance, heigh
+camera.crane                     implemented  free       M  Crane up or down over the shot
+camera.dolly                     implemented  free       M  Lateral dolly while aiming at the subject
+camera.handheld_custom           deferred     free          Custom handheld noise profile
+camera.inspect                   implemented  free          Shot list with frames, camera type, subjects, and the Blender solver/composition report
+camera.orbit                     unsupported  free          Orbit around the subject
+camera.pan_tilt                  implemented  free       M  Pan left/right, rise, push/pull or static move for the shot
+camera.preview                   implemented  gpu_local  M  Render the mid frame (or given frame) of one shot as a graded still (local)
+camera.reframe                   implemented  free       M  Override composition bands for a shot (subject height fraction, centre/head/eye screen y)
+camera.set_focus                 implemented  free       M  Set aperture (f-stop) for depth of field (focus distance follows the subject automatically
+camera.set_lens                  implemented  free       M  Set focal length (mm) of a shot, or a start->end zoom
+camera.split_screen              unsupported  free          Split-screen / picture-in-picture
+camera.suggest                   implemented  free          Suggest a coverage shot list from narration, speakers and action beats (does not apply unl
+camera.track                     implemented  free       M  Side tracking shot following a walking subject
+character.create                 implemented  cpu_light  M  Generate character art + layered rigs for the project's cast (engine chars stage; cached p
+character.create_from_image      unsupported  free          Build a character from a reference image
+character.face_target            implemented  free       M  Turn a character's body toward a cast member, prop, [x,y] or 'camera' from a cue
+character.inspect                implemented  free          Normalized look spec, available presets and generated variants for a cast member
+character.look_at                deferred     free          Aim head/eyes at an arbitrary world point
+character.presets                implemented  free          List style character presets (international appearance archetypes)
+character.preview                implemented  cpu_light     Contact sheet of each cast member (expressions + back view) without Blender
+character.set_expression         implemented  free       M  Add an expression/gesture beat (smile, sad, angry, surprised, sleepy, look, point, wave, i
+character.set_pose               unsupported  free          Free-form pose a character (arbitrary joint angles)
+crowd.populate                   unsupported  free          Background crowd
+environment.create               deferred     free          Create a new environment from a description
+environment.decorate             deferred     free          Auto-dress a set with props
+environment.inspect              implemented  free          Environment details: coordinate frame, camera bounds, options, recommended staging
+environment.layout               deferred     free          Rearrange a set's furniture layout
+environment.list                 implemented  free          List environments (locations) for a style with family, interior flag and status
+grade.apply                      implemented  free       M  Set grade values globally or for one shot (saturation, contrast, brightness, vignette, ora
+grade.inspect                    implemented  free          Show the final ffmpeg grading chain for a shot (base grade + per-shot auto/override)
+interaction.grip                 deferred     free          Custom grip pose per object
+interaction.handover             implemented  free       M  Add a handover: <who> gives <object> to <to> at cue (requires the giver holds/picks it)
+interaction.inspect              implemented  free          Hand/prop interaction report from the last scene build (grips, residuals, handovers, seats
+interaction.reach                unsupported  free          IK reach to an arbitrary point
+interaction.release              unsupported  free          Drop/throw an object with physics
+lighting.add_light               deferred     free          Add a practical light
+lighting.apply_preset            implemented  free       M  Force a lighting preset for the project
+lighting.compare                 deferred     free          Render the same shot under several lighting presets
+lighting.inspect                 implemented  free          Resolved lighting for a project (preset, time, weather, interior)
+lighting.list                    implemented  free          Lighting presets (style names -> engine presets) and the automatic choice per time/weather
+lighting.set_time                implemented  free       M  Set time of day
+lighting.set_weather             implemented  free       M  Set weather
+material.assign                  deferred     free          Assign a material to an object
+material.create                  deferred     free          Create a material
+material.inspect                 deferred     free          Inspect materials of the scene
+motion.apply                     implemented  free       M  Add any supported action (validated against the style capability catalog)
+motion.blend                     unsupported  free          Blend/crossfade two actions
+motion.inspect                   implemented  free          Resolved per-character timeline from build/plan.json (rig actions, walks, expression event
+motion.lip_sync_phonemes         unsupported  free          Phoneme-accurate mouth shapes
+motion.retime                    deferred     free          Retime an action curve (ease, hold, speed)
+pipeline.resume                  implemented  cpu_heavy  M  Continue from the first missing artifact (uses caches; renders only missing frames)
+pipeline.run                     implemented  cpu_heavy  M  Run production stages in order (validate, voice, characters, plan, scene, contact, audio, 
+project.archive                  deferred     free          Archive a finished project (build caches pruned, deliveries kept)
+project.create                   implemented  free       M  Create an independent episode workspace (project.yaml + production.yaml template)
+project.inspect                  implemented  free          Show project metadata, style, budget and file layout
+project.list                     implemented  free          List studio projects
+project.publish                  unsupported  free          Upload a delivery to a platform
+project.status                   implemented  free          Pipeline progress (which artifacts exist), build id, budget usage
+qc.aesthetic_score               unsupported  free          Automatic aesthetic scoring
+qc.alpha_outline                 implemented  cpu_light     Heuristic speckle/dither artifacts on ink outlines; missing-texture magenta
+qc.assets                        implemented  free          Assets used by the project exist and carry source + license records
+qc.audio                         implemented  cpu_light     Video vs audio vs plan duration (+ mix loudness via audio.inspect)
+qc.black_crush                   implemented  cpu_light     Shadow detail lost by grading (raw vs graded)
+qc.blink                         implemented  cpu_heavy     Plan-level performance: mouth events per dialogue line, blinks during long open-eye emotio
+qc.body_intersection             implemented  cpu_heavy     3D objects penetrating a character's sprite silhouette (candidate clipping)
+qc.camera_clipping               implemented  cpu_heavy     Camera inside geometry / geometry closer than the near clip at sampled frames of every sho
+qc.collision                     implemented  free          Held props vs world collision proxies + handover path clearance (from the scene build repo
+qc.config                        implemented  free          Level-1 QC: configuration validity (alias of story.validate)
+qc.contact                       implemented  cpu_heavy     Contacts: cup/spoon to mouth, gaze at target while eating/cooking, surface contact on pick
+qc.continuity                    implemented  free          Cut continuity: 180-degree line between the two subjects across consecutive shots, and hel
+qc.flicker                       implemented  cpu_light     Temporal light flicker inside shots (2nd derivative of luma, global + tiles), from rendere
+qc.foot_sliding                  implemented  free          Characters translating while not in a walk cycle (sliding) or walking in place -- from pla
+qc.frames                        implemented  cpu_light     Rendered frame completeness/readability/size + duplicated consecutive frames
+qc.framing                       implemented  free          Composition bands per shot type (occupancy, headroom, eye line) + action visibility in fra
+qc.grip                          implemented  cpu_heavy     Held-object grip checks: floating, grip point in hand, hidden arm, orientation, handovers,
+qc.highlights                    implemented  cpu_light     Highlight clipping fraction
+qc.lip_sync                      implemented  cpu_light     Dialogue timing: animation word events vs TTS timestamps and audio onsets. Perceptual lip-
+qc.lip_sync_perceptual           unsupported  free          Perceptual lip-sync scoring
+qc.occlusion                     implemented  cpu_heavy     Subject faces hidden by objects/characters/effects (ray cast + sprite alpha) and face-away
+qc.provenance                    implemented  cpu_light     Frame provenance: every frame from the current build, chunk metadata + checksums intact
+qc.report                        implemented  cpu_heavy     Run the QC levels whose inputs exist and write an aggregated report (JSON + Markdown) with
+qc.review                        implemented  free       M  Record a perceptual review verdict (from looking at stills/clips) so it enters qc.report
+qc.seating                       implemented  cpu_heavy     Seated characters: hips on the world seat surface (screen-measured), stool not cutting the
+qc.z_fighting                    implemented  cpu_heavy     Coplanar overlapping faces of different visible meshes (z-fighting candidates) -- Blender 
+render.animatic                  implemented  gpu_remote M  Low-res whole-episode preview video (540x960, 12 samples) for motion & timing
+render.cancel                    implemented  free       M  Stop the Colab VM(s) used for rendering (prevents idle compute-unit burn)
+render.clip                      implemented  gpu_remote M  Render a frame range and assemble a graded clip with audio+subtitles (motion/timing check)
+render.contact_sheet             implemented  gpu_local  M  One graded still per shot (mid frame) + labelled sheet; cheapest visual preview
+render.cycles                    unsupported  free          Render with Cycles
+render.distributed               deferred     free          Render across several machines
+render.estimate                  implemented  free          Estimate render time/cost for frames or the whole episode from measured throughput
+render.final                     implemented  gpu_remote M  Render all missing/stale frames of the episode (resumable; cached frames of the same build
+render.resume                    implemented  gpu_remote M  Resume an interrupted render: renders only frames missing for the current build id
+render.shot                      implemented  gpu_remote M  Render (or force re-render) all frames of one or more shots
+render.still                     implemented  gpu_local  M  Render graded full-res stills of specific frames locally (Eevee) -> output/still/
+repair.blocking                  implemented  free       M  Move a cast member's start position by a delta (counts as a repair attempt)
+repair.camera                    implemented  free       M  Nudge one shot's camera (angle/distance/height/lens deltas) -- counts as a repair attempt
+repair.interaction               implemented  free       M  Change the hand used by an action or its target anchor (counts as a repair attempt)
+repair.lighting                  implemented  free       M  Switch the lighting preset or scale the camera fill light (counts as a repair attempt)
+repair.preview                   implemented  gpu_local  M  Rebuild plan+scene after a repair and render a still of each affected shot (local)
+repair.rerender_affected         implemented  gpu_remote M  Rebuild the scene, reuse every cached frame whose per-frame scene fingerprint is unchanged
+repair.rollback                  implemented  free       M  Restore production/story/project files from a snapshot (default: the latest)
+repair.suggest                   implemented  free          Suggest scoped repairs for the latest QC report (does not change anything)
+research.collect                 deferred     free          Collect sources for factual content
+scene.check_collision            implemented  free          World-collision audit from the last scene build (props vs world proxies, handovers) -- rea
+scene.move                       implemented  free       M  Move a named prop or cast member to [x, y]
+scene.place                      implemented  free       M  Add a named prop to the project's setting
+scene.remove                     implemented  free       M  Remove a named prop
+scene.rotate                     implemented  free       M  Rotate a named prop (degrees)
+story.compile                    implemented  free       M  Compile production.yaml (English, studio.production/1) into the engine story.yaml
+story.validate                   implemented  free          Level-1 configuration QC: schema, style capabilities, references, cues, sources, voice, du
+style.inspect                    implemented  free          Show a style's manifest and capability catalog (actions, cameras, props, locations, ...)
+style.list                       implemented  free          List style packs and their availability
+subtitle.generate                implemented  free       M  Word-highlight subtitles (ASS) from the narration timeline
+timeline.inspect                 implemented  free          Narration timeline: line/word timestamps (ms) and frames
+timeline.resolve_cue             implemented  free          Resolve a cue (n2, n2:word, n2:word.end+0.2, end) to seconds and frame
+vfx.particles                    deferred     free          Rain/snow/dust particles
+video.assemble                   implemented  cpu_heavy  M  Assemble graded frames + audio + subtitles into the final MP4 (provenance-checked)
+video.export                     implemented  free       M  Copy the delivered MP4 + checksum + provenance summary into projects/<id>/deliveries/
+video.localize                   deferred     free          Re-voice/caption for another locale
+video.thumbnail                  deferred     free          Make a thumbnail
+
+137 tools: {'unsupported': 15, 'implemented': 103, 'deferred': 19}   (M = modifies project state)

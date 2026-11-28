@@ -1,0 +1,288 @@
+{
+ "total": 19.344,
+ "total_ms": 19344,
+ "time_unit": "ms",
+ "lines": [
+  {
+   "id": "n1",
+   "text": "It started raining the minute Maya missed her bus.",
+   "start": 0.0,
+   "dur": 3.456,
+   "start_ms": 0,
+   "end_ms": 3456,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n1.mp3",
+   "words": [
+    {
+     "w": "It",
+     "t0": 0.25,
+     "t1": 0.425
+    },
+    {
+     "w": "started",
+     "t0": 0.438,
+     "t1": 0.762
+    },
+    {
+     "w": "raining",
+     "t0": 0.775,
+     "t1": 1.125
+    },
+    {
+     "w": "the",
+     "t0": 1.138,
+     "t1": 1.2
+    },
+    {
+     "w": "minute",
+     "t0": 1.212,
+     "t1": 1.538
+    },
+    {
+     "w": "Maya",
+     "t0": 1.55,
+     "t1": 1.825
+    },
+    {
+     "w": "missed",
+     "t0": 1.838,
+     "t1": 2.075
+    },
+    {
+     "w": "her",
+     "t0": 2.088,
+     "t1": 2.188
+    },
+    {
+     "w": "bus",
+     "t0": 2.2,
+     "t1": 2.638
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "text": "Hey! There's room under here.",
+   "start": 3.456,
+   "dur": 2.784,
+   "start_ms": 3456,
+   "end_ms": 6240,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n2.mp3",
+   "words": [
+    {
+     "w": "Hey",
+     "t0": 3.706,
+     "t1": 4.082
+    },
+    {
+     "w": "There's",
+     "t0": 4.433,
+     "t1": 4.736
+    },
+    {
+     "w": "room",
+     "t0": 4.748,
+     "t1": 4.918
+    },
+    {
+     "w": "under",
+     "t0": 4.93,
+     "t1": 5.124
+    },
+    {
+     "w": "here",
+     "t0": 5.137,
+     "t1": 5.44
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "text": "A stranger, a shop awning, and ten minutes of rain.",
+   "start": 6.24,
+   "dur": 4.032,
+   "start_ms": 6240,
+   "end_ms": 10272,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n3.mp3",
+   "words": [
+    {
+     "w": "A",
+     "t0": 6.49,
+     "t1": 6.64
+    },
+    {
+     "w": "stranger",
+     "t0": 6.652,
+     "t1": 7.24
+    },
+    {
+     "w": "a",
+     "t0": 7.565,
+     "t1": 7.578
+    },
+    {
+     "w": "shop",
+     "t0": 7.59,
+     "t1": 7.928
+    },
+    {
+     "w": "awning",
+     "t0": 7.94,
+     "t1": 8.278
+    },
+    {
+     "w": "and",
+     "t0": 8.428,
+     "t1": 8.502
+    },
+    {
+     "w": "ten",
+     "t0": 8.515,
+     "t1": 8.728
+    },
+    {
+     "w": "minutes",
+     "t0": 8.74,
+     "t1": 9.002
+    },
+    {
+     "w": "of",
+     "t0": 9.015,
+     "t1": 9.115
+    },
+    {
+     "w": "rain",
+     "t0": 9.128,
+     "t1": 9.44
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "text": "I'm Maya, by the way.",
+   "start": 10.272,
+   "dur": 2.472,
+   "start_ms": 10272,
+   "end_ms": 12744,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n4.mp3",
+   "words": [
+    {
+     "w": "I'm",
+     "t0": 10.522,
+     "t1": 10.822
+    },
+    {
+     "w": "Maya",
+     "t0": 10.834,
+     "t1": 11.21
+    },
+    {
+     "w": "by",
+     "t0": 11.26,
+     "t1": 11.434
+    },
+    {
+     "w": "the",
+     "t0": 11.447,
+     "t1": 11.547
+    },
+    {
+     "w": "way",
+     "t0": 11.56,
+     "t1": 11.897
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "text": "Leo. The bus is always late on Tuesdays.",
+   "start": 12.744,
+   "dur": 3.816,
+   "start_ms": 12744,
+   "end_ms": 16560,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n5.mp3",
+   "words": [
+    {
+     "w": "Leo",
+     "t0": 12.994,
+     "t1": 13.419
+    },
+    {
+     "w": "The",
+     "t0": 13.769,
+     "t1": 13.915
+    },
+    {
+     "w": "bus",
+     "t0": 13.927,
+     "t1": 14.182
+    },
+    {
+     "w": "is",
+     "t0": 14.194,
+     "t1": 14.376
+    },
+    {
+     "w": "always",
+     "t0": 14.388,
+     "t1": 14.776
+    },
+    {
+     "w": "late",
+     "t0": 14.789,
+     "t1": 15.019
+    },
+    {
+     "w": "on",
+     "t0": 15.031,
+     "t1": 15.141
+    },
+    {
+     "w": "Tuesdays",
+     "t0": 15.153,
+     "t1": 15.747
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "text": "Some delays are worth waiting for.",
+   "start": 16.56,
+   "dur": 2.784,
+   "start_ms": 16560,
+   "end_ms": 19344,
+   "audio": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/n6.mp3",
+   "words": [
+    {
+     "w": "Some",
+     "t0": 16.81,
+     "t1": 17.098
+    },
+    {
+     "w": "delays",
+     "t0": 17.11,
+     "t1": 17.46
+    },
+    {
+     "w": "are",
+     "t0": 17.472,
+     "t1": 17.572
+    },
+    {
+     "w": "worth",
+     "t0": 17.585,
+     "t1": 17.81
+    },
+    {
+     "w": "waiting",
+     "t0": 17.822,
+     "t1": 18.122
+    },
+    {
+     "w": "for",
+     "t0": 18.135,
+     "t1": 18.51
+    }
+   ]
+  }
+ ]
+}

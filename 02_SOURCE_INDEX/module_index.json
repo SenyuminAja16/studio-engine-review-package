@@ -1,0 +1,674 @@
+{
+ "engine": {
+  "path": "engine/__init__.py",
+  "lines": 0,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.actions": {
+  "path": "engine/actions.py",
+  "lines": 108,
+  "top_level_defs": 6,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.audio": {
+  "path": "engine/audio.py",
+  "lines": 229,
+  "top_level_defs": 15,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.bl_camsolve": {
+  "path": "engine/bl_camsolve.py",
+  "lines": 439,
+  "top_level_defs": 10,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_fxguard": {
+  "path": "engine/bl_fxguard.py",
+  "lines": 104,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_interact": {
+  "path": "engine/bl_interact.py",
+  "lines": 1733,
+  "top_level_defs": 11,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_render_opts": {
+  "path": "engine/bl_render_opts.py",
+  "lines": 43,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_rig": {
+  "path": "engine/bl_rig.py",
+  "lines": 721,
+  "top_level_defs": 8,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_rim": {
+  "path": "engine/bl_rim.py",
+  "lines": 68,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.bl_utils": {
+  "path": "engine/bl_utils.py",
+  "lines": 476,
+  "top_level_defs": 25,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.blender_build": {
+  "path": "engine/blender_build.py",
+  "lines": 356,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.captions": {
+  "path": "engine/captions.py",
+  "lines": 68,
+  "top_level_defs": 3,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.chars": {
+  "path": "engine/chars.py",
+  "lines": 1005,
+  "top_level_defs": 38,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.colab": {
+  "path": "engine/colab/__init__.py",
+  "lines": 0,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.colab.remote": {
+  "path": "engine/colab/remote.py",
+  "lines": 272,
+  "top_level_defs": 12,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.colab.setup_vm": {
+  "path": "engine/colab/setup_vm.py",
+  "lines": 19,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.common": {
+  "path": "engine/common.py",
+  "lines": 174,
+  "top_level_defs": 8,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.grade": {
+  "path": "engine/grade.py",
+  "lines": 81,
+  "top_level_defs": 4,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.grip": {
+  "path": "engine/grip.py",
+  "lines": 160,
+  "top_level_defs": 7,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.locations": {
+  "path": "engine/locations.py",
+  "lines": 70,
+  "top_level_defs": 4,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.manifest": {
+  "path": "engine/manifest.py",
+  "lines": 191,
+  "top_level_defs": 17,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.palette": {
+  "path": "engine/palette.py",
+  "lines": 50,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.performance": {
+  "path": "engine/performance.py",
+  "lines": 121,
+  "top_level_defs": 5,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.plan": {
+  "path": "engine/plan.py",
+  "lines": 669,
+  "top_level_defs": 17,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.provenance": {
+  "path": "engine/provenance.py",
+  "lines": 238,
+  "top_level_defs": 11,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.qa_rules": {
+  "path": "engine/qa_rules.py",
+  "lines": 302,
+  "top_level_defs": 21,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.rig2d": {
+  "path": "engine/rig2d.py",
+  "lines": 410,
+  "top_level_defs": 18,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.schedule": {
+  "path": "engine/schedule.py",
+  "lines": 130,
+  "top_level_defs": 7,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.seats": {
+  "path": "engine/seats.py",
+  "lines": 54,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.sets": {
+  "path": "engine/sets/__init__.py",
+  "lines": 0,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.atmosfer": {
+  "path": "engine/sets/atmosfer.py",
+  "lines": 215,
+  "top_level_defs": 6,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.sets.city_street": {
+  "path": "engine/sets/city_street.py",
+  "lines": 125,
+  "top_level_defs": 3,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "engine.sets.dalam_rumah": {
+  "path": "engine/sets/dalam_rumah.py",
+  "lines": 218,
+  "top_level_defs": 5,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.desa_sawah": {
+  "path": "engine/sets/desa_sawah.py",
+  "lines": 98,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.gang_kampung": {
+  "path": "engine/sets/gang_kampung.py",
+  "lines": 98,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.jalan_kota": {
+  "path": "engine/sets/jalan_kota.py",
+  "lines": 182,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.kit": {
+  "path": "engine/sets/kit.py",
+  "lines": 1441,
+  "top_level_defs": 39,
+  "origin": "baseline 55d5932 (modified)"
+ },
+ "engine.sets.kit_anchors": {
+  "path": "engine/sets/kit_anchors.py",
+  "lines": 26,
+  "top_level_defs": 3,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.sets.modern_apartment": {
+  "path": "engine/sets/modern_apartment.py",
+  "lines": 195,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "engine.sets.modern_props": {
+  "path": "engine/sets/modern_props.py",
+  "lines": 188,
+  "top_level_defs": 2,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "engine.sets.pasar": {
+  "path": "engine/sets/pasar.py",
+  "lines": 49,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "engine.tts": {
+  "path": "engine/tts.py",
+  "lines": 60,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "make": {
+  "path": "make.py",
+  "lines": 448,
+  "top_level_defs": 19,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.aset_eksternal": {
+  "path": "scripts/aset_eksternal.py",
+  "lines": 115,
+  "top_level_defs": 4,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.audio_mix": {
+  "path": "scripts/audio_mix.py",
+  "lines": 117,
+  "top_level_defs": 11,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.build_scene": {
+  "path": "scripts/build_scene.py",
+  "lines": 612,
+  "top_level_defs": 27,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.captions": {
+  "path": "scripts/captions.py",
+  "lines": 61,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.chars": {
+  "path": "scripts/chars.py",
+  "lines": 270,
+  "top_level_defs": 10,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.ab_grading": {
+  "path": "scripts/dev/ab_grading.py",
+  "lines": 30,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.banding_gambar": {
+  "path": "scripts/dev/banding_gambar.py",
+  "lines": 35,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.banding_phase": {
+  "path": "scripts/dev/banding_phase.py",
+  "lines": 24,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.cek_sebidang": {
+  "path": "scripts/dev/cek_sebidang.py",
+  "lines": 66,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.colab_ambil": {
+  "path": "scripts/dev/colab_ambil.py",
+  "lines": 46,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.colab_bantu": {
+  "path": "scripts/dev/colab_bantu.py",
+  "lines": 25,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.colab_yatim": {
+  "path": "scripts/dev/colab_yatim.py",
+  "lines": 19,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.klip_diagnostik": {
+  "path": "scripts/dev/klip_diagnostik.py",
+  "lines": 61,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.lembar_mata_profil": {
+  "path": "scripts/dev/lembar_mata_profil.py",
+  "lines": 60,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.metrik_cahaya": {
+  "path": "scripts/dev/metrik_cahaya.py",
+  "lines": 13,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.paket_phase4": {
+  "path": "scripts/dev/paket_phase4.py",
+  "lines": 44,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.paket_phase41": {
+  "path": "scripts/dev/paket_phase41.py",
+  "lines": 44,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.paket_phase42": {
+  "path": "scripts/dev/paket_phase42.py",
+  "lines": 163,
+  "top_level_defs": 3,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.preview_tokoh": {
+  "path": "scripts/dev/preview_tokoh.py",
+  "lines": 44,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.qa_kedip": {
+  "path": "scripts/dev/qa_kedip.py",
+  "lines": 52,
+  "top_level_defs": 3,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.qa_render": {
+  "path": "scripts/dev/qa_render.py",
+  "lines": 314,
+  "top_level_defs": 10,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.ringkas_genggam": {
+  "path": "scripts/dev/ringkas_genggam.py",
+  "lines": 31,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.solid_view": {
+  "path": "scripts/dev/solid_view.py",
+  "lines": 33,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.still_tanpa_glare": {
+  "path": "scripts/dev/still_tanpa_glare.py",
+  "lines": 19,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.validasi_interaksi": {
+  "path": "scripts/dev/validasi_interaksi.py",
+  "lines": 495,
+  "top_level_defs": 8,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.dev.validasi_kamera": {
+  "path": "scripts/dev/validasi_kamera.py",
+  "lines": 50,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "scripts.tts": {
+  "path": "scripts/tts.py",
+  "lines": 38,
+  "top_level_defs": 1,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "studio": {
+  "path": "studio/__init__.py",
+  "lines": 2,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.__main__": {
+  "path": "studio/__main__.py",
+  "lines": 5,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.backends": {
+  "path": "studio/backends/__init__.py",
+  "lines": 1,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.backends.bl_checks": {
+  "path": "studio/backends/bl_checks.py",
+  "lines": 70,
+  "top_level_defs": 2,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.backends.bl_fingerprint": {
+  "path": "studio/backends/bl_fingerprint.py",
+  "lines": 287,
+  "top_level_defs": 11,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.backends.legacy": {
+  "path": "studio/backends/legacy.py",
+  "lines": 124,
+  "top_level_defs": 10,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.cli": {
+  "path": "studio/cli.py",
+  "lines": 198,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core": {
+  "path": "studio/core/__init__.py",
+  "lines": 1,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.budget": {
+  "path": "studio/core/budget.py",
+  "lines": 92,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.compile": {
+  "path": "studio/core/compile.py",
+  "lines": 334,
+  "top_level_defs": 6,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.edit": {
+  "path": "studio/core/edit.py",
+  "lines": 35,
+  "top_level_defs": 2,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.lighting": {
+  "path": "studio/core/lighting.py",
+  "lines": 37,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.project": {
+  "path": "studio/core/project.py",
+  "lines": 216,
+  "top_level_defs": 6,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.core.result": {
+  "path": "studio/core/result.py",
+  "lines": 106,
+  "top_level_defs": 6,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.gendocs": {
+  "path": "studio/gendocs.py",
+  "lines": 130,
+  "top_level_defs": 8,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.registry": {
+  "path": "studio/registry/__init__.py",
+  "lines": 1,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.registry.assets": {
+  "path": "studio/registry/assets.py",
+  "lines": 102,
+  "top_level_defs": 8,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.registry.skills": {
+  "path": "studio/registry/skills.py",
+  "lines": 43,
+  "top_level_defs": 3,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.registry.styles": {
+  "path": "studio/registry/styles.py",
+  "lines": 81,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.registry.tools": {
+  "path": "studio/registry/tools.py",
+  "lines": 154,
+  "top_level_defs": 8,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools": {
+  "path": "studio/tools/__init__.py",
+  "lines": 1,
+  "top_level_defs": 0,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools._common": {
+  "path": "studio/tools/_common.py",
+  "lines": 66,
+  "top_level_defs": 8,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.cache": {
+  "path": "studio/tools/cache.py",
+  "lines": 160,
+  "top_level_defs": 5,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.camera": {
+  "path": "studio/tools/camera.py",
+  "lines": 309,
+  "top_level_defs": 16,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.catalog": {
+  "path": "studio/tools/catalog.py",
+  "lines": 78,
+  "top_level_defs": 1,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.character": {
+  "path": "studio/tools/character.py",
+  "lines": 180,
+  "top_level_defs": 12,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.environment": {
+  "path": "studio/tools/environment.py",
+  "lines": 273,
+  "top_level_defs": 21,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.pipeline": {
+  "path": "studio/tools/pipeline.py",
+  "lines": 144,
+  "top_level_defs": 4,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.project": {
+  "path": "studio/tools/project.py",
+  "lines": 83,
+  "top_level_defs": 6,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.qc": {
+  "path": "studio/tools/qc.py",
+  "lines": 579,
+  "top_level_defs": 32,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.render": {
+  "path": "studio/tools/render.py",
+  "lines": 358,
+  "top_level_defs": 21,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.repair": {
+  "path": "studio/tools/repair.py",
+  "lines": 218,
+  "top_level_defs": 9,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "studio.tools.story": {
+  "path": "studio/tools/story.py",
+  "lines": 286,
+  "top_level_defs": 8,
+  "origin": "NEW (studio work, untracked)"
+ },
+ "tests": {
+  "path": "tests/__init__.py",
+  "lines": 0,
+  "top_level_defs": 0,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.run_regression": {
+  "path": "tests/run_regression.py",
+  "lines": 75,
+  "top_level_defs": 3,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_dialogue": {
+  "path": "tests/test_dialogue.py",
+  "lines": 168,
+  "top_level_defs": 6,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_phase4": {
+  "path": "tests/test_phase4.py",
+  "lines": 118,
+  "top_level_defs": 4,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_phase41": {
+  "path": "tests/test_phase41.py",
+  "lines": 163,
+  "top_level_defs": 5,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_phase42": {
+  "path": "tests/test_phase42.py",
+  "lines": 257,
+  "top_level_defs": 10,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_phase42_b": {
+  "path": "tests/test_phase42_b.py",
+  "lines": 53,
+  "top_level_defs": 2,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_qa_render": {
+  "path": "tests/test_qa_render.py",
+  "lines": 126,
+  "top_level_defs": 5,
+  "origin": "baseline 55d5932 (unchanged)"
+ },
+ "tests.test_studio": {
+  "path": "tests/test_studio.py",
+  "lines": 224,
+  "top_level_defs": 7,
+  "origin": "NEW (studio work, untracked)"
+ }
+}

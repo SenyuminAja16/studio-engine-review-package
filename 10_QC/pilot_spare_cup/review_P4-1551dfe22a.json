@@ -1,0 +1,14 @@
+[
+ {
+  "scope": "contact_sheet",
+  "status": "FAIL",
+  "severity": "MAJOR",
+  "note": "MCU of priya: her face is cut by the left frame edge (subject not horizontally centred); action (cup) readable",
+  "shot_ids": [
+   "shot_006",
+   "shot_007"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T09:27:43"
+ }
+]

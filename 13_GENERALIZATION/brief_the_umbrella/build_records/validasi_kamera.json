@@ -1,0 +1,62 @@
+{
+ "cerita": "brief_the_umbrella",
+ "build_id": "P4-b398d0ee63",
+ "ringkas": {
+  "FAIL": 1,
+  "NOT_APPLICABLE": 3
+ },
+ "cek": {
+  "komposisi_pita": {
+   "status": "FAIL",
+   "kunci_diuji": 9,
+   "di_luar_pita": [
+    {
+     "shot": 2,
+     "frame": 105,
+     "metrik": "tinggi",
+     "nilai": 0.299,
+     "pita": [
+      0.55,
+      0.82
+     ],
+     "status": "FAIL"
+    },
+    {
+     "shot": 2,
+     "frame": 187,
+     "metrik": "tinggi",
+     "nilai": 0.307,
+     "pita": [
+      0.55,
+      0.82
+     ],
+     "status": "FAIL"
+    },
+    {
+     "shot": 6,
+     "frame": 498,
+     "metrik": "tinggi",
+     "nilai": 0.298,
+     "pita": [
+      0.3,
+      0.6
+     ],
+     "status": "WARN",
+     "alasan": "dibatasi_lebar_kelompok (lebar 1.70 NDC, termasuk tokoh lain di bingkai)"
+    }
+   ]
+  },
+  "wajah_subjek": {
+   "status": "NOT_APPLICABLE",
+   "alasan": "tidak ada shot wajah"
+  },
+  "aksi_dalam_shot": {
+   "status": "NOT_APPLICABLE",
+   "alasan": "tidak ada aksi dua tokoh"
+  },
+  "suapan_dalam_shot": {
+   "status": "NOT_APPLICABLE",
+   "alasan": "tidak ada shot pemakan yang tumpang tindih dgn makan/minum"
+  }
+ }
+}

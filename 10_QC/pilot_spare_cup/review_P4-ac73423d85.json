@@ -1,0 +1,20 @@
+[
+ {
+  "scope": "final_video",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "8 stills sampled from the final mp4: all shots read, sleeves clean, word-highlight subtitles legible, screen direction consistent. Lip-sync not judged from stills (stays NOT_TESTED)",
+  "shot_ids": [
+   "shot_001",
+   "shot_002",
+   "shot_003",
+   "shot_004",
+   "shot_005",
+   "shot_006",
+   "shot_007",
+   "shot_008"
+  ],
+  "evidence": "<scratchpad>/vid2/strip.png",
+  "at": "2026-11-28T11:03:58"
+ }
+]

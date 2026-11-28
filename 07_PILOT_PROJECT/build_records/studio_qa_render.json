@@ -1,0 +1,345 @@
+{
+ "story": "pilot_spare_cup",
+ "build_id_adegan": "P4-ac73423d85",
+ "rentang": [
+  1,
+  642
+ ],
+ "video": "~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4",
+ "catatan": "indikator numerik pasca-render; BUKAN penilaian artistik. Frame yang disebut perlu dilihat langsung.",
+ "cek": {
+  "frame_lengkap": {
+   "status": "PASS",
+   "rentang": [
+    1,
+    642
+   ],
+   "hilang": [],
+   "n_hilang": 0,
+   "rusak": [],
+   "ukuran": [
+    [
+     1080,
+     1920
+    ]
+   ]
+  },
+  "frame_kembar": {
+   "status": "PASS",
+   "n": 0,
+   "contoh": [],
+   "catatan": "frame identik berurutan; bisa sah (tahan diam tanpa efek) atau render macet"
+  },
+  "artefak_alpha_outline": {
+   "status": "PASS",
+   "heuristik": true,
+   "bintik_terang_terisolasi_p95": 0.0,
+   "bintik_maks": 1,
+   "frame_bintik_terbanyak": [
+    37,
+    1,
+    4,
+    7,
+    10
+   ],
+   "piksel_magenta_maks": 0,
+   "catatan": "bintik = piksel terang (luma>120) yang SEMUA 8 tetangganya gelap (luma<50): pola khas alpha HASHED/dither di garis tinta. Ambang WARN p95>40/frame. Heuristik, perlu dicek visual."
+  },
+  "durasi_av": {
+   "status": "PASS",
+   "video_dtk": 21.4,
+   "audio_dtk": 21.394,
+   "harapan_dtk": 21.4,
+   "frame_video": 642,
+   "frame_harapan": 642,
+   "komentar_build": "build_id=P4-ac73423d85 frames=P4-ac73423d85"
+  },
+  "black_crush": {
+   "status": "WARN",
+   "hilang_detail_oleh_grading_p95": 0.0171,
+   "hilang_detail_oleh_grading_maks": 0.018,
+   "frame_terburuk_grading": 599,
+   "hitam_absolut_p95_info": 0.0561,
+   "hitam_absolut_frame_maks_info": 508,
+   "toleransi": "status = fraksi piksel yang di render mentah luma>=10 tetapi <=4 setelah grading (detail bayangan hilang): WARN >1%, FAIL >4% (p95, tiap 5 frame). Hitam absolut (termasuk garis tinta/rambut hitam = gaya) hanya informasi."
+  },
+  "highlight_clipping": {
+   "status": "PASS",
+   "fraksi_p95": 0.003,
+   "fraksi_maks": 0.0041,
+   "frame_terburuk": 594,
+   "toleransi": "fraksi kanal>=253: WARN >1%, FAIL >5% (p95); lampu praktis memang boleh terang"
+  },
+  "flicker_temporal": {
+   "status": "PASS",
+   "global_maks": 0.36,
+   "ubin_maks": 5.13,
+   "frame_mencurigakan": [],
+   "toleransi": "|2L[t]-L[t-1]-L[t+1]|/2 global WARN>1.5 FAIL>3; ubin 4x4 WARN>6 FAIL>12 (gerak cepat/kilat juga bisa memicu -> periksa frame yang disebut)"
+  },
+  "sinkron_dialog_timestamp": {
+   "event_kata_vs_timestamp_tts": {
+    "status": "PASS",
+    "selisih_maks_frame": 0.49,
+    "n_kata": 25,
+    "rincian": [
+     {
+      "baris": "n3",
+      "kata": "First",
+      "frame_event": 232,
+      "frame_audio": 232.18,
+      "selisih_frame": -0.18
+     },
+     {
+      "baris": "n3",
+      "kata": "day",
+      "frame_event": 242,
+      "frame_audio": 242.44,
+      "selisih_frame": -0.44
+     },
+     {
+      "baris": "n3",
+      "kata": "at",
+      "frame_event": 246,
+      "frame_audio": 246.34,
+      "selisih_frame": -0.34
+     },
+     {
+      "baris": "n3",
+      "kata": "the",
+      "frame_event": 249,
+      "frame_audio": 249.16,
+      "selisih_frame": -0.16
+     },
+     {
+      "baris": "n3",
+      "kata": "new",
+      "frame_event": 251,
+      "frame_audio": 251.29,
+      "selisih_frame": -0.29
+     },
+     {
+      "baris": "n3",
+      "kata": "job",
+      "frame_event": 256,
+      "frame_audio": 255.52,
+      "selisih_frame": 0.48
+     },
+     {
+      "baris": "n3",
+      "kata": "and",
+      "frame_event": 271,
+      "frame_audio": 271.09,
+      "selisih_frame": -0.09
+     },
+     {
+      "baris": "n3",
+      "kata": "I",
+      "frame_event": 274,
+      "frame_audio": 273.94,
+      "selisih_frame": 0.06
+     },
+     {
+      "baris": "n3",
+      "kata": "can't",
+      "frame_event": 276,
+      "frame_audio": 276.04,
+      "selisih_frame": -0.04
+     },
+     {
+      "baris": "n3",
+      "kata": "find",
+      "frame_event": 283,
+      "frame_audio": 283.48,
+      "selisih_frame": -0.48
+     },
+     {
+      "baris": "n3",
+      "kata": "my",
+      "frame_event": 290,
+      "frame_audio": 290.2,
+      "selisih_frame": -0.2
+     },
+     {
+      "baris": "n3",
+      "kata": "keys",
+      "frame_event": 294,
+      "frame_audio": 293.74,
+      "selisih_frame": 0.26
+     },
+     {
+      "baris": "n4",
+      "kata": "Keys",
+      "frame_event": 337,
+      "frame_audio": 337.18,
+      "selisih_frame": -0.18
+     },
+     {
+      "baris": "n4",
+      "kata": "are",
+      "frame_event": 345,
+      "frame_audio": 345.46,
+      "selisih_frame": -0.46
+     },
+     {
+      "baris": "n4",
+      "kata": "by",
+      "frame_event": 348,
+      "frame_audio": 348.01,
+      "selisih_frame": -0.01
+     },
+     {
+      "baris": "n4",
+      "kata": "the",
+      "frame_event": 353,
+      "frame_audio": 352.69,
+      "selisih_frame": 0.31
+     },
+     {
+      "baris": "n4",
+      "kata": "door",
+      "frame_event": 356,
+      "frame_audio": 355.93,
+      "selisih_frame": 0.07
+     },
+     {
+      "baris": "n4",
+      "kata": "Coffee's",
+      "frame_event": 376,
+      "frame_audio": 376.06,
+      "selisih_frame": -0.06
+     },
+     {
+      "baris": "n4",
+      "kata": "right",
+      "frame_event": 390,
+      "frame_audio": 390.49,
+      "selisih_frame": -0.49
+     },
+     {
+      "baris": "n4",
+      "kata": "here",
+      "frame_event": 396,
+      "frame_audio": 396.25,
+      "selisih_frame": -0.25
+     },
+     {
+      "baris": "n6",
+      "kata": "Thank",
+      "frame_event": 565,
+      "frame_audio": 565.18,
+      "selisih_frame": -0.18
+     },
+     {
+      "baris": "n6",
+      "kata": "you",
+      "frame_event": 572,
+      "frame_audio": 572.26,
+      "selisih_frame": -0.26
+     },
+     {
+      "baris": "n6",
+      "kata": "Same",
+      "frame_event": 591,
+      "frame_audio": 590.92,
+      "selisih_frame": 0.08
+     },
+     {
+      "baris": "n6",
+      "kata": "time",
+      "frame_event": 600,
+      "frame_audio": 600.46,
+      "selisih_frame": -0.46
+     },
+     {
+      "baris": "n6",
+      "kata": "tomorrow",
+      "frame_event": 607,
+      "frame_audio": 607.18,
+      "selisih_frame": -0.18
+     }
+    ],
+    "toleransi": "PASS <=1 frame, WARN <=2, FAIL >2"
+   },
+   "geser_audio_vs_timestamp": {
+    "status": "PASS",
+    "geser_maks_ms": 10.0,
+    "video": [
+     {
+      "baris": "n1",
+      "geser_ms": 0.0,
+      "korelasi": 0.664
+     },
+     {
+      "baris": "n2",
+      "geser_ms": 10.0,
+      "korelasi": 0.788
+     },
+     {
+      "baris": "n3",
+      "geser_ms": 10.0,
+      "korelasi": 0.768
+     },
+     {
+      "baris": "n4",
+      "geser_ms": 10.0,
+      "korelasi": 0.772
+     },
+     {
+      "baris": "n5",
+      "geser_ms": 10.0,
+      "korelasi": 0.773
+     },
+     {
+      "baris": "n6",
+      "geser_ms": 10.0,
+      "korelasi": 0.726
+     }
+    ],
+    "mix_wav_sebelum_encode": [
+     {
+      "baris": "n1",
+      "geser_ms": 0.0,
+      "korelasi": 0.677
+     },
+     {
+      "baris": "n2",
+      "geser_ms": 10.0,
+      "korelasi": 0.779
+     },
+     {
+      "baris": "n3",
+      "geser_ms": 10.0,
+      "korelasi": 0.772
+     },
+     {
+      "baris": "n4",
+      "geser_ms": 10.0,
+      "korelasi": 0.776
+     },
+     {
+      "baris": "n5",
+      "geser_ms": 10.0,
+      "korelasi": 0.775
+     },
+     {
+      "baris": "n6",
+      "geser_ms": 10.0,
+      "korelasi": 0.751
+     }
+    ],
+    "toleransi": "korelasi silang amplop pita bicara (resolusi 10 ms), baris dgn korelasi >=0.5: PASS <=1 frame (33 ms), WARN <=2 frame, FAIL >2 frame"
+   },
+   "status": "PASS"
+  },
+  "lip_sync_perseptual": {
+   "status": "NOT_TESTED",
+   "alasan": "kecocokan bentuk mulut dengan bunyi memerlukan penilaian manusia; tidak disimpulkan dari uji timestamp"
+  }
+ },
+ "ringkas": {
+  "PASS": 7,
+  "WARN": 1,
+  "NOT_TESTED": 1
+ }
+}

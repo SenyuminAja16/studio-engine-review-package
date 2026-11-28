@@ -1,0 +1,7 @@
+Source: per-response `usage` blocks in the Claude Code transcript, de-duplicated by message id.
+Review-package request received at 2026-11-28T04:32:22.517Z
+A: master prompt -> review request (development + pilot + brief + user Q&A) 
+    {'api_responses': 355, 'input_tokens': 768, 'cache_creation_input_tokens': 898006, 'cache_read_input_tokens': 77440025, 'output_tokens': 384583}
+B: review package preparation (until this file was written) 
+    {'api_responses': 116, 'input_tokens': 240, 'cache_creation_input_tokens': 439275, 'cache_read_input_tokens': 26255495, 'output_tokens': 120296}
+Not measured: wall-clock agent cost in currency; API pricing is not applied here.

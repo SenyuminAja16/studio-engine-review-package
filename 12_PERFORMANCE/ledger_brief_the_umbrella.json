@@ -1,0 +1,85 @@
+{
+ "entries": [
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 38.6,
+   "at": "2026-11-28T09:52:37"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 88.3,
+   "at": "2026-11-28T09:54:05",
+   "frames": 581
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 24.3,
+   "at": "2026-11-28T09:54:30",
+   "shots": 6,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 38.8,
+   "at": "2026-11-28T10:08:29"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 83.5,
+   "at": "2026-11-28T10:09:52",
+   "frames": 581
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 25.7,
+   "at": "2026-11-28T10:10:18",
+   "shots": 6,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "camera.compare",
+   "cost": "gpu_local",
+   "seconds": 114.0,
+   "at": "2026-11-28T10:14:00",
+   "shot": 2,
+   "candidates": 3
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 32.2,
+   "at": "2026-11-28T10:14:44"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 86.6,
+   "at": "2026-11-28T10:16:11",
+   "frames": 581
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 23.9,
+   "at": "2026-11-28T10:16:35",
+   "shots": 6,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 8.7,
+   "at": "2026-11-28T10:17:06"
+  }
+ ],
+ "repairs": {}
+}

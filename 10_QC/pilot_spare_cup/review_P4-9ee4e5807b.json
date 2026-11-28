@@ -1,0 +1,52 @@
+[
+ {
+  "scope": "contact_sheet",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "after repair (distance x1.25): priya's face fully inside frame in both MCUs; cup readable",
+  "shot_ids": [
+   "shot_006",
+   "shot_007"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T09:35:07"
+ },
+ {
+  "scope": "shot_005",
+  "status": "WARN",
+  "severity": "MAJOR",
+  "note": "UNRESOLVED after 2 attempts: reverse OTS puts sam's shoulder screen-right while sam is screen-left in shot 4 (screen direction flips). Next fix (not applied, repair budget used): shots[4].shoulder: left",
+  "shot_ids": [
+   "shot_004",
+   "shot_005"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T09:35:09"
+ },
+ {
+  "scope": "shot_002",
+  "status": "PASS",
+  "severity": "MINOR",
+  "note": "measured 2.7 cm cup/island overlap at f170 is hidden behind sam's head -- not visible; accepted (1 frame)",
+  "shot_ids": [
+   "shot_002"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/still/f_0170.png",
+  "at": "2026-11-28T09:35:10"
+ },
+ {
+  "scope": "lighting",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "window sun dapples the character cards: light blotches on sleeves read as texture dirt. Option: setting.options.sun_through_window: false (or sun_strength 1.0)",
+  "shot_ids": [
+   "shot_002",
+   "shot_003",
+   "shot_004",
+   "shot_006",
+   "shot_007"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T09:35:12"
+ }
+]

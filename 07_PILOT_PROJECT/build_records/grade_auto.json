@@ -1,0 +1,321 @@
+{
+ "build_id": "P4-ac73423d85",
+ "shots": {
+  "1": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.0112,
+     "gelap": 0.0226,
+     "terbakar": 1e-05,
+     "median": 0.5827,
+     "p95": 0.6576
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0186,
+       "gelap": 0.0328,
+       "terbakar": 2e-05,
+       "median": 0.4863,
+       "p95": 0.6322
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0186,
+     "gelap": 0.0328,
+     "terbakar": 2e-05,
+     "median": 0.4863,
+     "p95": 0.6322
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0076.png"
+  },
+  "2": {
+   "override": {
+    "vinyet": 0.18,
+    "kontras": 1.03,
+    "angkat_hitam": 0.037
+   },
+   "laporan": {
+    "raw": {
+     "hitam": 0.0986,
+     "gelap": 0.1325,
+     "terbakar": 0.00031,
+     "median": 0.4785,
+     "p95": 0.6394
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.1196,
+       "gelap": 0.1573,
+       "terbakar": 0.0,
+       "median": 0.4002,
+       "p95": 0.5369
+      }
+     },
+     {
+      "override": {
+       "vinyet": 0.18,
+       "kontras": 1.03,
+       "angkat_hitam": 0.037
+      },
+      "graded": {
+       "hitam": 0.0082,
+       "gelap": 0.1299,
+       "terbakar": 0.0,
+       "median": 0.4679,
+       "p95": 0.6259
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0082,
+     "gelap": 0.1299,
+     "terbakar": 0.0,
+     "median": 0.4679,
+     "p95": 0.6259
+    },
+    "override": {
+     "vinyet": 0.18,
+     "kontras": 1.03,
+     "angkat_hitam": 0.037
+    },
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0188.png"
+  },
+  "3": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.0393,
+     "gelap": 0.0659,
+     "terbakar": 0.0,
+     "median": 0.4692,
+     "p95": 0.6449
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0529,
+       "gelap": 0.0957,
+       "terbakar": 0.0,
+       "median": 0.4131,
+       "p95": 0.5592
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0529,
+     "gelap": 0.0957,
+     "terbakar": 0.0,
+     "median": 0.4131,
+     "p95": 0.5592
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0277.png"
+  },
+  "4": {
+   "override": {
+    "vinyet": 0.18,
+    "kontras": 1.03,
+    "angkat_hitam": 0.037
+   },
+   "laporan": {
+    "raw": {
+     "hitam": 0.0556,
+     "gelap": 0.0916,
+     "terbakar": 0.00013,
+     "median": 0.5559,
+     "p95": 0.6814
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0838,
+       "gelap": 0.1081,
+       "terbakar": 0.0,
+       "median": 0.4499,
+       "p95": 0.6083
+      }
+     },
+     {
+      "override": {
+       "vinyet": 0.18,
+       "kontras": 1.03,
+       "angkat_hitam": 0.037
+      },
+      "graded": {
+       "hitam": 0.007,
+       "gelap": 0.0904,
+       "terbakar": 0.00013,
+       "median": 0.544,
+       "p95": 0.6657
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.007,
+     "gelap": 0.0904,
+     "terbakar": 0.00013,
+     "median": 0.544,
+     "p95": 0.6657
+    },
+    "override": {
+     "vinyet": 0.18,
+     "kontras": 1.03,
+     "angkat_hitam": 0.037
+    },
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0377.png"
+  },
+  "5": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.0398,
+     "gelap": 0.0634,
+     "terbakar": 0.0,
+     "median": 0.4776,
+     "p95": 0.7851
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0579,
+       "gelap": 0.0931,
+       "terbakar": 0.0,
+       "median": 0.4251,
+       "p95": 0.7302
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0579,
+     "gelap": 0.0931,
+     "terbakar": 0.0,
+     "median": 0.4251,
+     "p95": 0.7302
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0467.png"
+  },
+  "6": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.0422,
+     "gelap": 0.077,
+     "terbakar": 0.0,
+     "median": 0.4773,
+     "p95": 0.6261
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0567,
+       "gelap": 0.1059,
+       "terbakar": 0.0,
+       "median": 0.4143,
+       "p95": 0.5457
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0567,
+     "gelap": 0.1059,
+     "terbakar": 0.0,
+     "median": 0.4143,
+     "p95": 0.5457
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0533.png"
+  },
+  "7": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.036,
+     "gelap": 0.075,
+     "terbakar": 0.0,
+     "median": 0.4817,
+     "p95": 0.6301
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0541,
+       "gelap": 0.1032,
+       "terbakar": 0.0,
+       "median": 0.4212,
+       "p95": 0.5561
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0541,
+     "gelap": 0.1032,
+     "terbakar": 0.0,
+     "median": 0.4212,
+     "p95": 0.5561
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0582.png"
+  },
+  "8": {
+   "override": {},
+   "laporan": {
+    "raw": {
+     "hitam": 0.0173,
+     "gelap": 0.0309,
+     "terbakar": 2e-05,
+     "median": 0.59,
+     "p95": 0.6789
+    },
+    "langkah": [
+     {
+      "override": {},
+      "graded": {
+       "hitam": 0.0267,
+       "gelap": 0.043,
+       "terbakar": 2e-05,
+       "median": 0.4914,
+       "p95": 0.6363
+      }
+     }
+    ],
+    "akhir": {
+     "hitam": 0.0267,
+     "gelap": 0.043,
+     "terbakar": 2e-05,
+     "median": 0.4914,
+     "p95": 0.6363
+    },
+    "override": {},
+    "lolos": true
+   },
+   "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/f_0624.png"
+  }
+ }
+}

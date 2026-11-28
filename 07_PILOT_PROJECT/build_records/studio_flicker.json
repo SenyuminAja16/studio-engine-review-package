@@ -1,0 +1,155 @@
+{
+ "sumber": "~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4",
+ "status": "PASS",
+ "total": {
+  "status": "PASS",
+  "maks": 0.37,
+  "frame_maks": 338,
+  "frame_di_atas_warn": 0,
+  "batas": {
+   "warn": 1.0,
+   "fail": 2.0
+  },
+  "frame_diuji": 581
+ },
+ "per_shot": {
+  "1": {
+   "status": "PASS",
+   "maks": 0.19,
+   "frame_maks": 94,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 133,
+   "kamera": "establishing",
+   "rentang": [
+    1,
+    151
+   ]
+  },
+  "2": {
+   "status": "PASS",
+   "maks": 0.32,
+   "frame_maks": 211,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 71,
+   "kamera": "medium",
+   "rentang": [
+    152,
+    224
+   ]
+  },
+  "3": {
+   "status": "PASS",
+   "maks": 0.35,
+   "frame_maks": 231,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 103,
+   "kamera": "full",
+   "rentang": [
+    225,
+    329
+   ]
+  },
+  "4": {
+   "status": "PASS",
+   "maks": 0.37,
+   "frame_maks": 338,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 94,
+   "kamera": "ots",
+   "rentang": [
+    330,
+    425
+   ]
+  },
+  "5": {
+   "status": "PASS",
+   "maks": 0.15,
+   "frame_maks": 486,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 81,
+   "kamera": "ots",
+   "rentang": [
+    426,
+    508
+   ]
+  },
+  "6": {
+   "status": "PASS",
+   "maks": 0.29,
+   "frame_maks": 536,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 47,
+   "kamera": "mcu",
+   "rentang": [
+    509,
+    557
+   ]
+  },
+  "7": {
+   "status": "PASS",
+   "maks": 0.24,
+   "frame_maks": 565,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 47,
+   "kamera": "mcu",
+   "rentang": [
+    558,
+    606
+   ]
+  },
+  "8": {
+   "status": "PASS",
+   "maks": 0.2,
+   "frame_maks": 608,
+   "frame_di_atas_warn": 0,
+   "batas": {
+    "warn": 1.0,
+    "fail": 2.0
+   },
+   "frame_diuji": 5,
+   "kamera": "ending",
+   "rentang": [
+    607,
+    642
+   ]
+  }
+ },
+ "dikecualikan_fade": [
+  [
+   1,
+   16
+  ],
+  [
+   614,
+   642
+  ]
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "entries": [
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 20.9,
+   "at": "2026-11-28T09:25:51"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 23.7,
+   "at": "2026-11-28T09:26:15",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 23.7,
+   "at": "2026-11-28T09:26:38",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 7.0,
+   "at": "2026-11-28T09:27:34"
+  },
+  {
+   "tool": "render.still",
+   "cost": "gpu_local",
+   "seconds": 25.9,
+   "at": "2026-11-28T09:28:43",
+   "frames": [
+    329,
+    508,
+    607
+   ],
+   "pct": 100,
+   "samples": 32
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 20.7,
+   "at": "2026-11-28T09:29:56"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 24.2,
+   "at": "2026-11-28T09:30:21",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 19.0,
+   "at": "2026-11-28T09:30:40",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.5,
+   "at": "2026-11-28T09:30:45"
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 21.9,
+   "at": "2026-11-28T09:31:44"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 24.7,
+   "at": "2026-11-28T09:32:08",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 19.6,
+   "at": "2026-11-28T09:32:28",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.8,
+   "at": "2026-11-28T09:32:34"
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 21.6,
+   "at": "2026-11-28T09:33:13"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 22.8,
+   "at": "2026-11-28T09:33:36",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 19.1,
+   "at": "2026-11-28T09:33:55",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.3,
+   "at": "2026-11-28T09:34:01"
+  },
+  {
+   "tool": "render.still",
+   "cost": "gpu_local",
+   "seconds": 10.9,
+   "at": "2026-11-28T09:34:19",
+   "frames": [
+    170
+   ],
+   "pct": 100,
+   "samples": 32
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 22.3,
+   "at": "2026-11-28T09:51:09"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 23.8,
+   "at": "2026-11-28T09:51:33",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 17.9,
+   "at": "2026-11-28T09:51:51",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.7,
+   "at": "2026-11-28T09:51:57"
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 18.3,
+   "at": "2026-11-28T10:05:45"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 23.7,
+   "at": "2026-11-28T10:06:08",
+   "frames": 642
+  },
+  {
+   "tool": "render.contact_sheet",
+   "cost": "gpu_local",
+   "seconds": 21.3,
+   "at": "2026-11-28T10:06:30",
+   "shots": 8,
+   "pct": 50,
+   "samples": 16
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.3,
+   "at": "2026-11-28T10:16:56"
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 17.7,
+   "at": "2026-11-28T10:21:26"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 24.0,
+   "at": "2026-11-28T10:21:50",
+   "frames": 642
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 0.0,
+   "at": "2026-11-28T10:22:04"
+  },
+  {
+   "tool": "render.final",
+   "cost": "gpu_remote",
+   "seconds": 1627.1,
+   "at": "2026-11-28T10:49:12",
+   "frames": [
+    1,
+    642
+   ],
+   "n": 642,
+   "location": "colab"
+  },
+  {
+   "tool": "video.assemble",
+   "cost": "cpu_heavy",
+   "seconds": 57.3,
+   "at": "2026-11-28T10:50:09"
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.3,
+   "at": "2026-11-28T10:50:14"
+  },
+  {
+   "tool": "pipeline.scene",
+   "cost": "cpu_heavy",
+   "seconds": 18.0,
+   "at": "2026-11-28T10:55:21"
+  },
+  {
+   "tool": "cache.fingerprint",
+   "cost": "cpu_light",
+   "seconds": 23.6,
+   "at": "2026-11-28T10:55:44",
+   "frames": 642
+  },
+  {
+   "tool": "video.assemble",
+   "cost": "cpu_heavy",
+   "seconds": 61.8,
+   "at": "2026-11-28T10:56:59"
+  },
+  {
+   "tool": "qc:validasi_interaksi.py",
+   "cost": "cpu_heavy",
+   "seconds": 4.4,
+   "at": "2026-11-28T10:57:04"
+  }
+ ],
+ "repairs": {
+  "action0:collision:held_prop_world": 1,
+  "shot_005:continuity:180_line": 1,
+  "shot_006:contact_sheet": 1,
+  "shot_007:contact_sheet": 1,
+  "sam:collision:held_prop_world": 1
+ }
+}

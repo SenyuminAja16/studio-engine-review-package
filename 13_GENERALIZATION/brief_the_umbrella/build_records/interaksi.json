@@ -1,0 +1,77 @@
+{
+ "frames": 581,
+ "props": {},
+ "ik_miss": [],
+ "notes": [],
+ "fase": [],
+ "jadwal": [],
+ "serah_terima": [],
+ "per_frame": {},
+ "rotasi_lengan_bawah": [],
+ "transisi_kepemilikan": [],
+ "timeline": {},
+ "lompatan_di_potongan_kamera_m": {},
+ "build_id": "P4-b398d0ee63",
+ "aus_material": {
+  "aktif": true,
+  "jumlah": 9,
+  "material": [
+   "bambu",
+   "beton",
+   "cat_putih",
+   "kayu",
+   "kayu_tua",
+   "logam",
+   "papan",
+   "pot",
+   "tiang"
+  ]
+ },
+ "rim_tokoh": {
+  "sumber": [
+   {
+    "jenis": "titik",
+    "pos": [
+     -3.1500000953674316,
+     22.0,
+     5.900000095367432
+    ],
+    "warna": [
+     0.8600000143051147,
+     0.9200000166893005,
+     1.0
+    ],
+    "kuat": 42.97183463481174,
+    "gain": 1.3,
+    "nama": "L_SPOT.001"
+   },
+   {
+    "jenis": "arah",
+    "arah": [
+     0.13302230834960938,
+     0.7544065117835999,
+     0.6427876353263855
+    ],
+    "warna": [
+     0.44999998807907104,
+     0.6000000238418579,
+     1.0
+    ],
+    "gain": 0.13500000536441803,
+    "nama": "L_SUN"
+   }
+  ],
+  "per_tokoh": {
+   "maya": {
+    "k_maks": 0.621,
+    "k_rata2": 0.15,
+    "frame_rim_aktif": 303
+   },
+   "leo": {
+    "k_maks": 0.772,
+    "k_rata2": 0.196,
+    "frame_rim_aktif": 303
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,2,70,70,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:00.44,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}It{\c&HFFFFFF&} started raining
+Dialogue: 0,0:00:00.44,0:00:00.78,Cap,,0,0,0,,It {\c&H0000D4FF&}started{\c&HFFFFFF&} raining
+Dialogue: 0,0:00:00.78,0:00:01.14,Cap,,0,0,0,,It started {\c&H0000D4FF&}raining{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.14,0:00:01.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}the{\c&HFFFFFF&} minute Maya
+Dialogue: 0,0:00:01.21,0:00:01.55,Cap,,0,0,0,,the {\c&H0000D4FF&}minute{\c&HFFFFFF&} Maya
+Dialogue: 0,0:00:01.55,0:00:01.84,Cap,,0,0,0,,the minute {\c&H0000D4FF&}Maya{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.84,0:00:02.09,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}missed{\c&HFFFFFF&} her bus.
+Dialogue: 0,0:00:02.09,0:00:02.20,Cap,,0,0,0,,missed {\c&H0000D4FF&}her{\c&HFFFFFF&} bus.
+Dialogue: 0,0:00:02.20,0:00:02.89,Cap,,0,0,0,,missed her {\c&H0000D4FF&}bus.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.71,0:00:04.43,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Hey!{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.43,0:00:04.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}There's{\c&HFFFFFF&} room under
+Dialogue: 0,0:00:04.75,0:00:04.93,Cap,,0,0,0,,There's {\c&H0000D4FF&}room{\c&HFFFFFF&} under
+Dialogue: 0,0:00:04.93,0:00:05.14,Cap,,0,0,0,,There's room {\c&H0000D4FF&}under{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.14,0:00:05.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}here.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.49,0:00:06.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}A{\c&HFFFFFF&} stranger
+Dialogue: 0,0:00:06.65,0:00:07.57,Cap,,0,0,0,,A {\c&H0000D4FF&}stranger{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.57,0:00:07.59,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}a{\c&HFFFFFF&} shop awning
+Dialogue: 0,0:00:07.59,0:00:07.94,Cap,,0,0,0,,a {\c&H0000D4FF&}shop{\c&HFFFFFF&} awning
+Dialogue: 0,0:00:07.94,0:00:08.43,Cap,,0,0,0,,a shop {\c&H0000D4FF&}awning{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.43,0:00:08.52,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}and{\c&HFFFFFF&} ten minutes
+Dialogue: 0,0:00:08.52,0:00:08.74,Cap,,0,0,0,,and {\c&H0000D4FF&}ten{\c&HFFFFFF&} minutes
+Dialogue: 0,0:00:08.74,0:00:09.02,Cap,,0,0,0,,and ten {\c&H0000D4FF&}minutes{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.02,0:00:09.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}of{\c&HFFFFFF&} rain.
+Dialogue: 0,0:00:09.13,0:00:09.69,Cap,,0,0,0,,of {\c&H0000D4FF&}rain.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.52,0:00:10.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}I'm{\c&HFFFFFF&} Maya
+Dialogue: 0,0:00:10.83,0:00:11.26,Cap,,0,0,0,,I'm {\c&H0000D4FF&}Maya{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.26,0:00:11.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}by{\c&HFFFFFF&} the way.
+Dialogue: 0,0:00:11.45,0:00:11.56,Cap,,0,0,0,,by {\c&H0000D4FF&}the{\c&HFFFFFF&} way.
+Dialogue: 0,0:00:11.56,0:00:12.15,Cap,,0,0,0,,by the {\c&H0000D4FF&}way.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.99,0:00:13.77,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Leo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.77,0:00:13.93,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}The{\c&HFFFFFF&} bus is
+Dialogue: 0,0:00:13.93,0:00:14.19,Cap,,0,0,0,,The {\c&H0000D4FF&}bus{\c&HFFFFFF&} is
+Dialogue: 0,0:00:14.19,0:00:14.39,Cap,,0,0,0,,The bus {\c&H0000D4FF&}is{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.39,0:00:14.79,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}always{\c&HFFFFFF&} late on
+Dialogue: 0,0:00:14.79,0:00:15.03,Cap,,0,0,0,,always {\c&H0000D4FF&}late{\c&HFFFFFF&} on
+Dialogue: 0,0:00:15.03,0:00:15.15,Cap,,0,0,0,,always late {\c&H0000D4FF&}on{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.15,0:00:16.00,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Tuesdays.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.81,0:00:17.11,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Some{\c&HFFFFFF&} delays are
+Dialogue: 0,0:00:17.11,0:00:17.47,Cap,,0,0,0,,Some {\c&H0000D4FF&}delays{\c&HFFFFFF&} are
+Dialogue: 0,0:00:17.47,0:00:17.59,Cap,,0,0,0,,Some delays {\c&H0000D4FF&}are{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.59,0:00:17.82,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}worth{\c&HFFFFFF&} waiting for.
+Dialogue: 0,0:00:17.82,0:00:18.14,Cap,,0,0,0,,worth {\c&H0000D4FF&}waiting{\c&HFFFFFF&} for.
+Dialogue: 0,0:00:18.14,0:00:18.76,Cap,,0,0,0,,worth waiting {\c&H0000D4FF&}for.{\c&HFFFFFF&}

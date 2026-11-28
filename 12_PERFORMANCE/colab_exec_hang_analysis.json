@@ -1,0 +1,319 @@
+{
+ "source": "~/.config/colab-cli/colab.log (not included: contains request headers); derived counts only",
+ "log_span": [
+  "2026-10-17 12:34:04.030000",
+  "2026-11-28 10:48:53.836000"
+ ],
+ "total_kernel_connections": 2791,
+ "handshake_le_10s": {
+  "connections": 2680,
+  "no_stop_within_200s": 204
+ },
+ "handshake_gt_10s": {
+  "connections": 60,
+  "no_stop_within_200s": 52
+ },
+ "caveat": "'no_stop_within_200s' in the fast group also counts legitimately long commands (VM setup, old foreground renders); it is not a hang count",
+ "slow_handshakes": [
+  {
+   "start": "2026-10-17 22:42:32.665000",
+   "handshake_s": 16.0,
+   "hung": true
+  },
+  {
+   "start": "2026-10-18 00:45:11.557000",
+   "handshake_s": 18.6,
+   "hung": true
+  },
+  {
+   "start": "2026-10-18 01:55:25.550000",
+   "handshake_s": 16.9,
+   "hung": true
+  },
+  {
+   "start": "2026-10-18 21:27:35.803000",
+   "handshake_s": 32.7,
+   "hung": true
+  },
+  {
+   "start": "2026-10-20 09:49:22.687000",
+   "handshake_s": 26.5,
+   "hung": true
+  },
+  {
+   "start": "2026-10-21 16:22:53.831000",
+   "handshake_s": 42.3,
+   "hung": false
+  },
+  {
+   "start": "2026-10-31 18:40:14.616000",
+   "handshake_s": 17.9,
+   "hung": true
+  },
+  {
+   "start": "2026-10-31 18:43:46.912000",
+   "handshake_s": 14.3,
+   "hung": true
+  },
+  {
+   "start": "2026-10-31 18:47:15.518000",
+   "handshake_s": 14.4,
+   "hung": true
+  },
+  {
+   "start": "2026-10-31 18:52:40.711000",
+   "handshake_s": 12.3,
+   "hung": true
+  },
+  {
+   "start": "2026-10-31 18:55:16.825000",
+   "handshake_s": 22.6,
+   "hung": true
+  },
+  {
+   "start": "2026-11-13 15:58:30.791000",
+   "handshake_s": 18.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-15 10:44:16.638000",
+   "handshake_s": 16.0,
+   "hung": true
+  },
+  {
+   "start": "2026-11-18 11:04:50.221000",
+   "handshake_s": 15.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-20 12:48:55.910000",
+   "handshake_s": 18.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-20 13:04:37.091000",
+   "handshake_s": 19.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-21 10:09:38.346000",
+   "handshake_s": 19.9,
+   "hung": true
+  },
+  {
+   "start": "2026-11-21 10:15:32.283000",
+   "handshake_s": 11.5,
+   "hung": true
+  },
+  {
+   "start": "2026-11-21 16:25:21.333000",
+   "handshake_s": 10.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 16:06:21.552000",
+   "handshake_s": 14.1,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 17:45:08.211000",
+   "handshake_s": 18.8,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 18:06:08.815000",
+   "handshake_s": 12.1,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 18:10:08.863000",
+   "handshake_s": 19.9,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 18:15:59.110000",
+   "handshake_s": 13.8,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 18:29:21.012000",
+   "handshake_s": 14.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-22 18:35:45.119000",
+   "handshake_s": 17.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-24 10:50:14.588000",
+   "handshake_s": 13.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 10:20:19.231000",
+   "handshake_s": 16.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 11:04:32.370000",
+   "handshake_s": 29.6,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 11:36:59.823000",
+   "handshake_s": 12.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 13:56:21.918000",
+   "handshake_s": 12.9,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 14:16:27.432000",
+   "handshake_s": 16.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 19:19:58.801000",
+   "handshake_s": 10.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 19:44:47.464000",
+   "handshake_s": 14.0,
+   "hung": true
+  },
+  {
+   "start": "2026-11-26 20:17:03.338000",
+   "handshake_s": 14.6,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 00:20:31.758000",
+   "handshake_s": 11.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 00:26:51.544000",
+   "handshake_s": 12.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 07:56:27.558000",
+   "handshake_s": 25.3,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 08:11:21.233000",
+   "handshake_s": 40.6,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:19:28.141000",
+   "handshake_s": 28.9,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:23:37.075000",
+   "handshake_s": 35.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:31:55.610000",
+   "handshake_s": 20.3,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 08:35:14.844000",
+   "handshake_s": 27.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:42:44.217000",
+   "handshake_s": 38.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:46:11.250000",
+   "handshake_s": 28.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:50:32.206000",
+   "handshake_s": 36.8,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 08:53:27.971000",
+   "handshake_s": 30.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 08:58:37.298000",
+   "handshake_s": 10.3,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 15:46:35.966000",
+   "handshake_s": 37.9,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 15:48:30.941000",
+   "handshake_s": 13.1,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 15:53:33.174000",
+   "handshake_s": 20.8,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 20:04:54.882000",
+   "handshake_s": 17.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 20:07:31.291000",
+   "handshake_s": 24.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 20:14:17.611000",
+   "handshake_s": 37.4,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 20:16:36.660000",
+   "handshake_s": 23.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 20:33:32.090000",
+   "handshake_s": 19.2,
+   "hung": true
+  },
+  {
+   "start": "2026-11-27 20:38:02.783000",
+   "handshake_s": 23.5,
+   "hung": false
+  },
+  {
+   "start": "2026-11-27 20:43:24.228000",
+   "handshake_s": 18.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-28 10:24:25.197000",
+   "handshake_s": 30.7,
+   "hung": true
+  },
+  {
+   "start": "2026-11-28 10:29:59.592000",
+   "handshake_s": 36.8,
+   "hung": true
+  }
+ ]
+}

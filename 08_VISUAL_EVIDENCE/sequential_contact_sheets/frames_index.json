@@ -1,0 +1,776 @@
+[
+{
+"frame": 1,
+"timecode": "00:00.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 6,
+"timecode": "00:00.17",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 11,
+"timecode": "00:00.33",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 16,
+"timecode": "00:00.50",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 21,
+"timecode": "00:00.67",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 26,
+"timecode": "00:00.83",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 31,
+"timecode": "00:01.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 36,
+"timecode": "00:01.17",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 41,
+"timecode": "00:01.33",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 46,
+"timecode": "00:01.50",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 51,
+"timecode": "00:01.67",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 56,
+"timecode": "00:01.83",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 61,
+"timecode": "00:02.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 66,
+"timecode": "00:02.17",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 71,
+"timecode": "00:02.33",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 76,
+"timecode": "00:02.50",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 81,
+"timecode": "00:02.67",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 86,
+"timecode": "00:02.83",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 91,
+"timecode": "00:03.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 96,
+"timecode": "00:03.17",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 101,
+"timecode": "00:03.33",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 106,
+"timecode": "00:03.50",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 111,
+"timecode": "00:03.67",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 116,
+"timecode": "00:03.83",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 121,
+"timecode": "00:04.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 126,
+"timecode": "00:04.17",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 131,
+"timecode": "00:04.33",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 136,
+"timecode": "00:04.50",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 141,
+"timecode": "00:04.67",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 146,
+"timecode": "00:04.83",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 151,
+"timecode": "00:05.00",
+"shot": "shot_001",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 156,
+"timecode": "00:05.17",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 161,
+"timecode": "00:05.33",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 166,
+"timecode": "00:05.50",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 171,
+"timecode": "00:05.67",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 176,
+"timecode": "00:05.83",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 181,
+"timecode": "00:06.00",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 186,
+"timecode": "00:06.17",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 191,
+"timecode": "00:06.33",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 196,
+"timecode": "00:06.50",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 201,
+"timecode": "00:06.67",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 206,
+"timecode": "00:06.83",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 211,
+"timecode": "00:07.00",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 216,
+"timecode": "00:07.17",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 221,
+"timecode": "00:07.33",
+"shot": "shot_002",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 226,
+"timecode": "00:07.50",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 231,
+"timecode": "00:07.67",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 236,
+"timecode": "00:07.83",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 241,
+"timecode": "00:08.00",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 246,
+"timecode": "00:08.17",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 251,
+"timecode": "00:08.33",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 256,
+"timecode": "00:08.50",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 261,
+"timecode": "00:08.67",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 266,
+"timecode": "00:08.83",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 271,
+"timecode": "00:09.00",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 276,
+"timecode": "00:09.17",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 281,
+"timecode": "00:09.33",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 286,
+"timecode": "00:09.50",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 291,
+"timecode": "00:09.67",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 296,
+"timecode": "00:09.83",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 301,
+"timecode": "00:10.00",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 306,
+"timecode": "00:10.17",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 311,
+"timecode": "00:10.33",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 316,
+"timecode": "00:10.50",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 321,
+"timecode": "00:10.67",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 326,
+"timecode": "00:10.83",
+"shot": "shot_003",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 331,
+"timecode": "00:11.00",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 336,
+"timecode": "00:11.17",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 341,
+"timecode": "00:11.33",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 346,
+"timecode": "00:11.50",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 351,
+"timecode": "00:11.67",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 356,
+"timecode": "00:11.83",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 361,
+"timecode": "00:12.00",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 366,
+"timecode": "00:12.17",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 371,
+"timecode": "00:12.33",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 376,
+"timecode": "00:12.50",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 381,
+"timecode": "00:12.67",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 386,
+"timecode": "00:12.83",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 391,
+"timecode": "00:13.00",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 396,
+"timecode": "00:13.17",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 401,
+"timecode": "00:13.33",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 406,
+"timecode": "00:13.50",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 411,
+"timecode": "00:13.67",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 416,
+"timecode": "00:13.83",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 421,
+"timecode": "00:14.00",
+"shot": "shot_004",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 426,
+"timecode": "00:14.17",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 431,
+"timecode": "00:14.33",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 436,
+"timecode": "00:14.50",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 441,
+"timecode": "00:14.67",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 446,
+"timecode": "00:14.83",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 451,
+"timecode": "00:15.00",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 456,
+"timecode": "00:15.17",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 461,
+"timecode": "00:15.33",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 466,
+"timecode": "00:15.50",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 471,
+"timecode": "00:15.67",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 476,
+"timecode": "00:15.83",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 481,
+"timecode": "00:16.00",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 486,
+"timecode": "00:16.17",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 491,
+"timecode": "00:16.33",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 496,
+"timecode": "00:16.50",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 501,
+"timecode": "00:16.67",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 506,
+"timecode": "00:16.83",
+"shot": "shot_005",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 511,
+"timecode": "00:17.00",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 516,
+"timecode": "00:17.17",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 521,
+"timecode": "00:17.33",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 526,
+"timecode": "00:17.50",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 531,
+"timecode": "00:17.67",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 536,
+"timecode": "00:17.83",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 541,
+"timecode": "00:18.00",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 546,
+"timecode": "00:18.17",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 551,
+"timecode": "00:18.33",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 556,
+"timecode": "00:18.50",
+"shot": "shot_006",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 561,
+"timecode": "00:18.67",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 566,
+"timecode": "00:18.83",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 571,
+"timecode": "00:19.00",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 576,
+"timecode": "00:19.17",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 581,
+"timecode": "00:19.33",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 586,
+"timecode": "00:19.50",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 591,
+"timecode": "00:19.67",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 596,
+"timecode": "00:19.83",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 601,
+"timecode": "00:20.00",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 606,
+"timecode": "00:20.17",
+"shot": "shot_007",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 611,
+"timecode": "00:20.33",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 616,
+"timecode": "00:20.50",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 621,
+"timecode": "00:20.67",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 626,
+"timecode": "00:20.83",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 631,
+"timecode": "00:21.00",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 636,
+"timecode": "00:21.17",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+},
+{
+"frame": 641,
+"timecode": "00:21.33",
+"shot": "shot_008",
+"build_id": "P4-ac73423d85"
+}
+]

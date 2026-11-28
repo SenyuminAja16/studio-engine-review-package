@@ -1,0 +1,229 @@
+{
+ "frame": [
+  1,
+  642,
+  2
+ ],
+ "ringkasan": {
+  "wajah_terhalang_shot1": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 15
+  },
+  "wajah_terhalang_shot2": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 7
+  },
+  "kedalaman_min_benda_m": {
+   "min": -0.3866,
+   "maks": 0.8698,
+   "rata2": 0.0801,
+   "n": 166
+  },
+  "jarak_tangan_ke_benda_px": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 166
+  },
+  "lapisan_belakang_tak_tertutup": {
+   "min": 175,
+   "maks": 175,
+   "rata2": 175.0,
+   "n": 1
+  },
+  "wajah_terhalang_shot3": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 11
+  },
+  "kedalaman_maks_benda_belakang_m": {
+   "min": -1.152,
+   "maks": -0.0908,
+   "rata2": -0.2699,
+   "n": 18
+  },
+  "wajah_terhalang_shot6": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 5
+  },
+  "wajah_terhalang_shot7": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 5
+  },
+  "wajah_terhalang_shot8": {
+   "min": 0.0,
+   "maks": 0.0,
+   "rata2": 0.0,
+   "n": 3
+  }
+ },
+ "jumlah_pelanggaran": {
+  "lapisan": 3
+ },
+ "pelanggaran": {
+  "lapisan": [
+   [
+    169,
+    "benda_kopi_sam_0",
+    -0.387,
+    "sam_kepala"
+   ],
+   [
+    171,
+    "benda_kopi_sam_0",
+    -0.266,
+    "sam_kepala"
+   ],
+   [
+    173,
+    "benda_kopi_sam_0",
+    -0.121,
+    "sam_kepala"
+   ]
+  ]
+ },
+ "lompatan_benda_di_potongan_kamera_m": {
+  "benda_kopi_sam_0": [
+   [
+    225,
+    0.0001
+   ],
+   [
+    330,
+    0.0065
+   ],
+   [
+    426,
+    0.0148
+   ],
+   [
+    509,
+    0.0372
+   ],
+   [
+    558,
+    0.001
+   ],
+   [
+    607,
+    0.0052
+   ]
+  ]
+ },
+ "ik_meleset": 3,
+ "status": {
+  "lapisan:lapisan+lapisan_belakang": {
+   "status": "WARN",
+   "kategori": "geometri",
+   "pelanggaran": 3,
+   "sampel": 184
+  },
+  "melayang:melayang": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 166
+  },
+  "genggam:genggam_meleset+telapak_genggam_tersembunyi": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 166
+  },
+  "lapisan:lengan_tersembunyi_saat_memegang": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 184
+  },
+  "sutil:sutil_di_luar_wajan": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "geometri",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "dudukan:pantat_tidak_di_dudukan+dingklik_memotong_tokoh": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "geometri",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "tembus:tembus_tubuh": {
+   "status": "PASS",
+   "kategori": "geometri",
+   "pelanggaran": 0,
+   "sampel": 2
+  },
+  "wajah:wajah_terhalang": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 46
+  },
+  "pandang:pandang_ke_kamera_saat_masak": {
+   "status": "NOT_APPLICABLE",
+   "kategori": "performa",
+   "alasan": "tidak ada sampel yang relevan di rentang frame ini"
+  },
+  "efek_wajah:efek_menutupi_wajah": {
+   "status": "PASS",
+   "kategori": "layar",
+   "pelanggaran": 0,
+   "sampel": 64
+  },
+  "temporal:lompatan_benda": {
+   "status": "NOT_TESTED",
+   "kategori": "temporal",
+   "alasan": "butuh frame berurutan (langkah 1)"
+  },
+  "rencana_mulut:dialog_tanpa_gerak_mulut": {
+   "status": "PASS",
+   "kategori": "rencana",
+   "pelanggaran": 0,
+   "sampel": 3
+  },
+  "kedip:emosi_tanpa_kedip": {
+   "status": "PASS",
+   "kategori": "rencana",
+   "pelanggaran": 0,
+   "sampel": 2
+  },
+  "orientasi_genggam:kopi_sam_0": {
+   "status": "NOT_TESTED",
+   "kategori": "genggam",
+   "alasan": "butuh semua frame (langkah 1)"
+  },
+  "render_crush": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  },
+  "render_alpha": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  },
+  "audio_sinkron": {
+   "status": "NOT_TESTED",
+   "kategori": "render",
+   "alasan": "diuji di luar Blender: scripts/dev/qa_render.py"
+  }
+ },
+ "status_ringkas": {
+  "PASS": 8,
+  "WARN": 1,
+  "FAIL": 0,
+  "NOT_TESTED": 5,
+  "NOT_APPLICABLE": 3
+ },
+ "efek_jaga_wajah_build": null,
+ "build_id": "P4-ac73423d85",
+ "catatan": "PASS validator bukan bukti visual: lihat still diagnostik dengan build_id yang sama."
+}

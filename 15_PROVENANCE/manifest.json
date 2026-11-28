@@ -1,0 +1,60 @@
+{
+ "build_id": "P4-ac73423d85",
+ "story": "pilot_spare_cup",
+ "inputs": {
+  "git_commit": "55d59325a756efea57ef89d69d726d0176d9ba20",
+  "source_hash": "33ed4af9a89e9c8f885c2ee76b5af96c8bb6d4aecf93b746557e99728283f000",
+  "source_files": 43,
+  "story_hash": "5741ca6d3dd579e43a694ff66a6af0033ea4aeded23b11ad802af785b8b729fe",
+  "timeline_hash": "7f50f0b988a2d1c8e8b6b45cb6a9ea710ad4fbe533e5ac709ada7411f2c34307",
+  "characters": {
+   "sam": {
+    "chars_version": 21,
+    "spec_hash": "3f8397e4ae8805f4",
+    "rig_hash": "fdf22f8926ddd695",
+    "n_files": 122
+   },
+   "priya": {
+    "chars_version": 21,
+    "spec_hash": "8f2d44f531b0956c",
+    "rig_hash": "63155a4c9517c11a",
+    "n_files": 122
+   }
+  },
+  "asset_manifest_hash": "57c42af21291f3fd43060fdfeaca3b68e7ceea60a5c5c0f354ec85e695e2a443",
+  "plan_hash": "53d57866767d46fd2349f1d438cd850f681f57bb8e16eeeb61878b2685df84f9",
+  "tools_hash": "26d29155e6aa50d43f7fc30b9559f2e7d255e948b409aed614951289f3c7c8a6"
+ },
+ "scene_build": {
+  "dimulai": "2026-11-28T10:55:03+0700",
+  "blender": "Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:31:21)",
+  "selesai": "2026-11-28T10:55:21+0700",
+  "durasi_dtk": 17.9,
+  "scene_blend_sha256": "71796b3012fcc4f40eb30cc84503a9da02c3ea75196c3ff11ca3346cb591b9ad"
+ },
+ "host": {
+  "python": "3.14.4",
+  "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+ },
+ "outputs": [
+  {
+   "file": "projects/pilot_spare_cup/output/pilot_spare_cup.mp4",
+   "kind": "video",
+   "build_id": "P4-ac73423d85",
+   "frame": null,
+   "shot": null,
+   "settings": {
+    "frames_build_ids": [
+     "P4-ac73423d85"
+    ],
+    "mode": "penuh",
+    "provenance": {
+     "status": "PASS",
+     "chunks": 1
+    }
+   },
+   "sha256": "ed0ef1688d4884c9660b30c6f75cb424171af4c27e348df62b96de688dd8cec7",
+   "dibuat": "2026-11-28T10:56:59+0700"
+  }
+ ]
+}

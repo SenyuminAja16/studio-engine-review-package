@@ -1,0 +1,36 @@
+  narasi total 21.4 detik, 6 baris
+  8 shot, 2 tokoh, 642 frame
+  scene up to date [build P4-209fd24445] -- skipped
+  audio: musik 'haru', 2 efek suara
+  subtitle: 21 potongan
+  642 frame perlu dirender (build P4-209fd24445)
+  render klip frame 1-642 (642 frame) [GPU Colab]
+  [colab] meminta GPU G4 ...
+  [colab] G4 tidak tersedia (39d5b69........&variant=GPU&accelerator=G4: Service Unavailable)
+  [colab] meminta GPU L4 ...
+  [colab] siap: Hardware: L4
+  [colab] unggah adegan (17.1 MB)
+    [colab] potongan 1-120 bermasalah (timeout 240 dtk); coba ambil hasil
+    [colab] 120/642 frame, 5.1 dtk/frame, sisa ~44 menit
+    [colab] 240/642 frame, 3.3 dtk/frame, sisa ~22 menit
+    [colab] 360/642 frame, 2.7 dtk/frame, sisa ~13 menit
+    [colab] 480/642 frame, 2.5 dtk/frame, sisa ~7 menit
+    [colab] 600/642 frame, 2.4 dtk/frame, sisa ~2 menit
+    [colab] 642/642 frame, 2.3 dtk/frame, sisa ~0 menit
+  provenance frame 1-642: PASS (6 potongan bermetadata)
+  grading shot 1: hitam RAW 1.1% -> graded 1.9%
+  grading shot 2: hitam RAW 9.9% -> graded 0.8% (koreksi {'vinyet': 0.18, 'kontras': 1.03, 'angkat_hitam': 0.037})
+  grading shot 3: hitam RAW 3.9% -> graded 5.3%
+  grading shot 4: hitam RAW 5.6% -> graded 0.7% (koreksi {'vinyet': 0.18, 'kontras': 1.03, 'angkat_hitam': 0.037})
+  grading shot 5: hitam RAW 4.0% -> graded 5.8%
+  grading shot 6: hitam RAW 4.2% -> graded 5.7%
+  grading shot 7: hitam RAW 3.6% -> graded 5.4%
+  grading shot 8: hitam RAW 1.7% -> graded 2.7%
+  VIDEO: ~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4
+[ERROR/FAIL] pipeline.run  (pilot_spare_cup, build P4-209fd24445)
+  stages OK: voice, characters, plan, scene, audio, subtitles, render, video, qc; stopped: stage qc: 1 BLOCKER finding(s) -- fix production.yaml first
+  - FAIL BLOCKER provenance:config_hash_sama shot_001: config_hash_sama: FAIL
+  error: stage qc: 1 BLOCKER finding(s) -- fix production.yaml first
+  warning: Colab VM may still be running: run `python -m studio tools run render.cancel` when the render queue is finished (idle VMs burn compute units)
+  artifacts: projects/pilot_spare_cup/build/fingerprints/P4-209fd24445.json, projects/pilot_spare_cup/output/pilot_spare_cup.mp4, projects/pilot_spare_cup/studio/qc/report_P4-209fd24445.json, projects/pilot_spare_cup/studio/qc/report_P4-209fd24445.md
+  metrics: {"frames": 642, "duration_s": 21.36, "shots": 8}

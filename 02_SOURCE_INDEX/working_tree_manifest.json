@@ -1,0 +1,607 @@
+{
+ "baseline_commit": "55d59325a756efea57ef89d69d726d0176d9ba20",
+ "branch": "studio-foundation",
+ "note": "uncommitted working tree at package time; project build/output excluded",
+ "files": [
+  {
+   "path": ".gitignore",
+   "git": "modified",
+   "sha256": "be4c809c4da1b15cf93d768f4df528249b5dc1d3c6b3008f10153749146c9ade",
+   "bytes": 863
+  },
+  {
+   "path": "engine/audio.py",
+   "git": "modified",
+   "sha256": "874defaafed1064de876ed8f9eb077747ab4eefde101c544784e1e0b1268daa8",
+   "bytes": 9976
+  },
+  {
+   "path": "engine/bl_utils.py",
+   "git": "modified",
+   "sha256": "c0def169fae33830dff542ba67bfb7f457496888161449e40e4abdb9ea3272d2",
+   "bytes": 22746
+  },
+  {
+   "path": "engine/chars.py",
+   "git": "modified",
+   "sha256": "b7ae5be174ed3718dc394de1a66066aad4e1778668a25b0e83ea6b73431cfa6d",
+   "bytes": 56539
+  },
+  {
+   "path": "engine/colab/remote.py",
+   "git": "modified",
+   "sha256": "189131550b273aaf84f2e31b74844359fdd5493a21d192838babbb6be10aee49",
+   "bytes": 14825
+  },
+  {
+   "path": "engine/locations.py",
+   "git": "modified",
+   "sha256": "d2c7c96a695deab3af6a56cb519ec357924006d9ffdd4334a4e1aab8a1a4febd",
+   "bytes": 4474
+  },
+  {
+   "path": "engine/manifest.py",
+   "git": "modified",
+   "sha256": "036e5665fcac154548d6f903c4dc6bd0a71dfe2f693d68058b9b37485cf309f3",
+   "bytes": 7880
+  },
+  {
+   "path": "engine/palette.py",
+   "git": "modified",
+   "sha256": "afe425e998bf545f7e67454d6a574ca23095d1a09ef3930fac81b7a7f5016dd8",
+   "bytes": 3870
+  },
+  {
+   "path": "engine/seats.py",
+   "git": "modified",
+   "sha256": "33056fe7b39c113566fd0d28b8d20b12457d6966d05cbcb8b8c4cb06dcb974dd",
+   "bytes": 2674
+  },
+  {
+   "path": "engine/sets/atmosfer.py",
+   "git": "modified",
+   "sha256": "1e378ade4c821c07908e3afa2e96647d0bb5c7e94a7fbe6815b03e164b6face3",
+   "bytes": 12820
+  },
+  {
+   "path": "engine/sets/kit.py",
+   "git": "modified",
+   "sha256": "fc02d7425560088ba86c2c7120bc687207121f7986fccee59cb055d9825cc5a4",
+   "bytes": 91506
+  },
+  {
+   "path": ".claude/agents/qc-reviewer.md",
+   "git": "untracked",
+   "sha256": "bf22fdb089f8644329c9564b829e9c94723727f52b431926b4463a58bd024284",
+   "bytes": 836
+  },
+  {
+   "path": ".claude/agents/researcher.md",
+   "git": "untracked",
+   "sha256": "c8a6c1d361b2c9f97b396ffc33772d743b9b26fb9f5ae9a00e402295973bef3e",
+   "bytes": 599
+  },
+  {
+   "path": ".claude/skills/art-direction/SKILL.md",
+   "git": "untracked",
+   "sha256": "9539c45d0980357382c2806bf93620f0dbe0c26c25844b57b4c43e86d81ff9eb",
+   "bytes": 1399
+  },
+  {
+   "path": ".claude/skills/character-animation/SKILL.md",
+   "git": "untracked",
+   "sha256": "6d8eefff71277460d1f9ec21a5d879fc07e45a1f5404b1abac63defb258aad28",
+   "bytes": 1357
+  },
+  {
+   "path": ".claude/skills/character-design/SKILL.md",
+   "git": "untracked",
+   "sha256": "2d84f20c5a6edd8b8e10bcac612c167cf550f4cb4485191d7916c527edbe2f41",
+   "bytes": 1230
+  },
+  {
+   "path": ".claude/skills/cinematography/SKILL.md",
+   "git": "untracked",
+   "sha256": "369f8ae841930b6800efb7f5b2992b38cc214d78d4d0ce84ee37be1e08956669",
+   "bytes": 1372
+  },
+  {
+   "path": ".claude/skills/direction-and-storyboard/SKILL.md",
+   "git": "untracked",
+   "sha256": "156ff7274b6ae95e466ca39142f93ba5c7a7a75e1932dce971f5f50314240446",
+   "bytes": 1441
+  },
+  {
+   "path": ".claude/skills/environment-design/SKILL.md",
+   "git": "untracked",
+   "sha256": "0341308cdfc8b993496ca672f71fb7bf762b540e0aaaa425481e7700c0fdc006",
+   "bytes": 1612
+  },
+  {
+   "path": ".claude/skills/lighting-design/SKILL.md",
+   "git": "untracked",
+   "sha256": "e214b0c6c535cf7c65624208042cbe9c05c0be0692a995bca21d26a93eca5cc8",
+   "bytes": 931
+  },
+  {
+   "path": ".claude/skills/physical-interaction/SKILL.md",
+   "git": "untracked",
+   "sha256": "d7079b15ba2b6eda6a61e5df9aba07b812ec912f48346c1c8ed3f1762f6a4b63",
+   "bytes": 1137
+  },
+  {
+   "path": ".claude/skills/post-production/SKILL.md",
+   "git": "untracked",
+   "sha256": "42e4dc1ddbb28c876cd84d1a2ffc9b2b91e7ac2edaf0045eee6a99cd4f4c398a",
+   "bytes": 1117
+  },
+  {
+   "path": ".claude/skills/quality-control/SKILL.md",
+   "git": "untracked",
+   "sha256": "a2fa1408415cd2f0924b03dfd5ff6044eadd01da2c6918e35986a9bc8d9c3790",
+   "bytes": 1248
+  },
+  {
+   "path": ".claude/skills/render-optimization/SKILL.md",
+   "git": "untracked",
+   "sha256": "3f4caf4b93a6d731b25036b1cd000a186023e7dd2cae0fa00dac2f9cbd6cac36",
+   "bytes": 1378
+  },
+  {
+   "path": ".claude/skills/research-and-script/SKILL.md",
+   "git": "untracked",
+   "sha256": "cb1c4a0e2c6d7ccdc10e3b52403aadb51b7bf24cba4ba1662cb800518a5e35bd",
+   "bytes": 1749
+  },
+  {
+   "path": ".claude/skills/studio-production/SKILL.md",
+   "git": "untracked",
+   "sha256": "5b97d564cbad5140536ffbda93c5d3c2cf8464103829679d0d558de98222297f",
+   "bytes": 3077
+  },
+  {
+   "path": ".claude/skills/targeted-repair/SKILL.md",
+   "git": "untracked",
+   "sha256": "6c6cb4349c42d2e95398f51a2fcaedb071b77ceb5c3fa1c4f1f7d51d8cab6bc0",
+   "bytes": 998
+  },
+  {
+   "path": "CLAUDE.md",
+   "git": "untracked",
+   "sha256": "1f5225bdd6b22a3dabc9ec037bb6de0025f2838e170e1eb7113f6008543ee11e",
+   "bytes": 2858
+  },
+  {
+   "path": "assets/catalog/assets.yaml",
+   "git": "untracked",
+   "sha256": "0ae2526605217232cacef4180b71a1d1256a34b046f86041f768acce084919ae",
+   "bytes": 1482
+  },
+  {
+   "path": "docs/studio/ACTION_CATALOG.md",
+   "git": "untracked",
+   "sha256": "763703c3b17781af35e08decd5190ef19fc513d43128b7ab0468d6686cdcea29",
+   "bytes": 5134
+  },
+  {
+   "path": "docs/studio/ARCHITECTURE.md",
+   "git": "untracked",
+   "sha256": "3dfa90553dd19c312e087c9b24f5d4cbdeb2c7da2a3fe8007e0c6f981f18ebdd",
+   "bytes": 5366
+  },
+  {
+   "path": "docs/studio/ASSET_REGISTRY.md",
+   "git": "untracked",
+   "sha256": "81ee168defa23a780d52635959b6f64f6a0af2b0755ae169402f83d2912de244",
+   "bytes": 7898
+  },
+  {
+   "path": "docs/studio/BASELINE_INVENTORY.md",
+   "git": "untracked",
+   "sha256": "183865ce699e1e1a9434d53d745e2c636eb08e83bd699cbc23fee8a82eccff0b",
+   "bytes": 5441
+  },
+  {
+   "path": "docs/studio/BUDGET_AND_CACHE.md",
+   "git": "untracked",
+   "sha256": "1be3c540141f5a81839274970260db89ff3da33856f5eae2fce6790445637e08",
+   "bytes": 4373
+  },
+  {
+   "path": "docs/studio/CLI.md",
+   "git": "untracked",
+   "sha256": "210459db2c6533a4114e309c82f57eea153bbb035de5b27f9cbdfc58a6254801",
+   "bytes": 2356
+  },
+  {
+   "path": "docs/studio/KNOWN_LIMITATIONS.md",
+   "git": "untracked",
+   "sha256": "d7ab1b4e7ac37eaba520f961c1cbf7a14fed8cdf3be398c1eeffd91405852f86",
+   "bytes": 4415
+  },
+  {
+   "path": "docs/studio/MIGRATION.md",
+   "git": "untracked",
+   "sha256": "0d84da4cae9ca991a0254f98291ff774982476d80ef323ec412e62d53564c117",
+   "bytes": 2176
+  },
+  {
+   "path": "docs/studio/OPERATION_GUIDE.md",
+   "git": "untracked",
+   "sha256": "0c5e00770536361e5d9c47e98acca01f677fb0c259e2cd7993c58a3b9408926d",
+   "bytes": 3126
+  },
+  {
+   "path": "docs/studio/PILOT_REPORT.md",
+   "git": "untracked",
+   "sha256": "5fcf2b3f69030b525ceae83278054bd0424e1495442da2eb0c00f0a0adea045c",
+   "bytes": 6235
+  },
+  {
+   "path": "docs/studio/PRODUCTION_SCHEMA.md",
+   "git": "untracked",
+   "sha256": "48a0b731a5ed0b683398dc673f8b87f267b7a094fb3c034d7511f8a4778b9ea2",
+   "bytes": 7043
+  },
+  {
+   "path": "docs/studio/QC_MATRIX.md",
+   "git": "untracked",
+   "sha256": "2487f907515f0b4252cf21407e6978d059ea86249db236a32eb374de9850a153",
+   "bytes": 4339
+  },
+  {
+   "path": "docs/studio/README.md",
+   "git": "untracked",
+   "sha256": "7ce2859820e13dc2f3bb771196c1c6d1538fcaefa957c83497bfbeffb11f8a01",
+   "bytes": 1566
+  },
+  {
+   "path": "docs/studio/SKILL_REGISTRY.md",
+   "git": "untracked",
+   "sha256": "8919bf820a7de1540b28bb12b519df427aba97099ceee3d2c60e6146ef939beb",
+   "bytes": 7012
+  },
+  {
+   "path": "docs/studio/STYLE_REGISTRY.md",
+   "git": "untracked",
+   "sha256": "bf8aa532b564450cc19c0b7fd3fdaf5914aedb7f89aeefff60a0e42d86009440",
+   "bytes": 1382
+  },
+  {
+   "path": "docs/studio/TOOL_REGISTRY.md",
+   "git": "untracked",
+   "sha256": "acbda885c6824d6019b5fd387bb695eaed697c1f927ca837d3544ef54113b8db",
+   "bytes": 22475
+  },
+  {
+   "path": "docs/studio/VOICE.md",
+   "git": "untracked",
+   "sha256": "497332ebca695a64492e7c6093483fd156ab8b9d74ee7901d46df5e4562a4381",
+   "bytes": 2034
+  },
+  {
+   "path": "docs/studio/tools.json",
+   "git": "untracked",
+   "sha256": "dee8edf33a207dbd4d31f9d5978803bae06c80c1904bfc4f4b5373123af10bec",
+   "bytes": 102197
+  },
+  {
+   "path": "engine/sets/city_street.py",
+   "git": "untracked",
+   "sha256": "7eebce56178e2ed1d4ff33b889d6e02cd2ea9ac340c72b82d2c6aba535b81de8",
+   "bytes": 7472
+  },
+  {
+   "path": "engine/sets/modern_apartment.py",
+   "git": "untracked",
+   "sha256": "1c227aaa53b76a6ec6c7cc560038aeefda9f2a2493a05d561445e046f1600334",
+   "bytes": 12151
+  },
+  {
+   "path": "engine/sets/modern_props.py",
+   "git": "untracked",
+   "sha256": "f0b94277b839e52afee9f72ecf4d3dc673f307e77cc7092a6ea3480039095c03",
+   "bytes": 12008
+  },
+  {
+   "path": "projects/brief_the_umbrella/production.unsupported_request.yaml",
+   "git": "untracked",
+   "sha256": "15eebd1120f71eec2c9bd3a5bd612127a50af1ca3956dca1ff1931d57b58fde9",
+   "bytes": 1846
+  },
+  {
+   "path": "projects/brief_the_umbrella/production.yaml",
+   "git": "untracked",
+   "sha256": "a3b07cbe219513c7592f7bcdefe7e3440a293da799828e5ad3bd1f569d82cb52",
+   "bytes": 1744
+  },
+  {
+   "path": "projects/brief_the_umbrella/project.yaml",
+   "git": "untracked",
+   "sha256": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+   "bytes": 405
+  },
+  {
+   "path": "projects/brief_the_umbrella/story.yaml",
+   "git": "untracked",
+   "sha256": "bc80d1c74ad943119aeff0ea6bf668814f187402c03f3966ad4b529674991834",
+   "bytes": 2149
+  },
+  {
+   "path": "projects/pilot_spare_cup/production.yaml",
+   "git": "untracked",
+   "sha256": "6355c42002a1569f3e8dacdd8820ee69ae397b98354c6ded962210cabbfcdfcd",
+   "bytes": 2141
+  },
+  {
+   "path": "projects/pilot_spare_cup/project.yaml",
+   "git": "untracked",
+   "sha256": "835ece48a14fe1f5626755dd220348b18372bb912c6d9f1af8e9f6141416974e",
+   "bytes": 452
+  },
+  {
+   "path": "projects/pilot_spare_cup/story.yaml",
+   "git": "untracked",
+   "sha256": "5741ca6d3dd579e43a694ff66a6af0033ea4aeded23b11ad802af785b8b729fe",
+   "bytes": 2528
+  },
+  {
+   "path": "studio/__init__.py",
+   "git": "untracked",
+   "sha256": "a72c367a770dd202af2b53093a029f08efb5cf9d021d0e8519342575caafa3e3",
+   "bytes": 141
+  },
+  {
+   "path": "studio/__main__.py",
+   "git": "untracked",
+   "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e",
+   "bytes": 52
+  },
+  {
+   "path": "studio/backends/__init__.py",
+   "git": "untracked",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1
+  },
+  {
+   "path": "studio/backends/bl_checks.py",
+   "git": "untracked",
+   "sha256": "14e7d28112aaba57c4e87d1cbccf5533a4095e3379636a55f86cadb800efc6a6",
+   "bytes": 2833
+  },
+  {
+   "path": "studio/backends/bl_fingerprint.py",
+   "git": "untracked",
+   "sha256": "5df40c531570390e933c9de50a9e0bcbf6a159c216f5ad73511b04177c216868",
+   "bytes": 14383
+  },
+  {
+   "path": "studio/backends/legacy.py",
+   "git": "untracked",
+   "sha256": "dfae1525dcb91d63c1a9b74859fe88204de111302e8264cb955109c87332b9ec",
+   "bytes": 4464
+  },
+  {
+   "path": "studio/cli.py",
+   "git": "untracked",
+   "sha256": "63e01274d7600ba399bbb2c1164596e0ad59b8bc5407d2f0aa08a14c56c73880",
+   "bytes": 8445
+  },
+  {
+   "path": "studio/core/__init__.py",
+   "git": "untracked",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1
+  },
+  {
+   "path": "studio/core/budget.py",
+   "git": "untracked",
+   "sha256": "1d0edc57d2b52464cda42449194fb612312d7e5d0b348e151680543b0fd45e16",
+   "bytes": 4230
+  },
+  {
+   "path": "studio/core/compile.py",
+   "git": "untracked",
+   "sha256": "96474ab627c8f52fc49d131ed1e4c5145deceff1628fe6ba9ca410ff91119f05",
+   "bytes": 18537
+  },
+  {
+   "path": "studio/core/edit.py",
+   "git": "untracked",
+   "sha256": "d546f061bbc105c134d8e72fc0e64970a9a55df4eecc2572299a7bc805501a45",
+   "bytes": 1437
+  },
+  {
+   "path": "studio/core/lighting.py",
+   "git": "untracked",
+   "sha256": "d7a20b5211624d2458226f28ce4f7ed1b6b61796828653c91d89b84af06eaa2b",
+   "bytes": 1288
+  },
+  {
+   "path": "studio/core/project.py",
+   "git": "untracked",
+   "sha256": "42d95a1237da42dd22b9689a5bdbee51d01024558309e6a87d3909690ad4dc43",
+   "bytes": 9502
+  },
+  {
+   "path": "studio/core/result.py",
+   "git": "untracked",
+   "sha256": "45a31f1b22fd846d772535827a26c3b7745d8cbd7a28dd8d6668d89fe9d0e83b",
+   "bytes": 3726
+  },
+  {
+   "path": "studio/gendocs.py",
+   "git": "untracked",
+   "sha256": "a17a98b3580df2d80c7595609408838d90064aedccbf952f59d1c8ce4290fea5",
+   "bytes": 7467
+  },
+  {
+   "path": "studio/registry/__init__.py",
+   "git": "untracked",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1
+  },
+  {
+   "path": "studio/registry/assets.py",
+   "git": "untracked",
+   "sha256": "8b1e797ca3ecb17734ed74b15052ddf7001a6b7389bdbae28168fb19b45ef28f",
+   "bytes": 4437
+  },
+  {
+   "path": "studio/registry/skills.py",
+   "git": "untracked",
+   "sha256": "84b4c2a78f2e1b8bd3345871565223e53e784693949bf657f0d1110157a299f2",
+   "bytes": 1511
+  },
+  {
+   "path": "studio/registry/styles.py",
+   "git": "untracked",
+   "sha256": "6205de181ec4fcd1df9e4cbdc371ffab5f7d9b07cf7f2c533c3b19f581a5bfa7",
+   "bytes": 2602
+  },
+  {
+   "path": "studio/registry/tools.py",
+   "git": "untracked",
+   "sha256": "76c7aba3462fb84f462a88d99925f2f1440057896e0e4701bb588a81ddc09ca9",
+   "bytes": 6087
+  },
+  {
+   "path": "studio/tools/__init__.py",
+   "git": "untracked",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1
+  },
+  {
+   "path": "studio/tools/_common.py",
+   "git": "untracked",
+   "sha256": "a24fd298413aedead66f682b007b0fd88891de026c0897831e47d8220dd773e8",
+   "bytes": 1821
+  },
+  {
+   "path": "studio/tools/cache.py",
+   "git": "untracked",
+   "sha256": "d84eec1d46d6580382ec09af7ba8066e20dd5efd74f58cdf2026d99f6c04e30d",
+   "bytes": 7772
+  },
+  {
+   "path": "studio/tools/camera.py",
+   "git": "untracked",
+   "sha256": "4515f09ef7bb48b3b2e628b075e338cdd30315ae1f2714a3db9830f417de2f82",
+   "bytes": 16148
+  },
+  {
+   "path": "studio/tools/catalog.py",
+   "git": "untracked",
+   "sha256": "2fecbe7acd4cf0011b5aed2a307e09d6f7dd9e6123d3bfdcb70733d39ded5fa5",
+   "bytes": 5837
+  },
+  {
+   "path": "studio/tools/character.py",
+   "git": "untracked",
+   "sha256": "5a8b5fa065bdd14e1c35f6fe0c56cc3456b855c60b0229842c8eb733b5d8631b",
+   "bytes": 9241
+  },
+  {
+   "path": "studio/tools/environment.py",
+   "git": "untracked",
+   "sha256": "10419a9b6fded1053ba998cb7db606f6ff23dc499269259b88aa7f3b15f2081a",
+   "bytes": 15093
+  },
+  {
+   "path": "studio/tools/pipeline.py",
+   "git": "untracked",
+   "sha256": "9fe0c9618804676d7a3ee76fb09fd455421695acf0b57fec2e3d07c05e772331",
+   "bytes": 7692
+  },
+  {
+   "path": "studio/tools/project.py",
+   "git": "untracked",
+   "sha256": "1ba26d4d7c6814d37fa624d1a6bdde152f25cdc8e6cc9c01839a8b75b1a63275",
+   "bytes": 5091
+  },
+  {
+   "path": "studio/tools/qc.py",
+   "git": "untracked",
+   "sha256": "d3e59622e40415439b92023fb09140dcacd6f72d4cda46e9a80ed16becca658e",
+   "bytes": 30773
+  },
+  {
+   "path": "studio/tools/render.py",
+   "git": "untracked",
+   "sha256": "5aa66b88638a0d58838a08f277c65ea498cb7db54e786a0b04ee5f745debdc66",
+   "bytes": 18355
+  },
+  {
+   "path": "studio/tools/repair.py",
+   "git": "untracked",
+   "sha256": "d0123defd5ec9924312d9f0f9803a6cb6b5645807793527e04eea152cb494144",
+   "bytes": 12113
+  },
+  {
+   "path": "studio/tools/story.py",
+   "git": "untracked",
+   "sha256": "acff535b5b2da37866531eb5f643436789fb159ad9b8d6219a1c43e3a629b22a",
+   "bytes": 16233
+  },
+  {
+   "path": "styles/hybrid_cartoon/ART_DIRECTION.md",
+   "git": "untracked",
+   "sha256": "41adcbbdcabf46b8ecadde0a7450ab9cb8b4d4519ac00d33ef6091daf1a2caf6",
+   "bytes": 2271
+  },
+  {
+   "path": "styles/hybrid_cartoon/cameras/coverage.yaml",
+   "git": "untracked",
+   "sha256": "7e8386e1bd1db4a3098e839e7fdc0de72fc1e0a09d1b8ecbc470e25863a3f6cd",
+   "bytes": 875
+  },
+  {
+   "path": "styles/hybrid_cartoon/capabilities.yaml",
+   "git": "untracked",
+   "sha256": "5f3d715e903a7bf066dd48c6cc633ba7cf0e4e6319dda4039fab8b4313d181d8",
+   "bytes": 12321
+  },
+  {
+   "path": "styles/hybrid_cartoon/characters/presets.yaml",
+   "git": "untracked",
+   "sha256": "f83a60383cf22ce2667b135714ef192ebdb9a720d11c8ddcfd6649223e67c960",
+   "bytes": 2814
+  },
+  {
+   "path": "styles/hybrid_cartoon/lighting/presets.yaml",
+   "git": "untracked",
+   "sha256": "1001f82e440897489f75e770e73d383dc3d6a053c448e15e750eed9992fda305",
+   "bytes": 1149
+  },
+  {
+   "path": "styles/hybrid_cartoon/qc/profile.yaml",
+   "git": "untracked",
+   "sha256": "8f92c8f7abb45aa22fd2c4f4f7851e6b894a37c66b6820c55919d647add8e6f5",
+   "bytes": 912
+  },
+  {
+   "path": "styles/hybrid_cartoon/style.yaml",
+   "git": "untracked",
+   "sha256": "0081eb655a8fba75cb8f0347a024cf9af633f38bf00de9f4cf39c7ee617e4d3c",
+   "bytes": 1708
+  },
+  {
+   "path": "styles/stickman/README.md",
+   "git": "untracked",
+   "sha256": "fc68b6eb66a57d8e7cca42cac75df7e52ecff63d6e721a7f06725d87211189ee",
+   "bytes": 1740
+  },
+  {
+   "path": "styles/stickman/style.yaml",
+   "git": "untracked",
+   "sha256": "af31e957bae4698e102fefd6ad9041a966f2b12e668196677168e19dd47b4db0",
+   "bytes": 1447
+  },
+  {
+   "path": "tests/test_studio.py",
+   "git": "untracked",
+   "sha256": "2bec958c09828a148af7ce5cc3c86175c22127a82692b660651e56582871ddee",
+   "bytes": 10049
+  }
+ ]
+}

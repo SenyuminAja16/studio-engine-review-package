@@ -1,0 +1,426 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-28T09:22:47",
+   "stages": [
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.2,
+     "qc": "NOT_TESTED",
+     "summary": "Level-1 QC NOT_TESTED: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "voice",
+     "status": "OK",
+     "seconds": 8.6
+    },
+    {
+     "stage": "characters",
+     "status": "OK",
+     "seconds": 88.3
+    },
+    {
+     "stage": "plan",
+     "status": "ERROR",
+     "seconds": 0.0,
+     "error": "hadap 'camera' untuk 'sam' tidak dikenal (nama tokoh/properti, [x, y], sudut, atau 'kamera')"
+    }
+   ],
+   "ended": "2026-11-28T09:24:25"
+  },
+  {
+   "started": "2026-11-28T09:24:35",
+   "stages": [
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.2,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "voice",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "characters",
+     "status": "OK",
+     "seconds": 45.7
+    },
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.1,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    }
+   ],
+   "ended": "2026-11-28T09:25:22"
+  },
+  {
+   "started": "2026-11-28T09:25:29",
+   "stages": [
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.2,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "voice",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "characters",
+     "status": "OK",
+     "seconds": 0.1
+    },
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.1
+    },
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.2,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 44.6,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-1551dfe22a"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 23.8,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 24s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    }
+   ],
+   "ended": "2026-11-28T09:26:39"
+  },
+  {
+   "started": "2026-11-28T09:29:35",
+   "stages": [
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.2
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 44.9,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-7a4b73f066"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 19.0,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 19s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    }
+   ],
+   "ended": "2026-11-28T09:30:40"
+  },
+  {
+   "started": "2026-11-28T09:31:22",
+   "stages": [
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.2
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 46.7,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-c1465e29ac"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 19.6,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 20s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    }
+   ],
+   "ended": "2026-11-28T09:32:28"
+  },
+  {
+   "started": "2026-11-28T09:32:52",
+   "stages": [
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.2
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 44.5,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-9ee4e5807b"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 19.1,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 19s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.4
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    }
+   ],
+   "ended": "2026-11-28T09:33:56"
+  },
+  {
+   "started": "2026-11-28T09:50:46",
+   "stages": [
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.2
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 46.1,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-cb78050260"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 17.9,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 18s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    }
+   ],
+   "ended": "2026-11-28T09:51:51"
+  },
+  {
+   "started": "2026-11-28T10:04:04",
+   "stages": [
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.2,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "voice",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "characters",
+     "status": "OK",
+     "seconds": 81.7
+    },
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "validate",
+     "status": "OK",
+     "seconds": 0.1,
+     "qc": "PASS",
+     "summary": "Level-1 QC PASS: 0 blocker(s), 7 finding(s)"
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 42.0,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-48fc762d87"
+    },
+    {
+     "stage": "contact",
+     "status": "OK",
+     "seconds": 21.3,
+     "qc": "NOT_APPLICABLE",
+     "summary": "8 shots in 21s -> projects/pilot_spare_cup/output/pilot_spare_cup_cek.png"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.4
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    }
+   ],
+   "ended": "2026-11-28T10:06:30"
+  },
+  {
+   "started": "2026-11-28T10:21:09",
+   "stages": [
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 41.6,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-209fd24445"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    }
+   ],
+   "ended": "2026-11-28T10:21:51"
+  },
+  {
+   "started": "2026-11-28T10:22:04",
+   "stages": [
+    {
+     "stage": "voice",
+     "status": "OK",
+     "seconds": 0.2
+    },
+    {
+     "stage": "characters",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "plan",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 0.1,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-209fd24445"
+    },
+    {
+     "stage": "audio",
+     "status": "OK",
+     "seconds": 0.5
+    },
+    {
+     "stage": "subtitles",
+     "status": "OK",
+     "seconds": 0.0
+    },
+    {
+     "stage": "render",
+     "status": "OK",
+     "seconds": 1627.1,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642/642 frames present (colab, 27.1 min)"
+    },
+    {
+     "stage": "video",
+     "status": "OK",
+     "seconds": 57.3,
+     "qc": "NOT_APPLICABLE",
+     "summary": "projects/pilot_spare_cup/output/pilot_spare_cup.mp4"
+    },
+    {
+     "stage": "qc",
+     "status": "OK",
+     "seconds": 248.5,
+     "qc": "FAIL",
+     "summary": "QC FAIL: {'MAJOR': 2, 'MINOR': 3, 'BLOCKER': 1}; 20 tool(s) run"
+    }
+   ],
+   "ended": "2026-11-28T10:54:18"
+  },
+  {
+   "started": "2026-11-28T10:55:03",
+   "stages": [
+    {
+     "stage": "scene",
+     "status": "OK",
+     "seconds": 41.6,
+     "qc": "NOT_APPLICABLE",
+     "summary": "642 frame fingerprints for P4-ac73423d85"
+    }
+   ],
+   "ended": "2026-11-28T10:55:44"
+  },
+  {
+   "started": "2026-11-28T10:55:58",
+   "stages": [
+    {
+     "stage": "video",
+     "status": "OK",
+     "seconds": 61.8,
+     "qc": "NOT_APPLICABLE",
+     "summary": "projects/pilot_spare_cup/output/pilot_spare_cup.mp4"
+    },
+    {
+     "stage": "qc",
+     "status": "OK",
+     "seconds": 252.2,
+     "qc": "FAIL",
+     "summary": "QC FAIL: {'MAJOR': 1, 'MINOR': 3}; 20 tool(s) run"
+    }
+   ],
+   "ended": "2026-11-28T11:01:12"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "?": {
+  "DENIED_BY_HARNESS": 2,
+  "qc_-": 2
+ },
+ "asset.search": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "cache.reuse_frames": {
+  "OK": 2,
+  "qc_NOT_APPLICABLE": 1,
+  "qc_PASS": 1
+ },
+ "camera.compare": {
+  "ERROR": 1,
+  "qc_NOT_TESTED": 1,
+  "OK": 2,
+  "qc_NOT_APPLICABLE": 2
+ },
+ "camera.compose": {
+  "OK": 3,
+  "qc_NOT_APPLICABLE": 3
+ },
+ "camera.inspect": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "motion.apply": {
+  "ERROR": 1,
+  "qc_NOT_TESTED": 1
+ },
+ "pipeline.run": {
+  "ERROR": 2,
+  "qc_NOT_APPLICABLE": 5,
+  "OK": 3
+ },
+ "project.create": {
+  "OK": 2,
+  "qc_NOT_APPLICABLE": 2
+ },
+ "project.status": {
+  "OK": 5,
+  "qc_NOT_APPLICABLE": 5
+ },
+ "qc.assets": {
+  "OK": 1,
+  "qc_PASS": 1
+ },
+ "qc.camera_clipping": {
+  "OK": 1,
+  "qc_PASS": 1
+ },
+ "qc.collision": {
+  "OK": 1,
+  "qc_WARN": 1
+ },
+ "qc.continuity": {
+  "OK": 1,
+  "qc_PASS": 1
+ },
+ "qc.foot_sliding": {
+  "OK": 1,
+  "qc_PASS": 1
+ },
+ "qc.framing": {
+  "OK": 2,
+  "qc_WARN": 1,
+  "qc_FAIL": 1
+ },
+ "qc.grip": {
+  "OK": 1,
+  "qc_NOT_TESTED": 1
+ },
+ "qc.provenance": {
+  "OK": 2,
+  "qc_PASS": 1,
+  "qc_WARN": 1
+ },
+ "qc.report": {
+  "OK": 5,
+  "qc_FAIL": 4,
+  "qc_WARN": 1
+ },
+ "qc.review": {
+  "OK": 14,
+  "qc_NOT_APPLICABLE": 14
+ },
+ "qc.z_fighting": {
+  "OK": 1,
+  "qc_WARN": 1
+ },
+ "render.cancel": {
+  "ERROR": 1,
+  "qc_NOT_TESTED": 1,
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "render.estimate": {
+  "OK": 2,
+  "qc_NOT_APPLICABLE": 2
+ },
+ "render.still": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "repair.blocking": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "repair.camera": {
+  "OK": 3,
+  "qc_NOT_APPLICABLE": 3
+ },
+ "repair.interaction": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "repair.rollback": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "repair.suggest": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ },
+ "story.validate": {
+  "OK": 4,
+  "qc_FAIL": 2,
+  "qc_NOT_TESTED": 2
+ },
+ "studio.doctor": {
+  "OK": 4,
+  "qc_WARN": 2,
+  "qc_PASS": 2
+ },
+ "style.inspect": {
+  "NOT_SUPPORTED": 1,
+  "qc_NOT_TESTED": 1
+ },
+ "style.list": {
+  "OK": 1,
+  "qc_NOT_APPLICABLE": 1
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "build_id": "P4-b398d0ee63",
+ "story": "brief_the_umbrella",
+ "inputs": {
+  "git_commit": "55d59325a756efea57ef89d69d726d0176d9ba20",
+  "source_hash": "33ed4af9a89e9c8f885c2ee76b5af96c8bb6d4aecf93b746557e99728283f000",
+  "source_files": 43,
+  "story_hash": "cfb9a947abe1fdc6db26fc8613be857d8f6e3973d6b8dc63cb6f5307af7c25bf",
+  "timeline_hash": "93a46a06abddcc77b6d7af3d45ba4f4570ced1870ccb4ec2ed3bfc904e248fbc",
+  "characters": {
+   "maya": {
+    "chars_version": 21,
+    "spec_hash": "82da22dbc66b3c7a",
+    "rig_hash": "8113178f5d95c838",
+    "n_files": 122
+   },
+   "leo": {
+    "chars_version": 21,
+    "spec_hash": "4efca476bfb50b93",
+    "rig_hash": "af0a944e7f4ddef3",
+    "n_files": 122
+   }
+  },
+  "asset_manifest_hash": "57c42af21291f3fd43060fdfeaca3b68e7ceea60a5c5c0f354ec85e695e2a443",
+  "plan_hash": "64dcd722a90b741aba49eac012acb72c3c57e2df3eb5f36d1959d3eb5ebae820",
+  "tools_hash": "e7d435910d9e6e041fdd5ff7d747111fd4b183c6c2f25fa212c31afee38bb9ec"
+ },
+ "scene_build": {
+  "dimulai": "2026-11-28T10:14:12+0700",
+  "blender": "Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:31:21)",
+  "selesai": "2026-11-28T10:14:44+0700",
+  "durasi_dtk": 32.1,
+  "scene_blend_sha256": "5b8910c057bc097170c329923d05c6a52edaef31ade2a193fe4c9eaef686cc15"
+ },
+ "host": {
+  "python": "3.14.4",
+  "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+ },
+ "outputs": []
+}

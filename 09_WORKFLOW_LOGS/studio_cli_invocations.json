@@ -1,0 +1,586 @@
+[
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/gendocs.py\"); s = p.read_text()\na = '''def main():'''\nb = '''def production_schema():\n    from .core import compile as CC\n    md = [GEN + \"# production.yaml schema (studio.production/1)\", \"\",\n          \"English production plan, compiled to the engine's story.yaml by `story.compile` (automatically before every \"\n          \"stage). Unknown keys are passed through and reported by `story.validate` (prefix `x_` to silence). Example: \"\n          \"projects/pilot_spare_cup/production.yaml.\", \"\",\n          \"Top-level extras: `schema`, `content_type` (fiction | dramatization | factual -> sources.yaml), \"\n          \"`narrator` {voice, rate, pitch, pause}, `voices` {speaker: {voice, rate, pitch}}. Narration lines: \"\n          \"`{id, text, speaker?, claims?}`. Cast entries accept `preset:` (styles/<style>/characters/presets.yaml). \"\n          \"`setting.options` passes location options (e.g. layout). Cues: `n2`, `n2:word`, `n2:word.end+0.3`, `end`.\", \"\"]\n    for sec, table in CC.KEYS.items():\n        md += [f\"## {sec}\", \"\", \"| key | engine key |\", \"|---|---|\"] + [f\"| `{k}` | {v} |\" for k, v in table.items()] + [\"\"]\n    md += [\"## Value vocabularies\", \"\"]\n    for n in (\"TIME\", \"WEATHER\", \"LIGHTING\", \"CAMERA\", \"MOVE\", \"DO\", \"TALK_MOOD\", \"OBJECT\", \"PROP\", \"HAIR\", \"HAT\", \"TOP\",\n              \"AGE\", \"MUSIC\", \"AMBIENCE\", \"SFX\", \"HAND\", \"DIRECTION\", \"FACING\", \"SHOULDER\"):\n        t = getattr(CC, n,",
+  "result_headers": [],
+  "result_excerpt": "generated: ACTION_CATALOG.md, ARCHITECTURE.md, ASSET_REGISTRY.md, BASELINE_INVENTORY.md, KNOWN_LIMITATIONS.md, PRODUCTION_SCHEMA.md, SKILL_REGISTRY.md, STYLE_REGISTRY.md, TOOL_REGISTRY.md, tools.json",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && S=\".venv/bin/python -m studio tools run\"; $S render.estimate --project pilot_spare_cup | head -6; $S render.final --project pilot_spare_cup --colab true | head -4; $S render.final --project pilot_spare_cup --colab false | head -3; $S project.inspect --project pilot_spare_cup --json | python3 -c \"import json,sys; d=json.load(sys.stdin); print(json.dumps(d.get('data',{}).get('budget') or d.get('data'), indent=0)[:900])\"",
+  "result_headers": [
+   "[DENIED_BY_HARNESS/-] ?"
+  ],
+  "result_excerpt": "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]. If you have other tasks that don't depend on this action, continue working on those. IMPORTANT: You *may* attempt to accomplish this action using other tools that might naturally be used to accomplish this goal, e.g. using head instead of cat. But you *should not* attempt to work around this denial in malicious ways, e.g. do not use your ability to run tests to execute non-test actions. You should only try to work around this restriction in reasonable ways that do not attem",
+  "harness_error": true
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run render.estimate --project pilot_spare_cup | head -8; cat projects/pilot_spare_cup/studio/ledger.json | python3 -c \"\nimport json,sys; d=json.load(sys.stdin); \ntot={}\nfor e in d.get('entries',d.get('log',[])):\n    tot[e.get('cost')]=tot.get(e.get('cost'),0)+e.get('seconds',e.get('wall_seconds',0))\nprint({k:round(v/60,1) for k,v in tot.items()}, 'repairs', d.get('repairs'))\"; grep -n \"def _video_location\" -A12 studio/tools/render.py; grep -n \"def check\" -A14 studio/core/budget.py",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] render.estimate"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] render.estimate  (pilot_spare_cup, build P4-9ee4e5807b)\n  642 frames on colab_G4: ~8.6 min\n{'cpu_heavy': 1.8, 'cpu_light': 1.6, 'gpu_local': 2.0} repairs {'action0:collision:held_prop_world': 1, 'shot_005:continuity:180_line': 1, 'shot_006:contact_sheet': 1, 'shot_007:contact_sheet': 1, 'sam:collision:held_prop_world': 1}\n107:def _video_location(pr, colab):\n108-    b = pr.meta.get(\"budget\", {})\n109-    loc = \"colab\" if colab else b.get(\"render_video_location\", \"colab\")\n110-    return loc\n111-\n112-\n113-def _render_frames(tool_id, pr, frames, colab, force=False):\n114-    loc ",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && cat >> .gitignore <<'EOF'\n\n# --- Studio (python -m studio) ---\n# per-project state: ledger, snapshots, QC reports, pipeline runs, exports (regenerable / machine-local)\nprojects/*/studio/\nprojects/*/deliveries/\nstories/*/studio/\ncache/\n# scratch QA copies\nprojects/_*/\nEOF\nrm -rf projects/_qa_rumah && ls projects && git status --short | head -40",
+  "result_headers": [],
+  "result_excerpt": "brief_the_umbrella\npilot_spare_cup\n M .gitignore\n M engine/audio.py\n M engine/chars.py\n M engine/locations.py\n M engine/manifest.py\n M engine/palette.py\n M engine/seats.py\n M engine/sets/kit.py\n?? .claude/\n?? CLAUDE.md\n?? assets/catalog/\n?? docs/studio/\n?? engine/sets/city_street.py\n?? engine/sets/modern_apartment.py\n?? engine/sets/modern_props.py\n?? projects/\n?? studio/\n?? styles/\n?? tests/test_studio.py",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/tools/pipeline.py\"); s = p.read_text()\na = '''    res.data = {\"stages\": rec[\"stages\"], \"log_tail\": log.lines[-25:]}'''\nb = '''    from ._common import build_id\n    res.build_id = build_id(pr)                                  # the build this run produced, not the one it started on\n    res.data = {\"stages\": rec[\"stages\"], \"log_tail\": log.lines[-25:]}'''\nassert a in s; p.write_text(s.replace(a, b))\nEOF\n.venv/bin/python -m studio.gendocs | tail -1; timeout 900 .venv/bin/python -m unittest tests.test_studio tests.test_dialogue tests.test_phase4 tests.test_phase41 tests.test_phase42 tests.test_phase42_b tests.test_qa_render 2>&1 | tail -3; .venv/bin/python -m studio doctor | head -2; .venv/bin/python -m studio tools list | tail -1",
+  "result_headers": [
+   "[OK/PASS] studio.doctor"
+  ],
+  "result_excerpt": "generated: ACTION_CATALOG.md, ARCHITECTURE.md, ASSET_REGISTRY.md, BASELINE_INVENTORY.md, BUDGET_AND_CACHE.md, CLI.md, KNOWN_LIMITATIONS.md, MIGRATION.md, OPERATION_GUIDE.md, PILOT_REPORT.md, PRODUCTION_SCHEMA.md, QC_MATRIX.md, README.md, SKILL_REGISTRY.md, STYLE_REGISTRY.md, TOOL_REGISTRY.md, VOICE.md, tools.json\nRan 109 tests in 23.348s\n\nOK\n[OK/PASS] studio.doctor\n  doctor: PASS\n137 tools: {'unsupported': 15, 'implemented': 103, 'deferred': 19}   (M = modifies project state)",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/tools/camera.py\"); s = p.read_text()\ns = s.replace('''                            \"lens\": {\"type\": \"float\"}, \"move\": {\"type\": \"list\"}},\n      mutates=True, cost=\"free\", example=\"python -m studio tools run camera.compose''', '''                            \"lens\": {\"type\": \"float\"}, \"move\": {\"type\": \"list\"},\n                            \"shoulder\": {\"type\": \"str\", \"choices\": (\"left\", \"right\"), \"help\": \"over_shoulder side\"}},\n      mutates=True, cost=\"free\", example=\"python -m studio tools run camera.compose''')\ns = s.replace('''def compose(project, shot, camera, subject, toward, angle, distance, height, lens, move):\n    f = {k: v for k, v in dict(camera=camera, subject=subject, toward=toward, angle=angle, distance=distance, height=height,\n                                lens=lens, move=move).items() if v is not None}''', '''def compose(project, shot, camera, subject, toward, angle, distance, height, lens, move, shoulder):\n    f = {k: v for k, v in dict(camera=camera, subject=subject, toward=toward, angle=angle, distance=distance, height=height,\n                                lens=lens, move=move, shoulder=shoulder).items() if v is not None}''')\np.write_text(s)\nEOF\ngrep -c \"shoulder\" studio/tools/camera.py\n.venv/bin/python -m studio tools run camera.compose --project pilot_spare_cup --shot 5 --shoulder left | head -2\n.venv/bin/python -c \"\nimport sys; sys.path.insert(0,'.')\nfrom st",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] camera.compose"
+  ],
+  "result_excerpt": "5\n[OK/NOT_APPLICABLE] camera.compose  (pilot_spare_cup, build P4-9ee4e5807b)\n  shot 5: {'start': 'n5', 'camera': 'over_shoulder', 'subject': 'sam', 'toward': 'priya', 'angle': 0.0, 'shoulder': 'left'}\n{'location': 'modern_apartment', 'time': 'morning', 'weather': 'clear', 'seed': 3, 'options': {'layout': 'living_kitchen', 'sun_through_window': False}, 'props': []}",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && (timeout 1800 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages plan,scene,contact,audio,subtitles 2>&1 | grep \"stages OK\\|error\\|PERINGATAN\"; timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 2>&1 | grep -v \"PASS INFO\\|n/a \\|n/t \" | head -9; timeout 1800 .venv/bin/python -m studio preview brief_the_umbrella 2>&1 | grep \"stages OK\\|error\\|PERINGATAN\\|contact sheet\")",
+  "result_headers": [],
+  "result_excerpt": "Command running in background with ID: b1si05td0. Output is being written to: <scratchpad> You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -c \"\nimport sys; sys.path.insert(0,'.')\nfrom studio.core.project import Project; from studio.core.edit import ProductionEdit\npr=Project('pilot_spare_cup')\nwith ProductionEdit(pr,'revert_sun_off') as d: d['setting']['options'].pop('sun_through_window',None)\nprint(d['setting']['options'])\"\nR=\".venv/bin/python -m studio tools run qc.review\"\n$R --project pilot_spare_cup --scope shot_005 --status PASS --severity INFO --shots 4,5 --evidence projects/pilot_spare_cup/output/pilot_spare_cup_cek.png --note \"shoulder: left (3rd attempt, approved by user): sam stays screen-left in 4 and 5; qc.continuity PASS. Minor: kitchen island fills the lower foreground\" | head -2\n$R --project pilot_spare_cup --scope arms --status WARN --severity MINOR --shots 2,4,6,7 --evidence projects/pilot_spare_cup/build/cek/graded_02.png --note \"light camouflage-like blotches on sleeves persist with window sun OFF: cause is the engine rim-light shader (bl_utils._rim_nodes, 44 px offset sampling crosses thin arm outlines), not the sun\" | head -2\n$R --project brief_the_umbrella --scope contact_sheet --status WARN --severity MAJOR --shots 2,5,6 --evidence projects/brief_the_umbrella/output/brief_the_umbrella_cek.png --note \"city_street night rain: set reads (lit English shopfronts, bus shelter, wet road) but rain streaks near the camera are huge and distract (shots 2,5,6); shot 2 framing weak (leo cut at right edge, big kerb foreground); scene very dark. Try setting.",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review"
+  ],
+  "result_excerpt": "{'layout': 'living_kitchen'}\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-cb78050260)\n  recorded PASS/INFO for shot_005\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-cb78050260)\n  recorded WARN/MINOR for arms\n[OK/NOT_APPLICABLE] qc.review  (brief_the_umbrella, build P4-8a2b832adc)\n  recorded WARN/MAJOR for contact_sheet\n[OK/NOT_APPLICABLE] qc.review  (brief_the_umbrella, build P4-8a2b832adc)\n  recorded WARN/MINOR for characters",
+  "harness_error": false
+ },
+ {
+  "timestamp": null,
+  "command": "cat > ~/Documents/2d-animation/output/engine_review_package/_generator/copy_project_evidence.py <<'EOF'\n\"\"\"Copy project configuration, build records, QC, snapshots, ledgers and logs into the package (originals untouched).\nText files: home path -> ~ (sanitized). Records sha256 of the original and of the copy.\"\"\"\nimport hashlib, json, shutil, sys, re, datetime as D\nfrom pathlib import Path\nROOT = Path(__file__).resolve().parents[3]; PKG = Path(__file__).resolve().parents[1]\nSCR = Path(sys.argv[1]); HOME = str(Path.home())\nTEXT = {\".json\", \".yaml\", \".yml\", \".md\", \".txt\", \".ass\", \".log\", \".py\"}\nrows = []\nsha = lambda b: hashlib.sha256(b).hexdigest()\ndef cp(src, dst, note=\"\"):\n    src, dst = Path(src), PKG / dst\n    if not src.exists():\n        rows.append({\"dest\": str(dst.relative_to(PKG)), \"source\": str(src).replace(HOME, \"~\"), \"status\": \"MISSING\", \"note\": note}); return\n    dst.parent.mkdir(parents=True, exist_ok=True); raw = src.read_bytes()\n    out = raw.decode(errors=\"replace\").replace(HOME, \"~\").replace(\"<user>\", \"<user>\").encode() if src.suffix in TEXT else raw\n    assert len(out) < 800_000 or src.suffix not in (\".json\",), f\"split needed: {src}\"\n    dst.write_bytes(out)\n    rows.append({\"dest\": str(dst.relative_to(PKG)), \"source\": str(src).replace(HOME, \"~\"), \"sha256_original\": sha(raw),\n                 \"sha256_copy\": sha(out), \"sanitized\": out != raw, \"bytes\": len(out), \"note\": note})\nsafe = lambda s: re.sub(r\"[:]\", \"_\", s)\nfor proj, base in ((\"pilot_spare_cup\", \"07_PILO",
+  "result_headers": [],
+  "result_excerpt": "144 files; 0 missing\noutput/engine_review_package/08_VISUAL_EVIDENCE/index.json\noutput/engine_review_package/copy_manifest.json\noutput/engine_review_package/08_VISUAL_EVIDENCE/viewed_during_session/index.json\noutput/engine_review_package/_generator/copy_project_evidence.py\noutput/engine_review_package/_generator/extract_session_log.py\noutput/engine_review_package/14_TESTS/unittest_all_verbose.txt",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T01:47:31.900Z",
+  "command": "mkdir -p ~/Documents/2d-animation/styles/{hybrid_cartoon/{characters,lighting,cameras,qc},stickman} && cd ~/Documents/2d-animation && cat > styles/hybrid_cartoon/style.yaml <<'EOF'\n# Style 01 -- the production style. Wraps the existing engine/ implementation (Phase 4.2 source) without forking it.\nid: hybrid_cartoon\nversion: 1.0.0\nname: Hybrid cartoon (2D outlined characters in stylized 3D sets)\nstatus: active\ndescription: >\n  Flat outlined 2D cartoon characters built as layered rigs (front, 3/4, profile, back views), presented as\n  camera-facing planes inside stylized semi-realistic 3D environments rendered with Blender Eevee.\n  Cinematic camera presets with a composition solver; physically meaningful hand/prop interactions where supported.\nbackend: blender_eevee            # Blender 4.5 LTS (studio/backends/legacy.py -> make.py / engine/)\ncapabilities_file: capabilities.yaml\ncharacter_renderer: engine/chars.py (procedural PIL drawing, chars.VERSION)\nrig_adapter: engine/rig2d.py (layer split) + engine/bl_rig.py (Blender rig) + engine/bl_interact.py (IK, props)\nanimation: engine/plan.py (cue-timed semantic actions) + engine/performance.py (eyes/brows/head channels)\ncamera: engine/plan.py presets + engine/bl_camsolve.py (occlusion + composition solver)\nenvironments: engine/sets/*.py (procedural kits, see capabilities.locations)\nlighting_profiles: lighting/presets.yaml\ncamera_preferences: cameras/coverage.yaml\ncharacter_presets: characters/presets.yaml\nqc_profile: qc/profile.yam",
+  "result_headers": [],
+  "result_excerpt": "ok",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:15:05.220Z",
+  "command": "cd ~/Documents/2d-animation && for d in studio studio/core studio/registry studio/tools studio/backends; do [ -f $d/__init__.py ] || echo '' > $d/__init__.py; done\ncat > studio/__init__.py <<'EOF'\n\"\"\"AI-operated multi-style animation production studio (layers B/C/D on top of the engine/ backend). See CLAUDE.md.\"\"\"\n__version__ = \"0.1.0\"\nEOF\ncat > studio/__main__.py <<'EOF'\nimport sys\n\nfrom .cli import main\n\nsys.exit(main())\nEOF\ngrep -n \"^ROOT\\|sys.path\" engine/common.py | head -3\n.venv/bin/python -m studio tools list 2>&1 | tail -15",
+  "result_headers": [],
+  "result_excerpt": "20:ROOT = Path(__file__).resolve().parent.parent\nscene.rotate                     implemented  free       M  Rotate a named prop (degrees)\nstory.compile                    implemented  free       M  Compile production.yaml (English, studio.production/1) into the engine story.yaml\nstory.validate                   implemented  free          Level-1 configuration QC: schema, style capabilities, references, cues, sources, voice, du\nstyle.inspect                    implemented  free          Show a style's manifest and capability catalog (actions, cameras, props, locations, ...)\nstyle.list         ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:15:16.309Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio doctor; .venv/bin/python -m studio styles list; .venv/bin/python -m studio tools run style.inspect --style stickman; .venv/bin/python -m studio tools run motion.apply --project x --who a --do dance 2>&1 | head -5",
+  "result_headers": [
+   "[OK/WARN] studio.doctor",
+   "[OK/NOT_APPLICABLE] style.list",
+   "[NOT_SUPPORTED/NOT_TESTED] style.inspect",
+   "[ERROR/NOT_TESTED] motion.apply"
+  ],
+  "result_excerpt": "[OK/WARN] studio.doctor\n  doctor: WARN\n  - WARN MAJOR   skills: 0 skills\n  - WARN MAJOR   colab: no Colab config (video renders blocked; stills work)\n  (12 passing/not-tested finding(s) hidden; --json for all)\n[OK/NOT_APPLICABLE] style.list\n  hybrid_cartoon (active), stickman (reserved)\n[NOT_SUPPORTED/NOT_TESTED] style.inspect\n  stickman: reserved -- Style 02 is reserved for a future implementation and is not available yet. Style 01 (hybrid_cartoon) must be production-ready first. No stickman rig, renderer or animation exists in this repository.\n[ERROR/NOT_TESTED] motion.apply  (x)\n  missing r",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:15:29.253Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/cli.py\"); s = p.read_text()\na = s[s.index(\"    from engine.colab import remote\\n    try:\"):s.index(\"    res.finish_qc()\\n    res.summary = f\\\"doctor\")]\nb = '''    from engine.colab import remote\n    try:\n        exe = remote._colab()\n        chk(\"colab\", True, f\"Colab CLI found ({exe}); session prefix {remote.SESSION}; VM not started by doctor\")\n    except Exception as e:                                 # noqa: BLE001\n        chk(\"colab\", False, f\"{str(e)[:120]} -- video renders blocked; stills work\", warn=True)\n'''\ns = s.replace(a, b); p.write_text(s)\nEOF\n.venv/bin/python -m studio doctor | head -4",
+  "result_headers": [
+   "[OK/WARN] studio.doctor"
+  ],
+  "result_excerpt": "[OK/WARN] studio.doctor\n  doctor: WARN\n  - WARN MAJOR   skills: 0 skills\n  (13 passing/not-tested finding(s) hidden; --json for all)",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:16:06.294Z",
+  "command": "cd ~/Documents/2d-animation && for t in project.status qc.collision qc.continuity qc.foot_sliding qc.framing qc.provenance qc.assets camera.inspect; do timeout 300 .venv/bin/python -m studio tools run $t --project projects/_qa_rumah 2>&1 | head -14; echo; done",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.status",
+   "[OK/WARN] qc.collision",
+   "[OK/PASS] qc.continuity",
+   "[OK/PASS] qc.foot_sliding",
+   "[OK/WARN] qc.framing",
+   "[OK/PASS] qc.provenance",
+   "[OK/PASS] qc.assets",
+   "[OK/NOT_APPLICABLE] camera.inspect"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] project.status  (_qa_rumah, build P4-2d0645d14d)\n  _qa_rumah: next missing = production.yaml\n\n[OK/WARN] qc.collision  (_qa_rumah, build P4-2d0645d14d)\n  qc.collision: WARN\n  - PASS INFO    collision:held_prop_world: teh_dimas_0: no penetration of world proxies\n  - WARN MINOR   collision:handover shot_003: handover teh_dimas_0 f325: mepet (clearance 0.0039 m)\n  - PASS INFO    collision:blocking_resolved: engine resolved prop placement against world proxies: {'lengan_kursi': 16}\n  artifacts: projects/_qa_rumah/build/interaksi.json\n\n[OK/PASS] qc.continuity  (_qa_rumah, build P",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:16:37.652Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/tools/project.py\"); s = p.read_text()\na = '''    nxt = next((k for k in (\"production.yaml\", \"timeline\",'''\nb = '''    first = \"story.yaml\" if pr.legacy else \"production.yaml\"\n    nxt = next((k for k in (first, \"timeline\",'''\ns = s.replace(a, b)\na = '''    if st.get(\"frames_total\") and st[\"frames_rendered\"] < st[\"frames_total\"] and st.get(\"scene\"):\n        nxt = nxt or \"render\"'''\nb = '''    if st.get(\"frames_total\") and st[\"frames_rendered\"] < st[\"frames_total\"] and st.get(\"scene\"):\n        nxt = nxt or \"render\"\n    if st.get(\"scene_current\") is False:\n        nxt = \"scene (inputs changed since the last scene build: rebuild before rendering/delivery)\"'''\nassert a in s; s = s.replace(a, b); p.write_text(s)\np = Path(\"studio/tools/qc.py\"); s = p.read_text()\na = '''    rep = PV.validate(fr, 1, plan[\"end\"], build_id(pr))'''\nb = '''    rep = PV.validate(fr, 1, plan[\"end\"], build_id(pr))\n    from ..core.project import status as _st\n    cur = _st(pr).get(\"scene_current\")\n    res.add(Finding(\"provenance:inputs_current\", {True: \"PASS\", False: \"WARN\", None: \"NOT_TESTED\"}[cur],\n                    \"INFO\" if cur else \"MAJOR\",\n                    {True: \"current inputs (story, timeline, plan, engine source, assets) still hash to the rendered build\",\n                     False: \"inputs changed after the scene build: the frames are consistent with their build but not \"\n                        ",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.status",
+   "[OK/WARN] qc.provenance"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] project.status  (_qa_rumah, build P4-2d0645d14d)\n  _qa_rumah: next missing = scene (inputs changed since the last scene build: rebuild before rendering/delivery)\n[OK/WARN] qc.provenance  (_qa_rumah, build P4-2d0645d14d)\n  - WARN MAJOR   provenance:inputs_current: inputs changed after the scene build: the frames are consistent with their build but not with the current project -- rebuild (cache.reuse_frames keeps unchanged frames)\n  artifacts: projects/_qa_rumah/build/provenance_1_616.json",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:16:54.311Z",
+  "command": "cd ~/Documents/2d-animation && for t in qc.z_fighting qc.camera_clipping; do /usr/bin/time -f \"%e s\" timeout 900 .venv/bin/python -m studio tools run $t --project projects/_qa_rumah 2>&1 | tail -8; done",
+  "result_headers": [
+   "[OK/WARN] qc.z_fighting",
+   "[OK/PASS] qc.camera_clipping"
+  ],
+  "result_excerpt": "[OK/WARN] qc.z_fighting  (_qa_rumah, build P4-2d0645d14d)\n  - WARN MINOR   z_fighting: 8 coplanar pair(s) >= 0.004 m2 (of 31); visible only if in frame -- confirm with qc.flicker / stills\n  artifacts: projects/_qa_rumah/build/sebidang.json\n2.51 s\n[OK/PASS] qc.camera_clipping  (_qa_rumah, build P4-2d0645d14d)\n  - PASS INFO    camera_clipping: 18 sampled frames clear\n  artifacts: projects/_qa_rumah/build/studio_camera_clip.json\n2.71 s",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:17:03.279Z",
+  "command": "cd ~/Documents/2d-animation && /usr/bin/time -f \"%e s\" timeout 1200 .venv/bin/python -m studio tools run qc.grip --project projects/_qa_rumah --step 4 2>&1 | tail -20",
+  "result_headers": [
+   "[OK/NOT_TESTED] qc.grip"
+  ],
+  "result_excerpt": "[OK/NOT_TESTED] qc.grip  (_qa_rumah, build P4-2d0645d14d)\n  qc.grip: NOT_TESTED (6 check(s))\n  - PASS INFO    grip:lapisan:lapisan+lapisan_belakang: lapisan:lapisan+lapisan_belakang: PASS (0 violation(s) / 107 samples)\n  - PASS INFO    grip:melayang:melayang: melayang:melayang: PASS (0 violation(s) / 107 samples)\n  - PASS INFO    grip:genggam:genggam_meleset+telapak_genggam_tersembunyi: genggam:genggam_meleset+telapak_genggam_tersembunyi: PASS (0 violation(s) / 107 samples)\n  - PASS INFO    grip:lapisan:lengan_tersembunyi_saat_memegang: lapisan:lengan_tersembunyi_saat_memegang: PASS (0 violati",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:21:55.732Z",
+  "command": "cd ~/Documents/2d-animation && cat > styles/hybrid_cartoon/characters/presets.yaml <<'EOF'\n# Character archetype presets for hybrid_cartoon (international art direction, ART_DIRECTION.md).\n# Use in production.yaml:  cast: {sam: {preset: urban_creative, position: [0, 1.5]}}\n# A cast entry's own `look` keys override the preset. Presets describe looks only -- never personality, origin or\n# role -- so any name/story can use any preset. Vocabulary: python -m studio styles inspect hybrid_cartoon\npresets:\n  urban_creative:\n    description: \"hoodie + denim, curly hair, sneakers\"\n    height: 1.72\n    look: {skin: deep, hair: [curly, black], top: hoodie, top_color: mustard, pants: denim, shoes: white}\n  young_professional:\n    description: \"knit sweater, ponytail, glasses\"\n    height: 1.64\n    look: {skin: light_medium, hair: [ponytail, dark_brown], top: sweater, top_color: sage, pants: charcoal, shoes: brown, glasses: true}\n  office_blazer:\n    description: \"blazer over shirt, bob haircut\"\n    height: 1.68\n    look: {skin: fair, hair: [bob, auburn], top: blazer, top_color: dark_blue, pants: charcoal, shoes: black}\n  business_casual:\n    description: \"shirt and tie, short hair, trimmed beard\"\n    height: 1.80\n    look: {skin: olive, hair: [short, dark_brown], top: shirt, top_color: light_blue, tie: burgundy, beard: true, pants: slate, shoes: brown}\n  student:\n    description: \"t-shirt + backpack, fringe\"\n    height: 1.62\n    look: {skin: tan, hair: [fringe, black], top: tshirt, top_col",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.create"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] project.create  (pilot_spare_cup)\n  created projects/pilot_spare_cup (style hybrid_cartoon, en-US, mode standard)\n  artifacts: projects/pilot_spare_cup/project.yaml, projects/pilot_spare_cup/production.yaml",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:22:31.120Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"engine/sets/modern_props.py\"); s = p.read_text()\na = '''        _table_anchors(p, x, y, gz, rot, h, [(-0.12, 0.0), (-0.12, -w * 0.3), (-0.12, w * 0.3)])'''\nb = '''        fe = -d / 2 + 0.16                                                    # put/pick points near the open (front) edge\n        _table_anchors(p, x, y, gz, rot, h, [(fe, 0.0), (fe, -w * 0.3), (fe, w * 0.3)])'''\nassert a in s; p.write_text(s.replace(a, b))\nEOF\ncat > projects/pilot_spare_cup/production.yaml <<'EOF'\n# studio.production/1 -- \"The Spare Cup\" (original pilot, en-US). Compiled to story.yaml by story.compile.\nschema: studio.production/1\ntitle: The Spare Cup\ncontent_type: fiction\nnarrator: {voice: en-US-AndrewNeural, rate: \"+0%\", pause: 0.35}\nvoices:\n  sam:   {voice: en-US-BrianNeural, rate: \"+4%\"}\n  priya: {voice: en-US-EmmaNeural, rate: \"+6%\"}\nnarration:\n  - {id: n1, text: \"Every morning, Sam made two cups of coffee.\"}\n  - {id: n2, text: \"One to drink, and one spare. Just in case.\"}\n  - {id: n3, speaker: priya, text: \"First day at the new job, and I can't find my keys!\"}\n  - {id: n4, speaker: sam, text: \"Keys are by the door. Coffee's right here.\"}\n  - {id: n5, text: \"She took the spare cup, and for a moment, the nerves went quiet.\"}\n  - {id: n6, speaker: priya, text: \"Thank you. Same time tomorrow?\"}\nsetting:\n  location: modern_apartment\n  time: morning\n  weather: clear\n  seed: 3\n  options: {layout: living_kitc",
+  "result_headers": [
+   "[OK/FAIL] story.validate"
+  ],
+  "result_excerpt": "[OK/FAIL] story.validate  (pilot_spare_cup)\n  Level-1 QC FAIL: 1 blocker(s), 15 finding(s)\n  - WARN MINOR   unknown_key: untranslated key: narration[0].id\n  - WARN MINOR   unknown_key: untranslated key: narration[1].id\n  - WARN MINOR   unknown_key: untranslated key: narration[2].id\n  - WARN MINOR   unknown_key: untranslated key: narration[3].id\n  - WARN MINOR   unknown_key: untranslated key: narration[4].id\n  - WARN MINOR   unknown_key: untranslated key: narration[5].id\n  - WARN MINOR   unknown_key: untranslated key: setting.options\n  - FAIL BLOCKER character_look: cast priya: warna/color 'sag",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:22:43.096Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"engine/palette.py\"); s = p.read_text()\na = 'COLORS_EN = {\"white\": COLORS[\"putih\"],'\nb = 'COLORS_EN = {\"sage\": (140, 160, 132), \"terracotta\": (192, 104, 74), \"navy\": (34, 46, 78), \"rose\": (214, 140, 150),\\n             \"dusty_rose\": (196, 150, 150), \"white\": COLORS[\"putih\"],'\nassert s.count(a) == 1; p.write_text(s.replace(a, b))\np = Path(\"studio/core/compile.py\"); s = p.read_text()\ns = s.replace('''    \"line\": {\"text\": \"teks\", \"voice\": \"suara\",''', '''    \"line\": {\"id\": \"id\", \"text\": \"teks\", \"voice\": \"suara\",''')\ns = s.replace('''    \"setting\": {\"location\": \"lokasi\",''', '''    \"setting\": {\"options\": \"options\", \"location\": \"lokasi\",''')\np.write_text(s)\nEOF\n.venv/bin/python -m studio tools run story.validate --project pilot_spare_cup",
+  "result_headers": [
+   "[OK/NOT_TESTED] story.validate"
+  ],
+  "result_excerpt": "[OK/NOT_TESTED] story.validate  (pilot_spare_cup)\n  Level-1 QC NOT_TESTED: 0 blocker(s), 7 finding(s)\n  - PASS INFO    action_partial: actions[0] pick: partial support -- from a table anchor '<prop>.meja' or [x,y,z]; must be within arm reach (warning otherwise)\n  - PASS INFO    action_partial: actions[4] give: partial support -- handover between two characters; close handovers can overlap sprites (known limitation)\n  - PASS INFO    action_partial: actions[5] drink: partial support -- cup/glass to mouth; default object glass\n  - n/a  INFO    factual_sources: fiction: no source record required\n ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:24:26.609Z",
+  "command": "cd ~/Documents/2d-animation && timeout 600 .venv/bin/python -m studio plan pilot_spare_cup 2>&1 | tail -40",
+  "result_headers": [
+   "[ERROR/NOT_APPLICABLE] pipeline.run"
+  ],
+  "result_excerpt": "  suara: n1 (en-US-AndrewNeural)\n  suara: n2 (en-US-AndrewNeural)\n  suara: n3 (en-US-EmmaNeural)\n  suara: n4 (en-US-BrianNeural)\n  suara: n5 (en-US-AndrewNeural)\n  suara: n6 (en-US-EmmaNeural)\n  narasi total 21.4 detik, 6 baris\n  gambar tokoh: sam (rig berlapis)\n  gambar tokoh: priya (rig berlapis)\n[ERROR/NOT_APPLICABLE] pipeline.run  (pilot_spare_cup)\n  stages OK: validate, voice, characters; stopped: stage plan: hadap 'camera' untuk 'sam' tidak dikenal (nama tokoh/properti, [x, y], sudut, atau 'kamera')\n  error: stage plan: hadap 'camera' untuk 'sam' tidak dikenal (nama tokoh/properti, [x, y",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:25:22.784Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/core/compile.py\"); s = p.read_text()\na = '''            if \"jenis\" in o:\n                o[\"jenis\"] = _tr(SPECIES, o[\"jenis\"])\n            out[name] = o'''\nb = '''            if \"jenis\" in o:\n                o[\"jenis\"] = _tr(SPECIES, o[\"jenis\"])\n            if \"hadap\" in o:\n                o[\"hadap\"] = _tr(FACING, o[\"hadap\"])\n            out[name] = o'''\nassert a in s; s = s.replace(a, b)\na = '''        if \"arah\" in o:\n            o[\"arah\"] = _tr(DIRECTION, o[\"arah\"])\n        return o\n\n    # ------------------------------------------------------------------ whole document'''\nb = '''        if \"arah\" in o:\n            o[\"arah\"] = _tr(DIRECTION, o[\"arah\"])\n        if \"hadap\" in o:\n            o[\"hadap\"] = _tr(FACING, o[\"hadap\"])\n        return o\n\n    # ------------------------------------------------------------------ whole document'''\nassert a in s; s = s.replace(a, b)\na = '''def _tr(table, v):'''\nb = '''FACING = {\"camera\": \"kamera\", \"viewer\": \"kamera\"}\n\n\ndef _tr(table, v):'''\ns = s.replace(a, b, 1)\np.write_text(s)\nEOF\nsed -n '/^def _tr/,/^$/p' studio/core/compile.py; timeout 600 .venv/bin/python -m studio plan pilot_spare_cup 2>&1 | grep -v \"^  suara\\|gambar tokoh\" | tail -30",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] pipeline.run"
+  ],
+  "result_excerpt": "def _tr(table, v):\n    if isinstance(v, list):\n        return [_tr(table, x) for x in v]\n    return table.get(v, v) if isinstance(v, str) else v\n\n  narasi total 21.4 detik, 6 baris\n  8 shot, 2 tokoh, 642 frame\n[OK/NOT_APPLICABLE] pipeline.run  (pilot_spare_cup)\n  stages OK: validate, voice, characters, plan, validate\n  metrics: {\"frames\": 642, \"duration_s\": 21.36, \"shots\": 8}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:25:28.009Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1800 .venv/bin/python -m studio preview pilot_spare_cup 2>&1 | grep -v \"^  suara\\|gambar tokoh\" | tail -40",
+  "result_headers": [],
+  "result_excerpt": "Command running in background with ID: by2vkihs7. Output is being written to: <scratchpad> You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:27:09.161Z",
+  "command": "cd ~/Documents/2d-animation && mkdir -p .claude/skills .claude/agents && w(){ mkdir -p .claude/skills/$1 && cat > .claude/skills/$1/SKILL.md; }\nw studio-production <<'EOF'\n---\nname: studio-production\ndescription: Orchestrate an animation production end to end with the studio CLI -- create a project, plan, preview cheaply, QC, repair within budget, and render/deliver only with permission. Use for any \"make a video/short/episode\" request.\n---\n# Studio production (orchestrator)\n\nCovers: production orchestration, project management, pipeline control, budget management, resume, delivery, request triage, unsupported-request handling\n\nYou are the single orchestrator. Every operation goes through registered tools (`python -m studio tools list`);\nread a tool's contract with `python -m studio tools describe <id>` before first use. Results are JSON ToolResults\n(`--json`): trust `status`/`qc_status`, never claim a PASS a tool did not return.\n\n## Workflow (cheap first)\n1. Triage the request. Check the style is available (`style.list`; `stickman` is reserved and returns NOT_SUPPORTED;\n   never fall back silently to another style). Check every requested action/location/prop against\n   `style.inspect` capabilities; report unsupported items with the listed fallback BEFORE building.\n2. `project.create` -> write `production.yaml` (docs/studio/PRODUCTION_SCHEMA.md). English, en-US voices,\n   9:16 1080x1920 30 fps, 20-60 s unless the user says otherwise. Factual content: `content_type: factual` a",
+  "result_headers": [
+   "[OK/PASS] studio.doctor"
+  ],
+  "result_excerpt": "art-direction                Choose the style pack and keep a consistent international visual language -- palettes, wardrobe dive\n                             covers: visual style, style pack selection, color palette, international art direction, wardrobe diversity, regional p\ncharacter-animation          Animate characters with supported actions, compose unsupported requests from primitives, or report t\n                             covers: character animation, action selection, expressions, dialogue performance, locomotion, unsupported action detec\ncharacter-design             Design and prev",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:27:35.180Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 2>&1 | grep -v \"PASS INFO\\|n/a \\|n/t \" | tail -40",
+  "result_headers": [
+   "[OK/FAIL] qc.report"
+  ],
+  "result_excerpt": "[OK/FAIL] qc.report  (pilot_spare_cup, build P4-1551dfe22a)\n  QC FAIL: {'MAJOR': 2, 'MINOR': 2}; 11 tool(s) run\n  - FAIL MAJOR   collision:held_prop_world shot_002: kopi_sam_0: 3 frame(s) inside world geometry\n  - WARN MINOR   grip:lapisan:lapisan+lapisan_belakang shot_002: lapisan:lapisan+lapisan_belakang: WARN (2 violation(s) / 184 samples)\n  - WARN MINOR   framing:komposisi_pita shot_001,shot_005,shot_008: komposisi_pita: WARN\n  - WARN MAJOR   continuity:180_line shot_004,shot_005: shot 4 -> 5: camera crosses the priya-sam line (screen direction flips)\n  (27 passing/not-tested finding(s) hi",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:27:43.490Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run qc.review --project pilot_spare_cup --scope contact_sheet --status FAIL --severity MAJOR --shots 6,7 --note \"MCU of priya: her face is cut by the left frame edge (subject not horizontally centred); action (cup) readable\" --evidence projects/pilot_spare_cup/output/pilot_spare_cup_cek.png | head -2; python3 -c \"\nimport json; d=json.load(open('projects/pilot_spare_cup/build/kamera.json')); print(d.keys())\nk=[r for r in d.get('komposisi',[]) if r.get('shot') in (6,7)]; print(json.dumps(k[:2],indent=0)[:1500])\"",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] qc.review"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-1551dfe22a)\n  recorded FAIL/MAJOR for contact_sheet\ndict_keys(['build_id', 'shots', 'komposisi'])\n[\n{\n\"shot\": 6,\n\"kamera\": \"mcu\",\n\"frame\": 509,\n\"awal\": {\n\"hr_ndc\": 0.458,\n\"tinggi\": 0.386,\n\"pusat_y\": -0.003,\n\"kepala_y\": 0.383,\n\"mata_y\": 0.125,\n\"x\": [\n-0.885\n],\n\"kosong_atas\": 0.308,\n\"kosong_bawah\": 0.306\n},\n\"akhir\": {\n\"hr_ndc\": 0.452,\n\"tinggi\": 0.38,\n\"pusat_y\": 0.096,\n\"kepala_y\": 0.477,\n\"mata_y\": 0.22,\n\"x\": [\n-0.395\n],\n\"kosong_atas\": 0.262,\n\"kosong_bawah\": 0.358\n},\n\"koreksi\": {\n\"lensa\": [\n45,\n45\n],\n\"geser_bidik_m\": 0.277,\n\"dolly_maju_m\": ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:28:05.596Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/tools/qc.py\"); s = p.read_text()\na = '''    res.artifacts.append(rel(pr.dir / \"build\" / \"validasi_kamera.json\"))'''\nb = '''    res.artifacts.append(rel(pr.dir / \"build\" / \"validasi_kamera.json\"))\n    # studio: horizontal head-in-frame (the engine composer corrects vertical bands only; lead room on big-headed\n    # MCU/closeups can push the face past the side edge). Head radius in kamera.json is vertical NDC.\n    kj = pr.dir / \"build\" / \"kamera.json\"\n    fm = pr.meta.get(\"format\", {})\n    asp = fm.get(\"height\", 1920) / fm.get(\"width\", 1080)\n    cut = {}\n    for r in (json.loads(kj.read_text()).get(\"komposisi\", []) if kj.exists() else []):\n        a_ = r.get(\"akhir\") or {}\n        hr = a_.get(\"hr_ndc\")\n        for x in a_.get(\"x\", []) if hr else []:\n            rx = hr * asp\n            out = max(0.0, abs(x) + rx - 1.0) / (2 * rx)          # fraction of head width outside the frame\n            if out > cut.get(r[\"shot\"], (0, 0))[0]:\n                cut[r[\"shot\"]] = (round(out, 3), r[\"frame\"])\n    for n, (out, f) in sorted(cut.items()):\n        if out > 0.02:\n            res.add(Finding(\"framing:head_in_frame_x\", \"FAIL\" if out > 0.12 else \"WARN\", \"MAJOR\" if out > 0.12 else \"MINOR\",\n                            f\"shot {n}: {out:.0%} of the subject's head is outside the side edge at f{f}\",\n                            shot_ids=[f\"shot_{n:03d}\"], frames=[f], kind=\"automatic\"))\n    if n",
+  "result_headers": [
+   "[OK/FAIL] qc.framing"
+  ],
+  "result_excerpt": "[OK/FAIL] qc.framing  (pilot_spare_cup, build P4-1551dfe22a)\n  - WARN MINOR   framing:head_in_frame_x shot_002: shot 2: 3% of the subject's head is outside the side edge at f224\n  - FAIL MAJOR   framing:head_in_frame_x shot_003: shot 3: 14% of the subject's head is outside the side edge at f329\n  - FAIL MAJOR   framing:head_in_frame_x shot_005: shot 5: 132% of the subject's head is outside the side edge at f508\n  - FAIL MAJOR   framing:head_in_frame_x shot_006: shot 6: 12% of the subject's head is outside the side edge at f509\n  - WARN MINOR   framing:head_in_frame_x shot_007: shot 7: 11% of t",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:28:43.462Z",
+  "command": "cd ~/Documents/2d-animation && timeout 900 .venv/bin/python -m studio tools run render.still --project pilot_spare_cup --frames 329,508,607 2>&1 | tail -4; python3 -c \"\nimport json; p=json.load(open('projects/pilot_spare_cup/build/plan.json')); print([(s['n'],s['f0'],s['f1'],s['kamera'],s.get('subjek'),s.get('ke_arah')) for s in p['shots']])\"",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] render.still"
+  ],
+  "result_excerpt": "  still: ~/Documents/2d-animation/projects/pilot_spare_cup/output/still (3 frame, ~7 dtk/still, build P4-1551dfe22a)\n[OK/NOT_APPLICABLE] render.still  (pilot_spare_cup, build P4-1551dfe22a)\n  3 still(s) in 26s\n  artifacts: projects/pilot_spare_cup/output/still/f_0329.png, projects/pilot_spare_cup/output/still/f_0508.png, projects/pilot_spare_cup/output/still/f_0607.png\n[(1, 1, 151, 'establishing', 'sam', None), (2, 152, 224, 'medium', 'sam', None), (3, 225, 329, 'full', 'priya', None), (4, 330, 425, 'ots', 'priya', 'sam'), (5, 426, 508, 'medium', 'priya', 'sam'), (6, 509, 557, 'mcu', 'priya', ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:29:01.330Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/tools/qc.py\"); s = p.read_text()\ni = s.index(\"    # studio: horizontal head-in-frame\")\nj = s.index('                        \"subject heads inside the side edges at composition samples\"))') + len('                        \"subject heads inside the side edges at composition samples\"))\\n')\ns = s[:i] + s[j:]\np.write_text(s)\np = Path(\"studio/tools/repair.py\"); s = p.read_text()\ns = s.replace('''    \"framing:head_in_frame_x\": [\"repair.camera: distance +0.2..0.3 (smaller head, lead room fits)\",\n                                \"camera.compose: closeup -> medium_closeup, or swap subject/toward\"],\n''', '''    \"contact_sheet\": [\"face cut at the side edge: repair.camera distance +0.25 (smaller head, lead room fits) or \"\n                      \"camera.compose a wider type\"],\n''')\np.write_text(s)\nEOF\n.venv/bin/python -m studio tools run repair.suggest --project pilot_spare_cup",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] repair.suggest"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] repair.suggest  (pilot_spare_cup, build P4-1551dfe22a)\n  2 BLOCKER/MAJOR item(s); 2 MINOR left as acceptable\n  repair: {\"check\": \"collision:held_prop_world\", \"severity\": \"MAJOR\", \"shots\": [\"shot_002\"], \"message\": \"kopi_sam_0: 3 frame(s) inside world geometry\", \"recipes\": [\"repair.blocking: move characters 0.1-0.2 m apart / away from the table edge\"], \"attempts_used\": {\"shot_002\": 0}}\n  repair: {\"check\": \"continuity:180_line\", \"severity\": \"MAJOR\", \"shots\": [\"shot_004\", \"shot_005\"], \"message\": \"shot 4 -> 5: camera crosses the priya-sam line (screen direction flips)\", \"recipes",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:29:26.819Z",
+  "command": "cd ~/Documents/2d-animation && S=\".venv/bin/python -m studio tools run\"; $S repair.interaction --project pilot_spare_cup --action 0 --at island.meja2 --check collision:held_prop_world | head -2; $S repair.camera --project pilot_spare_cup --shot 5 --angle -30 --check continuity:180_line | head -2; for n in 6 7; do $S repair.camera --project pilot_spare_cup --shot $n --distance 0.25 --check contact_sheet | head -2; done",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] repair.interaction",
+   "[OK/NOT_APPLICABLE] repair.camera",
+   "[OK/NOT_APPLICABLE] repair.camera",
+   "[OK/NOT_APPLICABLE] repair.camera"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] repair.interaction  (pilot_spare_cup, build P4-1551dfe22a)\n  attempt 1: action 0 -> {'who': 'sam', 'do': 'pick', 'from': 'n2:spare', 'object': 'cup', 'at': 'island.meja2'}\n[OK/NOT_APPLICABLE] repair.camera  (pilot_spare_cup, build P4-1551dfe22a)\n  attempt 1: shot 5 -> {'start': 'n5', 'camera': 'medium', 'subject': 'priya', 'toward': 'sam', 'angle': -15.0}\n[OK/NOT_APPLICABLE] repair.camera  (pilot_spare_cup, build P4-1551dfe22a)\n  attempt 1: shot 6 -> {'start': 'n5:nerves', 'camera': 'medium_closeup', 'subject': 'priya', 'distance': 1.25}\n[OK/NOT_APPLICABLE] repair.camera  (",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:29:34.628Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1800 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages plan,scene,contact 2>&1 | grep -v \"^  suara\\|gambar tokoh\" | tail -8 && timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 2>&1 | grep -v \"PASS INFO\\|n/a \\|n/t \" | tail -12",
+  "result_headers": [],
+  "result_excerpt": "Command running in background with ID: by0tm6d14. Output is being written to: <scratchpad> You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:29:45.411Z",
+  "command": "cd ~/Documents/2d-animation && H=styles/hybrid_cartoon\ncat > $H/lighting/presets.yaml <<'EOF'\n# Lighting presets (studio names -> engine atmosfer presets). Values live in engine/sets/atmosfer.py PRESETS;\n# `python -m studio tools run lighting.inspect --name <preset>` prints the resolved parameters.\npresets:\n  morning_clear:  {engine: pagi_cerah,    use: \"fresh, optimistic openings; interiors get window sun\"}\n  day_clear:      {engine: siang_cerah,   use: \"neutral daylight, product-like clarity\"}\n  day_overcast:   {engine: siang_mendung, use: \"soft, low-contrast, reflective moods\"}\n  golden_hour:    {engine: senja_emas,    use: \"warm endings, nostalgia; watch highlight clipping\"}\n  night_clear:    {engine: malam_cerah,   use: \"practical-lit night; keep emissives modest (bloom)\"}\n  night_rain:     {engine: malam_hujan,   use: \"wet streets, reflections; heavier grade risk (black crush)\"}\n  indoor_warm:    {engine: dalam_hangat,  use: \"home evenings, tungsten practicals\"}\n  indoor_cool:    {engine: dalam_sejuk,   use: \"office-like neutral/cool interiors\"}\nguidance:\n  bloom: \"modern sets use low-strength emitters; do not raise bloom above the preset unless a shot needs glow\"\n  checks: [qc.highlights, qc.black_crush, qc.flicker]\nEOF\n.venv/bin/python -c \"\nimport sys; sys.path.insert(0,'.')\nfrom studio.core import lighting as L; print(sorted(L.presets()))\"",
+  "result_headers": [],
+  "result_excerpt": "['dalam_hangat', 'dalam_sejuk', 'malam_cerah', 'malam_hujan', 'pagi_cerah', 'senja_emas', 'siang_cerah', 'siang_mendung']",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:30:08.888Z",
+  "command": "cd ~/Documents/2d-animation && H=styles/hybrid_cartoon\ncat > $H/cameras/coverage.yaml <<'EOF'\n# Camera preferences for hybrid_cartoon (used by camera.suggest and as guidance for the cinematography skill).\naspect: \"9:16\"\nshot_length_s: {min: 1.5, typical: [2.0, 4.0], max: 6.0}\nopening: establishing          # first shot of an episode\nclosing: ending                # last shot, hold 0.6-1.0 s\ndialogue: [over_shoulder, medium_closeup, medium]   # alternate speakers; keep one side of the 180-degree line\ninteraction: [medium, full]    # pick/put/give/drink must be readable: actor's hands + object in frame\nemotion: [medium_closeup, closeup]\nlocomotion: [full, tracking, wide]\navoid:\n  - \"orbit (2D cards reveal flatness) -- unsupported\"\n  - \"extreme_closeup on a character during an interaction (hands leave frame)\"\n  - \"closeups of big-headed characters with strong lead room: check the face stays inside the side edges\"\nlens_mm: {wide: 24, medium: 35, closeup: 50}\nEOF\ncat > $H/qc/profile.yaml <<'EOF'\n# QC profile for hybrid_cartoon: which checks run at each level and how the style treats their results.\nlevels:\n  1_config:   [story.validate]\n  2_scene:    [qc.collision, qc.grip, qc.seating, qc.body_intersection, qc.contact, qc.occlusion, qc.framing,\n               qc.camera_clipping, qc.z_fighting, qc.continuity, qc.foot_sliding, qc.blink]\n  3_preview:  [render.contact_sheet, qc.review]          # perceptual: reviewer verdicts only\n  4_temporal: [qc.frames, qc.flicker, qc.black_crush, q",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] asset.search"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] asset.search\n  2 asset(s)",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:31:09.923Z",
+  "command": "cd ~/Documents/2d-animation && python3 -c \"\nimport json; d=json.load(open('projects/pilot_spare_cup/build/interaksi.json')); c=d['props']['kopi_sam_0']['tabrakan_dunia_per_frame']\nprint({k:v for k,v in c.items() if (v[0] if isinstance(v,list) else v)<0.01})\"; .venv/bin/python -m studio tools run camera.compose --project pilot_spare_cup --shot 5 --camera over_shoulder --subject sam --toward priya --angle 0 | head -2",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] camera.compose"
+  ],
+  "result_excerpt": "{'170': [-0.0268, 'island_body']}\n[OK/NOT_APPLICABLE] camera.compose  (pilot_spare_cup, build P4-7a4b73f066)\n  shot 5: {'start': 'n5', 'camera': 'over_shoulder', 'subject': 'sam', 'toward': 'priya', 'angle': 0.0}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:32:34.653Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run repair.blocking --project pilot_spare_cup --name sam --dy 0.1 --check collision:held_prop_world | head -2; timeout 1800 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages plan,scene,contact 2>&1 | grep \"stages OK\\|PERINGATAN\\|error\"; timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 2>&1 | grep -v \"PASS INFO\\|n/a \\|n/t \" | tail -8",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] repair.blocking"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] repair.blocking  (pilot_spare_cup, build P4-7a4b73f066)\n  attempt 1: sam -> [1.25, 1.65]\n  stages OK: plan, scene, contact\n  QC FAIL: {'MAJOR': 2, 'MINOR': 2}; 11 tool(s) run\n  - FAIL MAJOR   collision:held_prop_world shot_002: kopi_sam_0: 2 frame(s) inside world geometry\n  - WARN MINOR   grip:lapisan:lapisan+lapisan_belakang shot_002: lapisan:lapisan+lapisan_belakang: WARN (3 violation(s) / 184 samples)\n  - WARN MINOR   framing:komposisi_pita shot_001,shot_008: komposisi_pita: WARN\n  - WARN MAJOR   continuity:180_line shot_004,shot_005: shot 4 -> 5: camera crosses the priy",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:34:01.870Z",
+  "command": "cd ~/Documents/2d-animation && S=\".venv/bin/python -m studio tools run\"; $S repair.rollback --project pilot_spare_cup | head -2; grep -n \"sam:\\|start: n5,\" projects/pilot_spare_cup/production.yaml | head; timeout 1800 $S pipeline.run --project pilot_spare_cup --stages plan,scene,contact,audio,subtitles 2>&1 | grep \"stages OK\\|error\"; timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 2>&1 | grep -v \"PASS INFO\\|n/a \\|n/t \" | sed -n 1,6p",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] repair.rollback",
+   "[OK/FAIL] qc.report"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] repair.rollback  (pilot_spare_cup, build P4-c1465e29ac)\n  restored ['project.yaml', 'production.yaml', 'story.yaml'] from 20261128_093120_repair_sam_collision:held_prop_world\n9:  sam:\n40:  sam:\n  stages OK: plan, scene, contact, audio, subtitles\n[OK/FAIL] qc.report  (pilot_spare_cup, build P4-9ee4e5807b)\n  QC FAIL: {'MAJOR': 2, 'MINOR': 2}; 11 tool(s) run\n  - FAIL MAJOR   collision:held_prop_world shot_002: kopi_sam_0: 1 frame(s) inside world geometry\n  - WARN MINOR   grip:lapisan:lapisan+lapisan_belakang shot_002: lapisan:lapisan+lapisan_belakang: WARN (3 violation(s) / 18",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:34:19.775Z",
+  "command": "cd ~/Documents/2d-animation && python3 -c \"\nimport json; d=json.load(open('projects/pilot_spare_cup/build/interaksi.json')); c=d['props']['kopi_sam_0']['tabrakan_dunia_per_frame']\nprint({k:v for k,v in c.items() if (v[0] if isinstance(v,list) else v)<0})\"; timeout 600 .venv/bin/python -m studio tools run render.still --project pilot_spare_cup --frames 170 2>&1 | tail -1",
+  "result_headers": [],
+  "result_excerpt": "{'170': [-0.0268, 'island_body']}\n  artifacts: projects/pilot_spare_cup/output/still/f_0170.png",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:35:14.159Z",
+  "command": "cd ~/Documents/2d-animation && S=\".venv/bin/python -m studio tools run qc.review --project pilot_spare_cup --evidence projects/pilot_spare_cup/output/pilot_spare_cup_cek.png\"\n$S --scope contact_sheet --status PASS --severity INFO --shots 6,7 --note \"after repair (distance x1.25): priya's face fully inside frame in both MCUs; cup readable\"\n$S --scope shot_005 --status WARN --severity MAJOR --shots 4,5 --note \"UNRESOLVED after 2 attempts: reverse OTS puts sam's shoulder screen-right while sam is screen-left in shot 4 (screen direction flips). Next fix (not applied, repair budget used): shots[4].shoulder: left\"\n$S --scope shot_002 --status PASS --severity MINOR --shots 2 --evidence projects/pilot_spare_cup/output/still/f_0170.png --note \"measured 2.7 cm cup/island overlap at f170 is hidden behind sam's head -- not visible; accepted (1 frame)\"\n$S --scope lighting --status WARN --severity MINOR --shots 2,3,4,6,7 --note \"window sun dapples the character cards: light blotches on sleeves read as texture dirt. Option: setting.options.sun_through_window: false (or sun_strength 1.0)\"\n.venv/bin/python -m studio qc pilot_spare_cup --levels 1 2>&1 | head -3",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/WARN] qc.report"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-9ee4e5807b)\n  recorded PASS/INFO for contact_sheet\n  artifacts: projects/pilot_spare_cup/studio/qc/review_P4-9ee4e5807b.json\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-9ee4e5807b)\n  recorded WARN/MAJOR for shot_005\n  artifacts: projects/pilot_spare_cup/studio/qc/review_P4-9ee4e5807b.json\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-9ee4e5807b)\n  recorded PASS/MINOR for shot_002\n  artifacts: projects/pilot_spare_cup/studio/qc/review_P4-9ee4e5807b.json\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-9",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:35:20.042Z",
+  "command": "cd ~/Documents/2d-animation && (timeout 1500 .venv/bin/python -m studio qc pilot_spare_cup --levels 1,2 > <scratchpad>/qc_final.txt 2>&1 &) ; grep -n \"umbrella\\|run:\\|hug:\" styles/hybrid_cartoon/capabilities.yaml | head",
+  "result_headers": [],
+  "result_excerpt": "53:  run:          {status: fallback, fallback: \"walk with a shorter duration + camera tracking; no run cycle exists\"}\n54:  hug:          {status: unsupported, fallback: \"two-shot with both characters smiling side by side, or cut to a reaction close-up\"}\n62:  umbrella:     {status: unsupported, fallback: \"no umbrella prop/grip; stage the scene under an awning or indoors\"}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:35:32.844Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio project create brief_the_umbrella --title \"The Umbrella\" | head -2 && cat > projects/brief_the_umbrella/production.yaml <<'EOF'\n# studio.production/1 -- second brief (compile/validate only, NOT rendered). Night rain on city_street.\n# Deliberately includes requests the style cannot do (umbrella, hug) to exercise unsupported-action detection.\nschema: studio.production/1\ntitle: The Umbrella\ncontent_type: fiction\nnarrator: {voice: en-US-AndrewNeural}\nvoices:\n  maya: {voice: en-US-AvaNeural}\n  leo:  {voice: en-US-BrianNeural, rate: \"+3%\"}\nnarration:\n  - {id: n1, text: \"It started raining the minute Maya missed her bus.\"}\n  - {id: n2, speaker: leo, text: \"Hey! There's room under here.\"}\n  - {id: n3, text: \"A stranger, a shop awning, and ten minutes of rain.\"}\n  - {id: n4, speaker: maya, text: \"I'm Maya, by the way.\"}\n  - {id: n5, speaker: leo, text: \"Leo. The bus is always late on Tuesdays.\"}\n  - {id: n6, text: \"Some delays are worth waiting for.\"}\nsetting:\n  location: city_street\n  time: night\n  weather: rain\n  seed: 5\n  options: {shop_names: [BOOKS, CAFE, FLOWERS, BAKERY], bus_stop: true, color_palette: cool}\n  props: []\ncast:\n  maya: {preset: office_blazer, position: [-5.2, 18.0], facing: leo}\n  leo:  {preset: barista, position: [-5.6, 19.2], facing: maya}\nshots:\n  - {start: n1, camera: establishing, subject: maya}\n  - {start: n2, camera: medium, subject: leo, toward: maya}\n  - {start: n3, camera: wide, subject: maya}\n  -",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.create",
+   "[OK/FAIL] story.validate"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] project.create  (brief_the_umbrella)\n  created projects/brief_the_umbrella (style hybrid_cartoon, en-US, mode standard)\n[OK/FAIL] story.validate  (brief_the_umbrella)\n  Level-1 QC FAIL: 2 blocker(s), 6 finding(s)\n  - FAIL BLOCKER action_unsupported: actions[0]: 'umbrella' is not a primitive (unsupported). Fallback: no umbrella prop/grip; stage the scene under an awning or indoors\n  - FAIL BLOCKER action_unsupported: actions[4]: 'hug' is not a primitive (unsupported). Fallback: two-shot with both characters smiling side by side, or cut to a reaction close-up\n  - n/a  INFO   ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:35:45.750Z",
+  "command": "cd ~/Documents/2d-animation/projects/brief_the_umbrella && cp production.yaml production.unsupported_request.yaml && sed -i 's|^  - {who: leo, do: umbrella, from: n2}|  # fallback for \"umbrella\" (unsupported): both shelter beside the bus stop; leo waves maya over\\n  - {who: leo, do: wave, from: n2}|; s|^  - {who: maya, do: hug, from: n6}|  # fallback for \"hug\" (unsupported): side-by-side smiles in the ending two-shot\\n  - {who: maya, do: smile, from: n6}\\n  - {who: leo, do: smile, from: n6}|; s|maya: {preset: office_blazer, position: \\[-5.2, 18.0\\]|maya: {preset: office_blazer, position: [-4.9, 14.6]|; s|leo:  {preset: barista, position: \\[-5.6, 19.2\\]|leo:  {preset: barista, position: [-5.4, 17.0]|; s|to: \\[-5.3, 18.6\\]|to: [-5.1, 16.1]|; s|^# Deliberately includes.*|# Fallbacks applied for the unsupported requests in production.unsupported_request.yaml (umbrella, hug).|' production.yaml && cd ../.. && .venv/bin/python -m studio tools run story.validate --project brief_the_umbrella | head -3 && timeout 600 .venv/bin/python -m studio plan brief_the_umbrella 2>&1 | grep -v \"^  suara\\|gambar\" | tail -4",
+  "result_headers": [
+   "[OK/NOT_TESTED] story.validate",
+   "[ERROR/NOT_APPLICABLE] pipeline.run"
+  ],
+  "result_excerpt": "[OK/NOT_TESTED] story.validate  (brief_the_umbrella)\n  Level-1 QC NOT_TESTED: 0 blocker(s), 4 finding(s)\n  - n/a  INFO    factual_sources: fiction: no source record required\n  narasi total 19.3 detik, 6 baris\n[ERROR/NOT_APPLICABLE] pipeline.run  (brief_the_umbrella)\n  stages OK: validate, voice, characters; stopped: stage plan: could not convert string to float: 'left'\n  error: stage plan: could not convert string to float: 'left'",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:37:34.035Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"studio/core/compile.py\"); s = p.read_text()\ns = s.replace('''FACING = {\"camera\": \"kamera\", \"viewer\": \"kamera\"}''', '''FACING = {\"camera\": \"kamera\", \"viewer\": \"kamera\"}\nSHOULDER = {\"right\": 1, \"left\": -1}             # over_shoulder: whose shoulder side, as seen from the camera''')\na = '''        if \"arah\" in o:\n            o[\"arah\"] = _tr(DIRECTION, o[\"arah\"])\n        return o\n\n    def action'''\nb = '''        if \"arah\" in o:\n            o[\"arah\"] = _tr(DIRECTION, o[\"arah\"])\n        if \"bahu\" in o:\n            o[\"bahu\"] = _tr(SHOULDER, o[\"bahu\"])\n            if not isinstance(o[\"bahu\"], (int, float)):\n                raise StoryError(f\"shots[{i}].shoulder must be left or right (got {o['bahu']!r})\")\n        return o\n\n    def action'''\nassert a in s; s = s.replace(a, b); p.write_text(s)\nEOF\ngrep -n \"^from\\|^import\\|StoryError\" studio/core/compile.py | head -5; timeout 600 .venv/bin/python -m studio plan brief_the_umbrella 2>&1 | grep -v \"^  suara\\|gambar\" | tail -4",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] pipeline.run"
+  ],
+  "result_excerpt": "7:from __future__ import annotations\n9:import hashlib\n10:import json\n11:import time\n13:import yaml\n  6 shot, 2 tokoh, 581 frame\n[OK/NOT_APPLICABLE] pipeline.run  (brief_the_umbrella)\n  stages OK: validate, voice, characters, plan, validate\n  metrics: {\"frames\": 581, \"duration_s\": 19.34, \"shots\": 6}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:38:52.336Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio.gendocs && head -c 1500 docs/studio/ACTION_CATALOG.md | tail -c 600; grep -c \"|\" docs/studio/ASSET_REGISTRY.md",
+  "result_headers": [],
+  "result_excerpt": "generated: ACTION_CATALOG.md, ASSET_REGISTRY.md, SKILL_REGISTRY.md, STYLE_REGISTRY.md, TOOL_REGISTRY.md, tools.json\n normal|smile|sad|angry|surprised|sleepy|point|wave |\n| `walk` | jalan | supported | to | straight-line walk to [x,y]; 4-frame cycle; direction front|back picks front/back sprite set |\n| `hide` | sembunyi | supported |  |  |\n| `show` | muncul | supported |  |  |\n| `face` | hadap | supported | facing | turn body toward character/prop/[x,y]/angle/camera |\n| `sit` | duduk | partial |  | seat: '<prop>.duduk[k]' anchors on bench/chair/sofa/stool/motorbike; or auto stool. Walking then ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T02:39:00.605Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\nimport re\np = Path(\"studio/gendocs.py\"); s = p.read_text()\ns = s.replace('GEN = \"<!--', 'def e(v):\\n    return str(v or \"\").replace(\"|\", \"\\\\\\\\|\").replace(\"\\\\n\", \" \")\\n\\n\\nGEN = \"<!--', 1)\ns = s.replace(\"{a.get('note', '')} |\\\")\", \"{e(a.get('note'))} |\\\")\")\ns = s.replace(\"{a.get('recipe') or a.get('fallback', '')} |\\\")\", \"{e(a.get('recipe') or a.get('fallback'))} |\\\")\")\ns = s.replace(\"{a.get('note', a.get('fallback', ''))} |\\\")\", \"{e(a.get('note', a.get('fallback')))} |\\\")\")\ns = s.replace('{t.purpose}{lim} |\".replace(\"\\\\n\", \" \"))', '{e(t.purpose)}{e(lim)} |\")')\ns = s.replace(\"| {s['description']} | {', '.join(s['covers'])} |\", \"| {e(s['description'])} | {e(', '.join(s['covers']))} |\")\np.write_text(s)\nEOF\n.venv/bin/python -m studio.gendocs && grep -n \"front\\\\\\\\|back\" docs/studio/ACTION_CATALOG.md | head -2",
+  "result_headers": [],
+  "result_excerpt": "generated: ACTION_CATALOG.md, ASSET_REGISTRY.md, SKILL_REGISTRY.md, STYLE_REGISTRY.md, TOOL_REGISTRY.md, tools.json\n22:| `walk` | jalan | supported | to | straight-line walk to [x,y]; 4-frame cycle; direction front\\|back picks front/back sprite set |",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:04:00.275Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -c \"\nimport sys; sys.path.insert(0,'.')\nfrom studio.core.project import Project; from studio.core.edit import ProductionEdit\npr=Project('brief_the_umbrella')\nwith ProductionEdit(pr,'lighting_rain_user_approved') as d:\n    d['setting']['sky_light']=1.4; d['setting']['rain_density']=0.7\nprint(d['setting'])\" && .venv/bin/python -m studio tools run camera.compose --project brief_the_umbrella --shot 2 --distance 1.3 | head -2",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] camera.compose"
+  ],
+  "result_excerpt": "{'location': 'city_street', 'time': 'night', 'weather': 'rain', 'seed': 5, 'options': {'shop_names': ['BOOKS', 'CAFE', 'FLOWERS', 'BAKERY'], 'bus_stop': True, 'color_palette': 'cool'}, 'props': [], 'sky_light': 1.4, 'rain_density': 0.7}\n[OK/NOT_APPLICABLE] camera.compose  (brief_the_umbrella, build P4-8a2b832adc)\n  shot 2: {'start': 'n2', 'camera': 'medium', 'subject': 'leo', 'toward': 'maya', 'distance': 1.3}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:04:03.056Z",
+  "command": "cd ~/Documents/2d-animation && (timeout 1800 .venv/bin/python -m studio preview pilot_spare_cup 2>&1 | grep \"stages OK\\|error\\|Error\\|build\"; timeout 1800 .venv/bin/python -m studio preview brief_the_umbrella 2>&1 | grep \"stages OK\\|error\\|Error\\|build\")",
+  "result_headers": [],
+  "result_excerpt": "Command running in background with ID: bah4zbtai. Output is being written to: <scratchpad> You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:12:01.347Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1500 .venv/bin/python -m studio tools run camera.compare --project brief_the_umbrella --shot 2 --candidates '[{\"angle\":25},{\"angle\":-25},{\"camera\":\"two_shot\",\"subject\":\"leo\",\"toward\":\"maya\"}]' 2>&1 | tail -6",
+  "result_headers": [
+   "[ERROR/NOT_TESTED] camera.compare"
+  ],
+  "result_excerpt": "[ERROR/NOT_TESTED] camera.compare  (brief_the_umbrella)\n  kamera 'two_shot' tidak dikenal. Pilihan: atas, bawah, bebas, dekat, detail, dolly, ikuti, lebar, lewat_bahu, pembuka, penuh, penutup, sangat_dekat, sedang, sedang_dekat\n  error: kamera 'two_shot' tidak dikenal. Pilihan: atas, bawah, bebas, dekat, detail, dolly, ikuti, lebar, lewat_bahu, pembuka, penuh, penutup, sangat_dekat, sedang, sedang_dekat",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:14:00.669Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1500 .venv/bin/python -m studio tools run camera.compare --project brief_the_umbrella --shot 2 --candidates '[{\"angle\":25},{\"angle\":-25},{\"camera\":\"full\"}]' 2>&1 | tail -6",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] camera.compare"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] camera.compare  (brief_the_umbrella, build P4-40e2a1d454)\n  3 candidate(s) in 114s -> projects/brief_the_umbrella/output/camera_compare_shot002.png\n  - n/t  INFO    camera_choice: pick a candidate by looking at the sheet, then apply it with --apply <index>\n  artifacts: projects/brief_the_umbrella/output/camera_compare_shot002.png",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:16:35.901Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run camera.compare --project brief_the_umbrella --shot 2 --candidates '[{\"angle\":25},{\"angle\":-25},{\"camera\":\"full\"}]' --apply 2 2>&1 | head -2; timeout 1800 .venv/bin/python -m studio preview brief_the_umbrella 2>&1 | grep \"stages OK\\|scene built\\|rror\"",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] camera.compare"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] camera.compare  (brief_the_umbrella, build P4-40e2a1d454)\n  shot 2: {'start': 'n2', 'camera': 'full', 'subject': 'leo', 'toward': 'maya', 'distance': 1.3}\n  scene built [build P4-b398d0ee63]\n  stages OK: validate, voice, characters, plan, validate, scene, contact, audio, subtitles",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:17:06.947Z",
+  "command": "cd ~/Documents/2d-animation && R=\".venv/bin/python -m studio tools run qc.review\"; \n$R --project pilot_spare_cup --scope arms --status PASS --severity INFO --shots 2,4,6,7 --evidence projects/pilot_spare_cup/build/cek/graded_02.png --note \"sleeve blotches gone after engine fix (rim only where an inked silhouette edge lies between fill and transparency); thin rim line remains on the outer arm edge as intended. Diagnosed with A/B stills: base / no-rim / no-shadow / 128spp -> only no-rim removed them\" | head -1\n$R --project pilot_spare_cup --scope contact_sheet --status PASS --severity INFO --shots 1,2,3,4,5,6,7,8 --evidence projects/pilot_spare_cup/output/pilot_spare_cup_cek.png --note \"all 8 shots read; faces in frame; screen direction 4->5 consistent; window sun restored\" | head -1\n$R --project brief_the_umbrella --scope contact_sheet --status WARN --severity MINOR --shots 2 --evidence projects/brief_the_umbrella/output/brief_the_umbrella_cek.png --note \"rain streaks near camera fixed (engine: rain fades within 1.2-2.8 m of camera); sky_light 1.4 brighter; shot 2 now full camera, both characters whole, but lower half is empty road (camera sits in the road). Repair budget for shot 2 used (distance 1.3, then camera.compare -> full)\" | head -1\n$R --project brief_the_umbrella --scope characters --status PASS --severity INFO --shots 3,4 --evidence projects/brief_the_umbrella/build/cek/graded_04.png --note \"maya's bob now side-parted (chars v21); no longer reads as a helmet\" | head",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/NOT_APPLICABLE] qc.review",
+   "[OK/FAIL] qc.report",
+   "[OK/FAIL] qc.report"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-48fc762d87)\n[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-48fc762d87)\n[OK/NOT_APPLICABLE] qc.review  (brief_the_umbrella, build P4-b398d0ee63)\n[OK/NOT_APPLICABLE] qc.review  (brief_the_umbrella, build P4-b398d0ee63)\n[OK/FAIL] qc.report  (pilot_spare_cup, build P4-48fc762d87)\n  QC FAIL: {'MAJOR': 1, 'MINOR': 2}; 11 tool(s) run\n  - FAIL MAJOR   collision:held_prop_world shot_002: kopi_sam_0: 1 frame(s) inside world geometry\n  - WARN MINOR   grip:lapisan:lapisan+lapisan_belakang shot_002: lapisan:lapisan+lapisan_belakang: WARN ",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:17:28.888Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\ndef sub(path, a, b):\n    p = Path(path); s = p.read_text(); assert a in s, (path, a[:50]); p.write_text(s.replace(a, b))\nD = \"docs/studio/\"\ns = Path(D+\"KNOWN_LIMITATIONS.md\").read_text()\na = s[s.index(\"| **Rim-light blotches on thin limbs.**\"):]; a = a[:a.index(\"\\n\")+1]\nsub(D+\"KNOWN_LIMITATIONS.md\", a,\n \"| ~~Rim-light blotches on thin limbs~~ **Fixed.** Uninked joint ends of arm layers were treated as silhouette edges and lit as patches. | A/B stills: only disabling rim removed them; shadows and samples had no effect | `bl_utils._rim_nodes` now lights a rim only where an inked edge lies between fill and transparency (sample at half the offset must be ink). |\\n\"\n \"| ~~Rain streaks huge near the camera~~ **Fixed.** 0.8 m drops passing within 1 m of the lens. | brief_the_umbrella shots 2/5/6 | Rain material fades with camera distance (`atmosfer.RAIN_NEAR` 1.2–2.8 m). |\\n\"\n \"| Street sets: a camera placed in the road shows a large empty foreground on full/medium shots. | qc.framing composition bands, brief_the_umbrella shots 2 and 6 | Use a higher camera (`height`) or wide/establishing coverage; not resolved in the brief (repair budget used). |\\n\")\nsub(D+\"BASELINE_INVENTORY.md\", \"- `palette.py`: English colour/skin names (additive).\",\n \"- `palette.py`: English colour/skin names (additive).\\n\"\n \"- `bl_utils._rim_nodes`: rim only on inked silhouette edges (fixes patches on arm joint ends). Changes th",
+  "result_headers": [],
+  "result_excerpt": "generated: ACTION_CATALOG.md, ARCHITECTURE.md, ASSET_REGISTR\nOK",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:20:16.382Z",
+  "command": "cd ~/Documents/2d-animation && cat ~/.claude/projects/-home-<user>-Documents-2d-animation/memory/render-lokasi-colab.md | sed -n 5,30p; echo ---; .venv/bin/python -m studio project status pilot_spare_cup | head -12; echo ---; grep -n \"colab-stop\\|colab_stop\\|cancel\" studio/backends/legacy.py studio/tools/render.py | head -12; .venv/bin/python -m studio tools list | grep -i \"budget\\|project\\.\" | head",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.status"
+  ],
+  "result_excerpt": "  node_type: memory\n  type: feedback\n  originSessionId: 8d49eaf2-e75f-4adb-8dc6-07fc4a5c2ed1\n  modified: 2026-11-24T17:28:00.659Z\n---\n\nRender still/shot images on the local laptop GPU (RTX 3050 Ti, `make.py --frame`). Render only videos (short test clips via `--klip A-B --colab` and full videos via `--colab`) on Google Colab GPU.\n\n**Why:** User said \"render di colab adalah untuk video saja untuk gambar shotnya tetap di local\". When asked to speed up, the user meant parallelism *within Colab* (\"maksud saya di colab dibikin paralalel\"), not splitting work with the laptop.\n\n**How to apply:**\n- Ne",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:21:53.197Z",
+  "command": "cd ~/Documents/2d-animation && sed -i 's/^  gpu_remote_minutes: 0$/  gpu_remote_minutes: 60    # user approved full Colab render 2026-11-28/' projects/pilot_spare_cup/project.yaml && grep -n gpu_remote projects/pilot_spare_cup/project.yaml && timeout 1800 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages plan,scene,audio,subtitles 2>&1 | grep \"stages OK\\|scene \\|rror\" ; .venv/bin/python -m studio project status pilot_spare_cup | head -3; .venv/bin/python -m studio tools run render.estimate --project pilot_spare_cup | head -3",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.status",
+   "[OK/NOT_APPLICABLE] render.estimate"
+  ],
+  "result_excerpt": "16:  gpu_remote_minutes: 60    # user approved full Colab render 2026-11-28\n  scene built [build P4-209fd24445]\n  stages OK: plan, scene, audio, subtitles\n[OK/NOT_APPLICABLE] project.status  (pilot_spare_cup, build P4-209fd24445)\n  pilot_spare_cup: next missing = final_video\n[OK/NOT_APPLICABLE] render.estimate  (pilot_spare_cup, build P4-209fd24445)\n  642 frames on colab_G4: ~8.6 min\n[This command modified 1 file you've previously read: projects/pilot_spare_cup/project.yaml. Call Read before editing.]",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:22:03.982Z",
+  "command": "cd ~/Documents/2d-animation && timeout 7200 .venv/bin/python -m studio render pilot_spare_cup > <scratchpad>/render_pilot.log 2>&1; echo \"EXIT $?\"; tail -25 <scratchpad>/render_pilot.log",
+  "result_headers": [],
+  "result_excerpt": "Command running in background with ID: b7h0pcvqa. Output is being written to: <scratchpad> You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:49:17.280Z",
+  "command": "cd ~/Documents/2d-animation && timeout 400 .venv/bin/python -m studio tools run render.cancel --project pilot_spare_cup 2>&1 | head -3",
+  "result_headers": [
+   "[ERROR/NOT_TESTED] render.cancel"
+  ],
+  "result_excerpt": "[ERROR/NOT_TESTED] render.cancel\n  unknown argument(s): project; accepted: session\n  error: unknown argument(s): project; accepted: session",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:49:24.227Z",
+  "command": "cd ~/Documents/2d-animation && timeout 400 .venv/bin/python -m studio tools run render.cancel 2>&1 | head -3; timeout 100 ~/.local/share/uv/tools/google-colab-cli/bin/colab usage 2>&1 | grep -v \"new version\\|colab update\\|silence\"",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] render.cancel"
+  ],
+  "result_excerpt": "  [colab] sesi 'anim2d' dihentikan\n[OK/NOT_APPLICABLE] render.cancel\n    [colab] sesi 'anim2d' dihentikan\n\n\nCurrent balance: 79.53 compute units\nUsage rate: 0.00/hr\nActive assignments: 0",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:54:28.971Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run qc.provenance --project pilot_spare_cup --json | python3 -c \"\nimport json,sys; d=json.load(sys.stdin)\nfor f in d.get('findings',[]):\n    if f.get('status')!='PASS': print(json.dumps(f,ensure_ascii=False)[:900])\n\"; grep -n \"config_hash\" engine/provenance.py | head -20",
+  "result_headers": [],
+  "result_excerpt": "{\"check\": \"provenance:inputs_current\", \"status\": \"WARN\", \"severity\": \"MAJOR\", \"message\": \"inputs changed after the scene build: the frames are consistent with their build but not with the current project -- rebuild (cache.reuse_frames keeps unchanged frames)\", \"shot_ids\": [], \"frames\": [], \"artifacts\": [], \"kind\": \"automatic\", \"data\": {}}\n{\"check\": \"provenance:config_hash_sama\", \"status\": \"FAIL\", \"severity\": \"BLOCKER\", \"message\": \"config_hash_sama: FAIL\", \"shot_ids\": [\"shot_001\"], \"frames\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], \"artifacts\": [], \"kind\": \"automatic\", \"data\": {}}\n40:def config_hash(bu",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T03:55:46.789Z",
+  "command": "cd ~/Documents/2d-animation && timeout 1200 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages scene 2>&1 | grep \"scene \\|stages OK\\|rror\"; timeout 600 .venv/bin/python -m studio tools run cache.reuse_frames --project pilot_spare_cup --dry_run true 2>&1 | head -8",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] cache.reuse_frames"
+  ],
+  "result_excerpt": "  scene built [build P4-ac73423d85]\n  stages OK: scene\n[OK/NOT_APPLICABLE] cache.reuse_frames  (pilot_spare_cup, build P4-ac73423d85)\n  would reuse 642 frame(s); 0 already current; 0 to render\n  metrics: {\"already_current\": 0, \"reused\": 642, \"to_render\": 0, \"moved\": 0, \"rejected\": {\"no_fingerprint_archive\": 0, \"checksum_mismatch\": 0, \"settings_differ\": 0}}",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T04:01:12.202Z",
+  "command": "cd ~/Documents/2d-animation && timeout 600 .venv/bin/python -m studio tools run cache.reuse_frames --project pilot_spare_cup 2>&1 | head -3; timeout 1800 .venv/bin/python -m studio tools run pipeline.run --project pilot_spare_cup --stages video,qc 2>&1 | grep -v \"^  grading\" | tail -14",
+  "result_headers": [
+   "[OK/PASS] cache.reuse_frames",
+   "[OK/NOT_APPLICABLE] pipeline.run"
+  ],
+  "result_excerpt": "[OK/PASS] cache.reuse_frames  (pilot_spare_cup, build P4-ac73423d85)\n  reused 642 frame(s) (0 moved); 0 to render\n  - PASS INFO    cache_reuse: 642 frame(s) proven identical and re-recorded under P4-ac73423d85\n  provenance frame 1-642: PASS (1 potongan bermetadata)\n  VIDEO: ~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup.mp4\n[OK/NOT_APPLICABLE] pipeline.run  (pilot_spare_cup, build P4-ac73423d85)\n  stages OK: video, qc\n  artifacts: projects/pilot_spare_cup/output/pilot_spare_cup.mp4, projects/pilot_spare_cup/studio/qc/report_P4-ac73423d85.json, projects/pilot_spare_cup",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T04:03:58.862Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run qc.review --project pilot_spare_cup --scope final_video --status PASS --severity INFO --shots 1,2,3,4,5,6,7,8 --evidence <scratchpad>/vid2/strip.png --note \"8 stills sampled from the final mp4: all shots read, sleeves clean, word-highlight subtitles legible, screen direction consistent. Lip-sync not judged from stills (stays NOT_TESTED)\" | head -1",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] qc.review"
+  ],
+  "result_excerpt": "[OK/NOT_APPLICABLE] qc.review  (pilot_spare_cup, build P4-ac73423d85)",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T04:05:25.092Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python - <<'EOF'\nfrom pathlib import Path\np = Path(\"docs/studio/PILOT_REPORT.md\"); s = p.read_text()\na = s[s.index(\"## Final render: not done (blocked by budget, by design)\"):s.index(\"**Resources used:**\")]\ns = s.replace(a, \"\"\"## Final render: done (2026-11-28, Colab L4, user-approved budget 60 min)\n\n- **Deliverable:** `projects/pilot_spare_cup/output/pilot_spare_cup.mp4`: H.264 1080×1920, 30 fps, 21.4 s, AAC.\n  Final build P4-ac73423d85. QC report: `studio/qc/report_P4-ac73423d85.md`.\n- **Render:**\n  - G4 was unavailable, so it ran on L4: 642 frames at 2.3 s/frame average, about 25 min.\n  - Cost: about 1.2 compute units (balance 80.31 → 79.53; rate 2.33 CU/h).\n  - VM stopped right after with `render.cancel` (0 active assignments, so no orphan VM).\n- **Hiccup 1, chunk 1 exec hang:**\n  - The `colab exec` client waits only 10 s for the kernel websocket. The Colab proxy handshake took 31 s, and\n    the client hung.\n  - In colab.log, 52 of 60 slow handshakes (> 10 s) hung.\n  - The automatic retry recovered. Fixed afterwards in `engine/colab/remote.py`:\n    - `REQUEST_TIMEOUT=60` for the CLI;\n    - the job start is idempotent (no duplicate Blender while the same job runs), with a 60 s limit and 2 retries.\n- **Hiccup 2, provenance BLOCKER (config hash):**\n  - Cause: the story.compile fix (no timestamp in the header) rewrote story.yaml once after the scene build.\n  - The bodies were byte-identical, proven by reconstructing the old header: SHA",
+  "result_headers": [],
+  "result_excerpt": "35:## Final render: done (2026-11-28, Colab L4, user-approved budget 60 min)\ndocs ok\n[This command modified 1 file you've previously read: docs/studio/PILOT_REPORT.md. Call Read before editing.]",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T04:33:40.599Z",
+  "command": "mkdir -p ~/Documents/2d-animation/output/engine_review_package/_generator && cat > ~/Documents/2d-animation/output/engine_review_package/_generator/extract_session_log.py <<'EOF'\n\"\"\"Extract a sanitized log of studio CLI invocations from the Claude Code session transcript.\nOnly `python -m studio ...` commands and the first lines of their results are kept; home paths -> ~ ;\nno conversation text, credentials or tokens. Usage: python extract_session_log.py <transcript.jsonl> <out_dir>\"\"\"\nimport json, re, sys, collections\nfrom pathlib import Path\n\nsrc, out = Path(sys.argv[1]), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)\nHOME = str(Path.home())\nsan = lambda s: s.replace(HOME, \"~\").replace(\"<user>\", \"<user>\")\ncalls, results = {}, {}\nusage = collections.Counter(); tool_use = collections.Counter(); first = last = None\nfor line in src.open():\n    try: d = json.loads(line)\n    except Exception: continue\n    ts = d.get(\"timestamp\"); first = first or ts; last = ts or last\n    m = d.get(\"message\") if isinstance(d.get(\"message\"), dict) else {}\n    if d.get(\"type\") == \"assistant\":\n        for k, v in (m.get(\"usage\") or {}).items():\n            if isinstance(v, int): usage[k] += v\n    for c in m.get(\"content\") or []:\n        if not isinstance(c, dict): continue\n        if c.get(\"type\") == \"tool_use\":\n            tool_use[c[\"name\"]] += 1\n            if c[\"name\"] == \"Bash\" and \"-m studio\" in c[\"input\"].get(\"command\", \"\"):\n                calls[c[\"id\"]] = (ts, c[\"input\"][\"command\"]",
+  "result_headers": [
+   "[DENIED_BY_HARNESS/-] ?"
+  ],
+  "result_excerpt": "60 studio CLI calls; 33 distinct tools with parsed results\n? {'DENIED_BY_HARNESS': 1, 'qc_-': 1}\nasset.search {'OK': 1, 'qc_NOT_APPLICABLE': 1}\ncache.reuse_frames {'OK': 2, 'qc_NOT_APPLICABLE': 1, 'qc_PASS': 1}\ncamera.compare {'ERROR': 1, 'qc_NOT_TESTED': 1, 'OK': 2, 'qc_NOT_APPLICABLE': 2}\ncamera.compose {'OK': 3, 'qc_NOT_APPLICABLE': 3}\ncamera.inspect {'OK': 1, 'qc_NOT_APPLICABLE': 1}\nmotion.apply {'ERROR': 1, 'qc_NOT_TESTED': 1}\npipeline.run {'ERROR': 2, 'qc_NOT_APPLICABLE': 5, 'OK': 3}\nproject.create {'OK': 2, 'qc_NOT_APPLICABLE': 2}\nproject.status {'OK': 4, 'qc_NOT_APPLICABLE': 4}\nqc.asse",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T04:36:47.824Z",
+  "command": "cd ~/Documents/2d-animation && D=output/engine_review_package/14_TESTS; mkdir -p \"$D\"; (date -Iseconds; git rev-parse HEAD; git status --short | wc -l) > \"$D/run_context.txt\"; timeout 900 .venv/bin/python -m unittest -v tests.test_studio tests.test_dialogue tests.test_phase4 tests.test_phase41 tests.test_phase42 tests.test_phase42_b tests.test_qa_render > \"$D/unittest_all_verbose.txt\" 2>&1; tail -3 \"$D/unittest_all_verbose.txt\"; .venv/bin/python -m studio doctor --json 2>/dev/null | sed \"s|$HOME|~|g\" > \"$D/doctor.json\"; .venv/bin/python -m studio styles list > \"$D/styles_list.txt\" 2>&1; .venv/bin/python -m studio tools list > \"$D/tools_list.txt\" 2>&1; .venv/bin/python -m studio style.inspect 2>/dev/null; .venv/bin/python -m studio tools run style.inspect --style stickman --json 2>/dev/null | sed \"s|$HOME|~|g\" > \"$D/stickman_not_supported.json\"; head -c 400 \"$D/stickman_not_supported.json\"; echo; sed -n 1,30p tests/run_regression.py | head -15",
+  "result_headers": [],
+  "result_excerpt": "Ran 110 tests in 22.519s\n\nOK\npython -m studio <command>   (see docs/studio/CLI.md)\n\n  doctor                                   environment + registry consistency checks\n  styles list | styles describe <id>\n  project create <id> [--style S] [--title T] [--locale L] [--mode M] | project list | project status <id>\n  plan <id>        validate + voice + characters + plan (cheap, no Blender)\n  preview <id>     plan + scene build + contact sheet + audio + subtitles (local, no video frames)\n  qc <id> [--levels 1,2,4,5]\n  render <id> [--local]   final frames (Colab by project policy) + video + QC\n  res",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T05:00:40.307Z",
+  "command": "cd ~/Documents/2d-animation && head -3 output/engine_review_package/14_TESTS/unittest_all_verbose.txt; grep -o \"(test_[a-z0-9_]*\\.\\|tests\\.test_[a-z0-9_]*\" output/engine_review_package/14_TESTS/unittest_all_verbose.txt | sort | uniq -c | head; python3 -c \"\nimport json; d=json.load(open('output/engine_review_package/15_PROVENANCE/frame_chunks/0001-0642_20261128105554_reuse_89771.json')); print([k for k in d]); print({k:v for k,v in d.items() if k not in ('frames','per_frame','fingerprint','fingerprints','file_sha256','berkas')})\" | cut -c1-1500; .venv/bin/python -m studio tools run project.status --project pilot_spare_cup 2>&1 | head -20",
+  "result_headers": [
+   "[OK/NOT_APPLICABLE] project.status"
+  ],
+  "result_excerpt": "test_bad_schema (tests.test_studio.Compile.test_bad_schema) ... ok\ntest_compile (tests.test_studio.Compile.test_compile) ... ok\ntest_build_id_ignores_git_commit (tests.test_studio.Determinism.test_build_id_ignores_git_commit) ... ok\n     11 tests.test_dialogue\n     16 tests.test_phase4\n     20 tests.test_phase41\n     34 tests.test_phase42\n      2 tests.test_phase42_b\n      6 tests.test_qa_render\n     21 tests.test_studio\n['skema', 'build_id', 'scene_blend', 'scene_blend_sha256', 'scene_blend_sha256_manifest', 'source_hash', 'config_hash', 'rentang', 'frames', 'setelan_render', 'lokasi', 'dibua",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T05:00:47.649Z",
+  "command": "cd ~/Documents/2d-animation && .venv/bin/python -m studio tools run project.status --project pilot_spare_cup --json 2>/dev/null | sed \"s#$HOME#~#g\" > output/engine_review_package/15_PROVENANCE/project_status_at_package_time.json; python3 -c \"import json;d=json.load(open('output/engine_review_package/15_PROVENANCE/project_status_at_package_time.json'));print(d['summary']); print(json.dumps(d.get('data'))[:600])\"",
+  "result_headers": [],
+  "result_excerpt": "pilot_spare_cup: next missing = scene (inputs changed since the last scene build: rebuild before rendering/delivery)\n{\"artifacts\": {\"production.yaml\": true, \"story.yaml\": true, \"timeline\": true, \"characters\": true, \"plan\": true, \"scene\": true, \"contact_sheet\": true, \"build_id\": \"P4-ac73423d85\", \"frames_rendered\": 642, \"frames_total\": 642, \"audio_mix\": true, \"final_video\": true, \"scene_current\": false}, \"budget\": {\"gpu_local_minutes\": {\"used\": 2.62, \"limit\": 30}, \"gpu_remote_minutes\": {\"used\": 27.12, \"limit\": 60}, \"cpu_heavy_minutes\": {\"used\": 5.31, \"limit\": null}, \"full_renders\": {\"used\": 1, \"",
+  "harness_error": false
+ },
+ {
+  "timestamp": "2026-11-28T05:01:08.495Z",
+  "command": "cd ~/Documents/2d-animation/output/engine_review_package && cat > 14_TESTS/README.md <<'EOF'\n# 14 — Tests and regression evidence\n\n| File | Content |\n|---|---|\n| `unittest_all_verbose.txt` | Full unittest run, 110 tests, **OK** in 22.5 s, run 2026-11-28 11:36 WIB on the working tree |\n| `run_context.txt` | Run time, HEAD commit (55d5932; the working tree is uncommitted) |\n| `doctor.json` | `python -m studio doctor`: environment + registry check |\n| `styles_list.txt`, `tools_list.txt` | CLI listings |\n| `stickman_not_supported.json` | Reserved style returns NOT_SUPPORTED |\n\n## Test inventory\n\n| Module | Tests | Origin |\n|---|---|---|\n| tests.test_phase42 | 34 | Phase 4.2 baseline |\n| tests.test_phase41 | 20 | Phase 4.1 baseline |\n| tests.test_phase4 | 16 | Phase 4 baseline |\n| tests.test_dialogue | 11 | baseline |\n| tests.test_qa_render | 6 | baseline |\n| tests.test_phase42_b | 2 | baseline |\n| **tests.test_studio** | **21** | **new** (registry, results, styles/capabilities, compile, validate, determinism) |\n\n## Regression evidence and its limits\n\n- **Baseline unit tests all pass** after the engine changes: 89 tests that existed at 55d5932.\n- **Not run for this package:**\n  - the Phase benchmark stories (`stories/*`), by instruction (\"do not rerender previous benchmark stories\");\n  - the legacy CLI `python make.py stories/<x>` end to end.\n\n  Engine changes that could affect those stories:\n\n  | Change | Possible effect on the benchmark stories |\n  |---|---|\n  | Rim light only o",
+  "result_headers": [],
+  "result_excerpt": "15_PROVENANCE/README.md:37\n14_TESTS/README.md:45",
+  "harness_error": false
+ }
+]

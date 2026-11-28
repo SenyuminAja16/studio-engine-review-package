@@ -1,0 +1,348 @@
+{
+ "total": 21.36,
+ "total_ms": 21360,
+ "time_unit": "ms",
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Every morning, Sam made two cups of coffee.",
+   "start": 0.0,
+   "dur": 3.548,
+   "start_ms": 0,
+   "end_ms": 3548,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n1.mp3",
+   "words": [
+    {
+     "w": "Every",
+     "t0": 0.25,
+     "t1": 0.538
+    },
+    {
+     "w": "morning",
+     "t0": 0.55,
+     "t1": 0.925
+    },
+    {
+     "w": "Sam",
+     "t0": 1.25,
+     "t1": 1.5
+    },
+    {
+     "w": "made",
+     "t0": 1.512,
+     "t1": 1.762
+    },
+    {
+     "w": "two",
+     "t0": 1.775,
+     "t1": 1.962
+    },
+    {
+     "w": "cups",
+     "t0": 1.975,
+     "t1": 2.25
+    },
+    {
+     "w": "of",
+     "t0": 2.262,
+     "t1": 2.338
+    },
+    {
+     "w": "coffee",
+     "t0": 2.35,
+     "t1": 2.838
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "text": "One to drink, and one spare. Just in case.",
+   "start": 3.548,
+   "dur": 3.908,
+   "start_ms": 3548,
+   "end_ms": 7456,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n2.mp3",
+   "words": [
+    {
+     "w": "One",
+     "t0": 3.798,
+     "t1": 4.01
+    },
+    {
+     "w": "to",
+     "t0": 4.023,
+     "t1": 4.06
+    },
+    {
+     "w": "drink",
+     "t0": 4.073,
+     "t1": 4.436
+    },
+    {
+     "w": "and",
+     "t0": 4.76,
+     "t1": 4.873
+    },
+    {
+     "w": "one",
+     "t0": 4.886,
+     "t1": 5.036
+    },
+    {
+     "w": "spare",
+     "t0": 5.048,
+     "t1": 5.473
+    },
+    {
+     "w": "Just",
+     "t0": 5.836,
+     "t1": 6.11
+    },
+    {
+     "w": "in",
+     "t0": 6.123,
+     "t1": 6.223
+    },
+    {
+     "w": "case",
+     "t0": 6.236,
+     "t1": 6.736
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "text": "First day at the new job, and I can't find my keys!",
+   "start": 7.456,
+   "dur": 3.5,
+   "start_ms": 7456,
+   "end_ms": 10956,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n3.mp3",
+   "words": [
+    {
+     "w": "First",
+     "t0": 7.706,
+     "t1": 8.036
+    },
+    {
+     "w": "day",
+     "t0": 8.048,
+     "t1": 8.166
+    },
+    {
+     "w": "at",
+     "t0": 8.178,
+     "t1": 8.26
+    },
+    {
+     "w": "the",
+     "t0": 8.272,
+     "t1": 8.331
+    },
+    {
+     "w": "new",
+     "t0": 8.343,
+     "t1": 8.472
+    },
+    {
+     "w": "job",
+     "t0": 8.484,
+     "t1": 8.873
+    },
+    {
+     "w": "and",
+     "t0": 9.003,
+     "t1": 9.086
+    },
+    {
+     "w": "I",
+     "t0": 9.098,
+     "t1": 9.156
+    },
+    {
+     "w": "can't",
+     "t0": 9.168,
+     "t1": 9.404
+    },
+    {
+     "w": "find",
+     "t0": 9.416,
+     "t1": 9.628
+    },
+    {
+     "w": "my",
+     "t0": 9.64,
+     "t1": 9.746
+    },
+    {
+     "w": "keys",
+     "t0": 9.758,
+     "t1": 10.253
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "text": "Keys are by the door. Coffee's right here.",
+   "start": 10.956,
+   "dur": 3.212,
+   "start_ms": 10956,
+   "end_ms": 14168,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n4.mp3",
+   "words": [
+    {
+     "w": "Keys",
+     "t0": 11.206,
+     "t1": 11.47
+    },
+    {
+     "w": "are",
+     "t0": 11.482,
+     "t1": 11.555
+    },
+    {
+     "w": "by",
+     "t0": 11.567,
+     "t1": 11.711
+    },
+    {
+     "w": "the",
+     "t0": 11.723,
+     "t1": 11.819
+    },
+    {
+     "w": "door",
+     "t0": 11.831,
+     "t1": 12.156
+    },
+    {
+     "w": "Coffee's",
+     "t0": 12.502,
+     "t1": 12.971
+    },
+    {
+     "w": "right",
+     "t0": 12.983,
+     "t1": 13.163
+    },
+    {
+     "w": "here",
+     "t0": 13.175,
+     "t1": 13.476
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "text": "She took the spare cup, and for a moment, the nerves went quiet.",
+   "start": 14.168,
+   "dur": 4.388,
+   "start_ms": 14168,
+   "end_ms": 18556,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n5.mp3",
+   "words": [
+    {
+     "w": "She",
+     "t0": 14.418,
+     "t1": 14.63
+    },
+    {
+     "w": "took",
+     "t0": 14.643,
+     "t1": 14.806
+    },
+    {
+     "w": "the",
+     "t0": 14.818,
+     "t1": 14.88
+    },
+    {
+     "w": "spare",
+     "t0": 14.893,
+     "t1": 15.193
+    },
+    {
+     "w": "cup",
+     "t0": 15.206,
+     "t1": 15.48
+    },
+    {
+     "w": "and",
+     "t0": 15.856,
+     "t1": 15.906
+    },
+    {
+     "w": "for",
+     "t0": 15.918,
+     "t1": 16.08
+    },
+    {
+     "w": "a",
+     "t0": 16.093,
+     "t1": 16.13
+    },
+    {
+     "w": "moment",
+     "t0": 16.143,
+     "t1": 16.506
+    },
+    {
+     "w": "the",
+     "t0": 16.83,
+     "t1": 16.906
+    },
+    {
+     "w": "nerves",
+     "t0": 16.918,
+     "t1": 17.23
+    },
+    {
+     "w": "went",
+     "t0": 17.243,
+     "t1": 17.38
+    },
+    {
+     "w": "quiet",
+     "t0": 17.393,
+     "t1": 17.843
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "text": "Thank you. Same time tomorrow?",
+   "start": 18.556,
+   "dur": 2.804,
+   "start_ms": 18556,
+   "end_ms": 21360,
+   "audio": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/n6.mp3",
+   "words": [
+    {
+     "w": "Thank",
+     "t0": 18.806,
+     "t1": 19.03
+    },
+    {
+     "w": "you",
+     "t0": 19.042,
+     "t1": 19.325
+    },
+    {
+     "w": "Same",
+     "t0": 19.664,
+     "t1": 19.971
+    },
+    {
+     "w": "time",
+     "t0": 19.982,
+     "t1": 20.195
+    },
+    {
+     "w": "tomorrow",
+     "t0": 20.206,
+     "t1": 20.655
+    }
+   ]
+  }
+ ]
+}

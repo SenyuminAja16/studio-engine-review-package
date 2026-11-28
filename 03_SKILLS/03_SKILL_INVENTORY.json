@@ -1,0 +1,399 @@
+{
+ "skills": [
+  {
+   "skill_id": "art-direction",
+   "path": ".claude/skills/art-direction/SKILL.md",
+   "description": "Choose the style pack and keep a consistent international visual language -- palettes, wardrobe diversity, environments, grading.",
+   "covers": "visual style, style pack selection, color palette, international art direction, wardrobe diversity, regional packs",
+   "lines": 19,
+   "words": 177,
+   "related_tools": [
+    "character.presets",
+    "grade.apply",
+    "grade.inspect",
+    "qc.black_crush",
+    "qc.highlights",
+    "style.inspect"
+   ],
+   "applicable_styles": [
+    "hybrid_cartoon"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "character-animation",
+   "path": ".claude/skills/character-animation/SKILL.md",
+   "description": "Animate characters with supported actions, compose unsupported requests from primitives, or report them with a fallback.",
+   "covers": "character animation, action selection, expressions, dialogue performance, locomotion, unsupported action detection, action composition",
+   "lines": 18,
+   "words": 168,
+   "related_tools": [
+    "character.face_target",
+    "character.set_expression",
+    "motion.apply",
+    "motion.inspect",
+    "qc.foot_sliding",
+    "qc.lip_sync",
+    "story.validate",
+    "style.inspect"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "character-design",
+   "path": ".claude/skills/character-design/SKILL.md",
+   "description": "Design and preview characters for hybrid_cartoon -- skin, hair, wardrobe, accessories, age, height -- and check their sprite sheets.",
+   "covers": "character design, character casting, wardrobe, hair design, accessories, character turnaround, character consistency",
+   "lines": 17,
+   "words": 131,
+   "related_tools": [
+    "character.create",
+    "character.create_from_image",
+    "character.face_target",
+    "character.inspect",
+    "character.presets",
+    "character.preview",
+    "character.set_expression",
+    "qc.review",
+    "style.inspect"
+   ],
+   "applicable_styles": [
+    "hybrid_cartoon"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "cinematography",
+   "path": ".claude/skills/cinematography/SKILL.md",
+   "description": "Choose and refine cameras -- framing, lens, moves, coverage -- and compare candidates for one shot without re-rendering the episode.",
+   "covers": "cinematography, shot selection, framing, lens choice, camera movement, coverage, composition, camera comparison",
+   "lines": 17,
+   "words": 152,
+   "related_tools": [
+    "camera.check_continuity",
+    "camera.check_occlusion",
+    "camera.compare",
+    "camera.compose",
+    "camera.crane",
+    "camera.dolly",
+    "camera.inspect",
+    "camera.pan_tilt",
+    "camera.preview",
+    "camera.reframe",
+    "camera.set_focus",
+    "camera.set_lens",
+    "camera.suggest",
+    "camera.track",
+    "qc.camera_clipping",
+    "qc.continuity",
+    "qc.framing",
+    "qc.occlusion"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "direction-and-storyboard",
+   "path": ".claude/skills/direction-and-storyboard/SKILL.md",
+   "description": "Turn a script into beats, blocking and a shot list with word-level cue timing for the hybrid_cartoon engine.",
+   "covers": "story structure, beat sheet, storyboard, shot list, staging, blocking, pacing, scene continuity",
+   "lines": 20,
+   "words": 209,
+   "related_tools": [
+    "camera.suggest",
+    "environment.inspect",
+    "qc.continuity",
+    "qc.framing",
+    "scene.move",
+    "scene.place",
+    "story.validate",
+    "timeline.resolve_cue"
+   ],
+   "applicable_styles": [
+    "hybrid_cartoon"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "environment-design",
+   "path": ".claude/skills/environment-design/SKILL.md",
+   "description": "Pick, dress and adjust sets (locations, props, licensed external assets) and register new assets with license records.",
+   "covers": "environment selection, set dressing, prop placement, asset search, asset import, asset licensing, new environment authoring",
+   "lines": 21,
+   "words": 186,
+   "related_tools": [
+    "asset.import",
+    "asset.inspect",
+    "asset.register",
+    "asset.search",
+    "environment.create",
+    "environment.inspect",
+    "environment.list",
+    "qc.assets",
+    "qc.collision",
+    "scene.check_collision",
+    "scene.move",
+    "scene.place",
+    "scene.remove",
+    "scene.rotate"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "lighting-design",
+   "path": ".claude/skills/lighting-design/SKILL.md",
+   "description": "Set time of day, weather and lighting presets, and grade the image without over-bloom or crushed blacks.",
+   "covers": "lighting design, time of day, weather, mood lighting, color grading, exposure control",
+   "lines": 14,
+   "words": 112,
+   "related_tools": [
+    "camera.preview",
+    "grade.apply",
+    "grade.inspect",
+    "lighting.apply_preset",
+    "lighting.compare",
+    "lighting.inspect",
+    "lighting.list",
+    "lighting.set_time",
+    "lighting.set_weather",
+    "qc.black_crush",
+    "qc.flicker",
+    "qc.highlights"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "physical-interaction",
+   "path": ".claude/skills/physical-interaction/SKILL.md",
+   "description": "Stage object interactions (pick, put, give, drink, eat, cook) with anchors, reach and handover limits, and verify them.",
+   "covers": "object interaction, grip, handover, table contact, seating, prop continuity",
+   "lines": 17,
+   "words": 155,
+   "related_tools": [
+    "interaction.handover",
+    "interaction.inspect",
+    "motion.apply",
+    "qc.body_intersection",
+    "qc.collision",
+    "qc.contact",
+    "qc.continuity",
+    "qc.grip",
+    "qc.seating",
+    "scene.move"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "post-production",
+   "path": ".claude/skills/post-production/SKILL.md",
+   "description": "Voice, music, ambience, SFX, subtitles, assembly and export -- with loudness/sync checks and honest TTS licensing notes.",
+   "covers": "voice generation, music selection, sound design, audio mixing, subtitles, video assembly, export, deliverables",
+   "lines": 17,
+   "words": 131,
+   "related_tools": [
+    "audio.generate",
+    "audio.inspect",
+    "audio.mix",
+    "qc.audio",
+    "qc.lip_sync",
+    "subtitle.generate",
+    "video.assemble",
+    "video.export"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:39",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "quality-control",
+   "path": ".claude/skills/quality-control/SKILL.md",
+   "description": "Run the five QC levels, read findings per shot, separate automatic, heuristic and perceptual checks, and never report an untested check as PASS.",
+   "covers": "quality control, configuration validation, scene validation, preview review, temporal QC, delivery QC, QC reporting",
+   "lines": 18,
+   "words": 146,
+   "related_tools": [
+    "qc.alpha_outline",
+    "qc.assets",
+    "qc.audio",
+    "qc.black_crush",
+    "qc.blink",
+    "qc.body_intersection",
+    "qc.camera_clipping",
+    "qc.collision",
+    "qc.config",
+    "qc.contact",
+    "qc.continuity",
+    "qc.flicker",
+    "qc.foot_sliding",
+    "qc.frames",
+    "qc.framing",
+    "qc.grip",
+    "qc.highlights",
+    "qc.lip_sync",
+    "qc.occlusion",
+    "qc.provenance",
+    "qc.report",
+    "qc.review",
+    "qc.seating",
+    "qc.z_fighting",
+    "story.validate"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "render-optimization",
+   "path": ".claude/skills/render-optimization/SKILL.md",
+   "description": "Spend render compute carefully -- estimates, stills before frames, Colab policy, frame reuse by fingerprint, resumable renders, stopping idle VMs.",
+   "covers": "render planning, cost estimation, cache reuse, resumable rendering, remote GPU policy, preview modes",
+   "lines": 17,
+   "words": 174,
+   "related_tools": [
+    "cache.fingerprint",
+    "cache.reuse_frames",
+    "render.animatic",
+    "render.cancel",
+    "render.clip",
+    "render.contact_sheet",
+    "render.estimate",
+    "render.final",
+    "render.resume",
+    "render.shot",
+    "render.still"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "research-and-script",
+   "path": ".claude/skills/research-and-script/SKILL.md",
+   "description": "Write short-form English narration/dialogue (hooks, beats, 30-60 s pacing) and, for factual topics, collect and record sources so no fact is invented.",
+   "covers": "topic research, fact checking, source recording, scriptwriting, hook writing, narration writing, dialogue writing, pacing, localization",
+   "lines": 23,
+   "words": 251,
+   "related_tools": [
+    "story.validate",
+    "style.inspect",
+    "timeline.inspect",
+    "video.localize"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "studio-production",
+   "path": ".claude/skills/studio-production/SKILL.md",
+   "description": "Orchestrate an animation production end to end with the studio CLI -- create a project, plan, preview cheaply, QC, repair within budget, and render/deliver only with permission. Use for any \"make a video/short/episode\" request.",
+   "covers": "production orchestration, project management, pipeline control, budget management, resume, delivery, request triage, unsupported-request handling",
+   "lines": 41,
+   "words": 411,
+   "related_tools": [
+    "cache.reuse_frames",
+    "pipeline.resume",
+    "project.create",
+    "project.publish",
+    "qc.config",
+    "qc.review",
+    "render.cancel",
+    "render.estimate",
+    "repair.rollback",
+    "story.validate",
+    "style.inspect",
+    "style.list",
+    "video.export"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  },
+  {
+   "skill_id": "targeted-repair",
+   "path": ".claude/skills/targeted-repair/SKILL.md",
+   "description": "Fix QC defects with the smallest scoped change, preview it, and stop after two attempts per defect.",
+   "covers": "defect triage, targeted repair, rollback, re-render of affected frames",
+   "lines": 15,
+   "words": 131,
+   "related_tools": [
+    "repair.blocking",
+    "repair.camera",
+    "repair.interaction",
+    "repair.lighting",
+    "repair.preview",
+    "repair.rerender_affected",
+    "repair.rollback",
+    "repair.suggest"
+   ],
+   "applicable_styles": [
+    "*"
+   ],
+   "created_mtime": "2026-11-28T09:27",
+   "invoked_via_Skill_tool_in_session": 0,
+   "read_as_file_in_session": 0
+  }
+ ],
+ "agents": [
+  {
+   "agent": "qc-reviewer",
+   "path": ".claude/agents/qc-reviewer.md",
+   "words": 116,
+   "invoked_in_session": 0
+  },
+  {
+   "agent": "researcher",
+   "path": ".claude/agents/researcher.md",
+   "words": 87,
+   "invoked_in_session": 0
+  }
+ ],
+ "evidence_note": "Skill/Agent usage counted from tool_use records in the session transcript. The skills and agents were written during development; the pilot was operated directly through the studio CLI by the developing agent.",
+ "skill_tool_calls_total": 0,
+ "agent_tool_calls_total": 0
+}

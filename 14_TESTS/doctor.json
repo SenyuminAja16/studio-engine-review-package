@@ -1,0 +1,172 @@
+{
+ "tool_id": "studio.doctor",
+ "status": "OK",
+ "qc_status": "PASS",
+ "project_id": null,
+ "shot_ids": [],
+ "build_id": null,
+ "summary": "doctor: PASS",
+ "metrics": {},
+ "findings": [
+  {
+   "check": "python",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "Python 3.14",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "module:yaml",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "importable",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "module:PIL",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "importable",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "module:numpy",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "importable",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "module:edge_tts",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "importable",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "blender",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "Blender 4.5.16 LTS (~/.local/bin/blender)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "ffmpeg",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "/usr/bin/ffmpeg",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "ffprobe",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "/usr/bin/ffprobe",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "font",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "subtitle font",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "registry",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "137 tools registered",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "style:hybrid_cartoon",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "active",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "style:stickman",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "reserved -- Style 02 is reserved for a future implementation and is not available yet. Style 01 (hybrid_cartoon) must be production-ready first. No stickman rig, renderer or animation exists in this repository.\n",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "skills",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "14 skills",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "colab",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "Colab CLI found (~/.local/bin/colab); session prefix anim2d; VM not started by doctor",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  }
+ ],
+ "artifacts": [],
+ "warnings": [],
+ "errors": [],
+ "suggested_repairs": [],
+ "resource_usage": {},
+ "data": {}
+}

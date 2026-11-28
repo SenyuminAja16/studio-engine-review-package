@@ -1,0 +1,1298 @@
+[
+ {
+  "dest": "07_PILOT_PROJECT/config/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/project.yaml",
+  "sha256_original": "835ece48a14fe1f5626755dd220348b18372bb912c6d9f1af8e9f6141416974e",
+  "sha256_copy": "835ece48a14fe1f5626755dd220348b18372bb912c6d9f1af8e9f6141416974e",
+  "sanitized": false,
+  "bytes": 452,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/config/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/production.yaml",
+  "sha256_original": "6355c42002a1569f3e8dacdd8820ee69ae397b98354c6ded962210cabbfcdfcd",
+  "sha256_copy": "6355c42002a1569f3e8dacdd8820ee69ae397b98354c6ded962210cabbfcdfcd",
+  "sanitized": false,
+  "bytes": 2141,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/config/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/story.yaml",
+  "sha256_original": "5741ca6d3dd579e43a694ff66a6af0033ea4aeded23b11ad802af785b8b729fe",
+  "sha256_copy": "5741ca6d3dd579e43a694ff66a6af0033ea4aeded23b11ad802af785b8b729fe",
+  "sanitized": false,
+  "bytes": 2528,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/plan.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/plan.json",
+  "sha256_original": "53d57866767d46fd2349f1d438cd850f681f57bb8e16eeeb61878b2685df84f9",
+  "sha256_copy": "af7601bf4091a98952e2aad77ba1c13b7dda491286708dd27a9a5355c9b81321",
+  "sanitized": true,
+  "bytes": 14417,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/kamera.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/kamera.json",
+  "sha256_original": "dfc733a795469347f4867451d7553a635bceb648cf00bd3e73a435873ac298fe",
+  "sha256_copy": "dfc733a795469347f4867451d7553a635bceb648cf00bd3e73a435873ac298fe",
+  "sanitized": false,
+  "bytes": 37476,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/interaksi.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/interaksi.json",
+  "sha256_original": "008b53be7d8cdbc2a384243ef34177b7e3860f6339727420813a328f5bec2edd",
+  "sha256_copy": "008b53be7d8cdbc2a384243ef34177b7e3860f6339727420813a328f5bec2edd",
+  "sanitized": false,
+  "bytes": 90054,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/grade_auto.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/grade_auto.json",
+  "sha256_original": "1ec77a0f0c6d880928eb070da8ddfc1041b407287ae6f7aa51497eaf0a5b9a85",
+  "sha256_copy": "0b53913367b072c7e9669adb5081b739356674d8f96255fd76fa48917f84d57a",
+  "sanitized": true,
+  "bytes": 6084,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/manifest.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/manifest.json",
+  "sha256_original": "849781c40164f789f4737df762df51e1bd31bbc37ee0f9c75e77aad69408acce",
+  "sha256_copy": "849781c40164f789f4737df762df51e1bd31bbc37ee0f9c75e77aad69408acce",
+  "sanitized": false,
+  "bytes": 1823,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/captions.ass",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/captions.ass",
+  "sha256_original": "c4b87ebb71e873ede85518a66e7584cabacba750804b7b4e2a99e316054f02e5",
+  "sha256_copy": "c4b87ebb71e873ede85518a66e7584cabacba750804b7b4e2a99e316054f02e5",
+  "sanitized": false,
+  "bytes": 6768,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/audio_timeline.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/audio/timeline.json",
+  "sha256_original": "7f50f0b988a2d1c8e8b6b45cb6a9ea710ad4fbe533e5ac709ada7411f2c34307",
+  "sha256_copy": "359113784053f051ed392684d3d5a6d4975252d40cd39ef873f324f34b5a27be",
+  "sanitized": true,
+  "bytes": 5300,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/studio_validasi.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/studio_validasi.json",
+  "sha256_original": "3ebfc35cb4b71ce4cde03626fc2d64104a52096c8076ea6e7d3580983be62100",
+  "sha256_copy": "3ebfc35cb4b71ce4cde03626fc2d64104a52096c8076ea6e7d3580983be62100",
+  "sanitized": false,
+  "bytes": 4249,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/validasi_kamera.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/validasi_kamera.json",
+  "sha256_original": "a0d530534c000df0593f02288b4c4a4a25d17e3bc014c325cf1f74ae604d5324",
+  "sha256_copy": "a0d530534c000df0593f02288b4c4a4a25d17e3bc014c325cf1f74ae604d5324",
+  "sanitized": false,
+  "bytes": 1218,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/studio_qa_render.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/studio_qa_render.json",
+  "sha256_original": "bcdfde39830c08971a3bd1078a613e8bc3925fdf3793fe99d5eabd878f62b819",
+  "sha256_copy": "90c65b10666f1b351344f8b2a9b5caf4a919a092c4bc04d6b89a0bc9bd9ee48e",
+  "sanitized": true,
+  "bytes": 7654,
+  "note": ""
+ },
+ {
+  "dest": "07_PILOT_PROJECT/build_records/studio_flicker.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/studio_flicker.json",
+  "sha256_original": "936f203456d727fb875d480bcafb522de95395cc7d72f0ade29894279fc874aa",
+  "sha256_copy": "5fde696b0fd8980c9ef52ade90dab5ee791e4c08703fe54eef1391bc7b69f85b",
+  "sanitized": true,
+  "bytes": 2265,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-1551dfe22a.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-1551dfe22a.json",
+  "sha256_original": "558d935bdbd13762427e12f63b04cfaa038eedd816568bcfa847581540c56be2",
+  "sha256_copy": "558d935bdbd13762427e12f63b04cfaa038eedd816568bcfa847581540c56be2",
+  "sanitized": false,
+  "bytes": 10781,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-1551dfe22a.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-1551dfe22a.md",
+  "sha256_original": "10726b3752e21a95ea97ebb2cb95f034b87e7b01ee2744761db42cd3f21fef58",
+  "sha256_copy": "10726b3752e21a95ea97ebb2cb95f034b87e7b01ee2744761db42cd3f21fef58",
+  "sanitized": false,
+  "bytes": 1391,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-209fd24445.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-209fd24445.json",
+  "sha256_original": "be17c958e5373bc9d15156bc87daa6ae3f6e692463d1abd895945ded4cc661e2",
+  "sha256_copy": "be17c958e5373bc9d15156bc87daa6ae3f6e692463d1abd895945ded4cc661e2",
+  "sanitized": false,
+  "bytes": 22554,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-209fd24445.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-209fd24445.md",
+  "sha256_original": "c6e35476c7e91cce4714d868d14bf4a47aa062a47260485c08d36da3c5c094e2",
+  "sha256_copy": "c6e35476c7e91cce4714d868d14bf4a47aa062a47260485c08d36da3c5c094e2",
+  "sanitized": false,
+  "bytes": 1766,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-48fc762d87.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-48fc762d87.json",
+  "sha256_original": "935ca08fac12913a8acbc7b184f22debda6cab1355b6425211a92286ac9403f5",
+  "sha256_copy": "935ca08fac12913a8acbc7b184f22debda6cab1355b6425211a92286ac9403f5",
+  "sanitized": false,
+  "bytes": 11101,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-48fc762d87.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-48fc762d87.md",
+  "sha256_original": "66af7e8bace8f574c8093a007120d302ca4e63f872e6ccc89d471144dba9b526",
+  "sha256_copy": "66af7e8bace8f574c8093a007120d302ca4e63f872e6ccc89d471144dba9b526",
+  "sanitized": false,
+  "bytes": 1104,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-7a4b73f066.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-7a4b73f066.json",
+  "sha256_original": "26b4f0eb3da2269646c97ed27f3ce669669ccb5853863ee701a27ceda3096ebf",
+  "sha256_copy": "26b4f0eb3da2269646c97ed27f3ce669669ccb5853863ee701a27ceda3096ebf",
+  "sanitized": false,
+  "bytes": 10773,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-7a4b73f066.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-7a4b73f066.md",
+  "sha256_original": "2a584023b9caecbe4774dcddc77acd00b7b912ac09dca34433d5543eb25e2fce",
+  "sha256_copy": "2a584023b9caecbe4774dcddc77acd00b7b912ac09dca34433d5543eb25e2fce",
+  "sanitized": false,
+  "bytes": 1391,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-9ee4e5807b.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-9ee4e5807b.json",
+  "sha256_original": "67292b0da7126629e58eb4105a362e85a2a2b4aa5b291b61e7e7bdfdbaa1aa57",
+  "sha256_copy": "67292b0da7126629e58eb4105a362e85a2a2b4aa5b291b61e7e7bdfdbaa1aa57",
+  "sanitized": false,
+  "bytes": 11752,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-9ee4e5807b.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-9ee4e5807b.md",
+  "sha256_original": "a7ea124a5675ac3fbea70317c3a4bbd041c59a25ec7ca7a8d03d92b59d0cc97b",
+  "sha256_copy": "a7ea124a5675ac3fbea70317c3a4bbd041c59a25ec7ca7a8d03d92b59d0cc97b",
+  "sanitized": false,
+  "bytes": 1336,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-ac73423d85.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-ac73423d85.json",
+  "sha256_original": "43cd2ff71f7f16b043d5109a55fbe90ea3655873ac881dabb48619ffd3170780",
+  "sha256_copy": "43cd2ff71f7f16b043d5109a55fbe90ea3655873ac881dabb48619ffd3170780",
+  "sanitized": false,
+  "bytes": 22366,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-ac73423d85.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-ac73423d85.md",
+  "sha256_original": "bee28c9a6a3a407c9c2b5cebcad95b50e9f3cd7e7f0d776a0cebb57bdd342983",
+  "sha256_copy": "bee28c9a6a3a407c9c2b5cebcad95b50e9f3cd7e7f0d776a0cebb57bdd342983",
+  "sanitized": false,
+  "bytes": 1468,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-c1465e29ac.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-c1465e29ac.json",
+  "sha256_original": "c8108ae73408b50c403b5c12e4d8e2ecbb0bd0a1e014af8dbdaa8b22fdb41288",
+  "sha256_copy": "c8108ae73408b50c403b5c12e4d8e2ecbb0bd0a1e014af8dbdaa8b22fdb41288",
+  "sanitized": false,
+  "bytes": 10238,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-c1465e29ac.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-c1465e29ac.md",
+  "sha256_original": "38e2bc079363b02c10a5596db8c10f765f158ba420674e1b5ba45267b84108b5",
+  "sha256_copy": "38e2bc079363b02c10a5596db8c10f765f158ba420674e1b5ba45267b84108b5",
+  "sanitized": false,
+  "bytes": 1336,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-cb78050260.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-cb78050260.json",
+  "sha256_original": "042b42cebb5ba99c9cafbf28ca766c8f64245d3cab6ff449422cd249d905f4cf",
+  "sha256_copy": "042b42cebb5ba99c9cafbf28ca766c8f64245d3cab6ff449422cd249d905f4cf",
+  "sanitized": false,
+  "bytes": 10159,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/report_P4-cb78050260.md",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/report_P4-cb78050260.md",
+  "sha256_original": "7b42d9850e21ba9083bb7d3b358bd681d3d422a2bb669f4ea8326f804f0c318b",
+  "sha256_copy": "7b42d9850e21ba9083bb7d3b358bd681d3d422a2bb669f4ea8326f804f0c318b",
+  "sanitized": false,
+  "bytes": 1104,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/review_P4-1551dfe22a.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/review_P4-1551dfe22a.json",
+  "sha256_original": "a81c04e69d349505051bad1bb34c79f54e0395997502af4f14365220583557f2",
+  "sha256_copy": "a81c04e69d349505051bad1bb34c79f54e0395997502af4f14365220583557f2",
+  "sanitized": false,
+  "bytes": 357,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/review_P4-48fc762d87.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/review_P4-48fc762d87.json",
+  "sha256_original": "079a26b1dc19efecc8f3d3149ed9d02f230efb8416b436b53b181d581c6eb08d",
+  "sha256_copy": "079a26b1dc19efecc8f3d3149ed9d02f230efb8416b436b53b181d581c6eb08d",
+  "sanitized": false,
+  "bytes": 943,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/review_P4-9ee4e5807b.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/review_P4-9ee4e5807b.json",
+  "sha256_original": "2f6348754909eb5ab397c7bf6e4aee7b39ea0824db94b8e6ed1f4dcb55381729",
+  "sha256_copy": "2f6348754909eb5ab397c7bf6e4aee7b39ea0824db94b8e6ed1f4dcb55381729",
+  "sanitized": false,
+  "bytes": 1544,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/review_P4-ac73423d85.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/review_P4-ac73423d85.json",
+  "sha256_original": "fbead2e9ff9373696e654b946ae8db1fc78024a2de77a36c3b05c03c0f655d9e",
+  "sha256_copy": "57fb8ac1d87d90e077f1fa16e4b6aa519a926ce8760c2f88eebd007dcce9dc95",
+  "sanitized": true,
+  "bytes": 487,
+  "note": ""
+ },
+ {
+  "dest": "10_QC/pilot_spare_cup/review_P4-cb78050260.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/qc/review_P4-cb78050260.json",
+  "sha256_original": "c4ca1391de06c7874de6b6990ba88c53158401588d87c592f22d843aba054141",
+  "sha256_copy": "c4ca1391de06c7874de6b6990ba88c53158401588d87c592f22d843aba054141",
+  "sanitized": false,
+  "bytes": 841,
+  "note": ""
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092922_repair_action0_collision_held_prop_world/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092922_repair_action0_collision:held_prop_world/production.yaml",
+  "sha256_original": "fc4e99f6bf5567f2f75d68c0f0248409d02455b249263939530c7c759f66ef27",
+  "sha256_copy": "fc4e99f6bf5567f2f75d68c0f0248409d02455b249263939530c7c759f66ef27",
+  "sanitized": false,
+  "bytes": 2202,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092922_repair_action0_collision_held_prop_world/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092922_repair_action0_collision:held_prop_world/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092922_repair_action0_collision_held_prop_world/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092922_repair_action0_collision:held_prop_world/story.yaml",
+  "sha256_original": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sha256_copy": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sanitized": false,
+  "bytes": 2516,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092923_repair_shot5_continuity_180_line/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092923_repair_shot5_continuity:180_line/production.yaml",
+  "sha256_original": "27a30e097b53d79dd4f7b4c3cf7edb02bf9155204a1fe17952e2b569b080aa21",
+  "sha256_copy": "27a30e097b53d79dd4f7b4c3cf7edb02bf9155204a1fe17952e2b569b080aa21",
+  "sanitized": false,
+  "bytes": 2082,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092923_repair_shot5_continuity_180_line/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092923_repair_shot5_continuity:180_line/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092923_repair_shot5_continuity_180_line/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092923_repair_shot5_continuity:180_line/story.yaml",
+  "sha256_original": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sha256_copy": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sanitized": false,
+  "bytes": 2516,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092925_repair_shot6_contact_sheet/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092925_repair_shot6_contact_sheet/production.yaml",
+  "sha256_original": "a6cabf2f27d519136422dfc28e8b75adc86f4757326568330f7b7dd7782de0c4",
+  "sha256_copy": "a6cabf2f27d519136422dfc28e8b75adc86f4757326568330f7b7dd7782de0c4",
+  "sanitized": false,
+  "bytes": 2085,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092925_repair_shot6_contact_sheet/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092925_repair_shot6_contact_sheet/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092925_repair_shot6_contact_sheet/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092925_repair_shot6_contact_sheet/story.yaml",
+  "sha256_original": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sha256_copy": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sanitized": false,
+  "bytes": 2516,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092926_repair_shot7_contact_sheet/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092926_repair_shot7_contact_sheet/production.yaml",
+  "sha256_original": "59465b9f09ff5220adf569ef5b474bb505c26ac8f6a32b757cfbd4ce8ef591d9",
+  "sha256_copy": "59465b9f09ff5220adf569ef5b474bb505c26ac8f6a32b757cfbd4ce8ef591d9",
+  "sanitized": false,
+  "bytes": 2102,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092926_repair_shot7_contact_sheet/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092926_repair_shot7_contact_sheet/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_092926_repair_shot7_contact_sheet/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_092926_repair_shot7_contact_sheet/story.yaml",
+  "sha256_original": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sha256_copy": "1f44a562c4aaf83817b110df9e88cbbd583e2a8f1481a1a9a0283776798a8e4e",
+  "sanitized": false,
+  "bytes": 2516,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093109_shot5_compose/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093109_shot5_compose/production.yaml",
+  "sha256_original": "adfcb1a0d4a582b2a78e771abc8f7995d15651400420afa8d7b1863822d5358f",
+  "sha256_copy": "adfcb1a0d4a582b2a78e771abc8f7995d15651400420afa8d7b1863822d5358f",
+  "sanitized": false,
+  "bytes": 2119,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093109_shot5_compose/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093109_shot5_compose/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093109_shot5_compose/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093109_shot5_compose/story.yaml",
+  "sha256_original": "d6b69dac5e22e69fd27dda9b9d454ece25a8894e7de1f16dffb4c518b6a39d6e",
+  "sha256_copy": "d6b69dac5e22e69fd27dda9b9d454ece25a8894e7de1f16dffb4c518b6a39d6e",
+  "sanitized": false,
+  "bytes": 2547,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093120_repair_sam_collision_held_prop_world/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093120_repair_sam_collision:held_prop_world/production.yaml",
+  "sha256_original": "2ed32130e85d12891d8fe25ced20ed2f8b7f1aa0e5b1ea07f1bc6ff324ac2e6f",
+  "sha256_copy": "2ed32130e85d12891d8fe25ced20ed2f8b7f1aa0e5b1ea07f1bc6ff324ac2e6f",
+  "sanitized": false,
+  "bytes": 2124,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093120_repair_sam_collision_held_prop_world/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093120_repair_sam_collision:held_prop_world/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093120_repair_sam_collision_held_prop_world/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093120_repair_sam_collision:held_prop_world/story.yaml",
+  "sha256_original": "d6b69dac5e22e69fd27dda9b9d454ece25a8894e7de1f16dffb4c518b6a39d6e",
+  "sha256_copy": "d6b69dac5e22e69fd27dda9b9d454ece25a8894e7de1f16dffb4c518b6a39d6e",
+  "sanitized": false,
+  "bytes": 2547,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093250_before_rollback/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093250_before_rollback/production.yaml",
+  "sha256_original": "07b6995036d4ba747265d4bc7bf953b67aeab65b5fe723cc50f06fe7c2b7a768",
+  "sha256_copy": "07b6995036d4ba747265d4bc7bf953b67aeab65b5fe723cc50f06fe7c2b7a768",
+  "sanitized": false,
+  "bytes": 2124,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093250_before_rollback/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093250_before_rollback/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_093250_before_rollback/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_093250_before_rollback/story.yaml",
+  "sha256_original": "33a2774ab8b1434779a5a755a8191235100099da6ad15fce48130ab57054f1b7",
+  "sha256_copy": "33a2774ab8b1434779a5a755a8191235100099da6ad15fce48130ab57054f1b7",
+  "sanitized": false,
+  "bytes": 2549,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_shot5_compose/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_shot5_compose/production.yaml",
+  "sha256_original": "2ed32130e85d12891d8fe25ced20ed2f8b7f1aa0e5b1ea07f1bc6ff324ac2e6f",
+  "sha256_copy": "2ed32130e85d12891d8fe25ced20ed2f8b7f1aa0e5b1ea07f1bc6ff324ac2e6f",
+  "sanitized": false,
+  "bytes": 2124,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_shot5_compose/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_shot5_compose/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_shot5_compose/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_shot5_compose/story.yaml",
+  "sha256_original": "cdd5a9a995a02c1d9234b3eeae8b67812ddd891194433939c68a6bc49b235f93",
+  "sha256_copy": "cdd5a9a995a02c1d9234b3eeae8b67812ddd891194433939c68a6bc49b235f93",
+  "sanitized": false,
+  "bytes": 2549,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_sun_off_user_approved/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_sun_off_user_approved/production.yaml",
+  "sha256_original": "6355c42002a1569f3e8dacdd8820ee69ae397b98354c6ded962210cabbfcdfcd",
+  "sha256_copy": "6355c42002a1569f3e8dacdd8820ee69ae397b98354c6ded962210cabbfcdfcd",
+  "sanitized": false,
+  "bytes": 2141,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_sun_off_user_approved/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_sun_off_user_approved/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095040_sun_off_user_approved/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095040_sun_off_user_approved/story.yaml",
+  "sha256_original": "cdd5a9a995a02c1d9234b3eeae8b67812ddd891194433939c68a6bc49b235f93",
+  "sha256_copy": "cdd5a9a995a02c1d9234b3eeae8b67812ddd891194433939c68a6bc49b235f93",
+  "sanitized": false,
+  "bytes": 2549,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095518_revert_sun_off/production.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095518_revert_sun_off/production.yaml",
+  "sha256_original": "230988da736d4b5a41fb32e7117e061b8a3dd6440fa319998153d2a56187701e",
+  "sha256_copy": "230988da736d4b5a41fb32e7117e061b8a3dd6440fa319998153d2a56187701e",
+  "sanitized": false,
+  "bytes": 2171,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095518_revert_sun_off/project.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095518_revert_sun_off/project.yaml",
+  "sha256_original": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sha256_copy": "3e55d19823aa931ebdc8317f8d6b2566d2c6421584ea0f0e17aadca738701beb",
+  "sanitized": false,
+  "bytes": 403,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "11_REPAIR/snapshots/20261128_095518_revert_sun_off/story.yaml",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/snapshots/20261128_095518_revert_sun_off/story.yaml",
+  "sha256_original": "887936c738a8b5495d77ba917795a540fe54e18941ec3c9792828d1f0d21bb32",
+  "sha256_copy": "887936c738a8b5495d77ba917795a540fe54e18941ec3c9792828d1f0d21bb32",
+  "sanitized": false,
+  "bytes": 2588,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "12_PERFORMANCE/ledger_pilot_spare_cup.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/ledger.json",
+  "sha256_original": "48b56e1d4fb3cfc9cdd1bcdd92fc0a54c1506374e9e8f7b3331e60b610e3dc27",
+  "sha256_copy": "48b56e1d4fb3cfc9cdd1bcdd92fc0a54c1506374e9e8f7b3331e60b610e3dc27",
+  "sanitized": false,
+  "bytes": 5052,
+  "note": ""
+ },
+ {
+  "dest": "12_PERFORMANCE/pipeline_runs_pilot_spare_cup.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/studio/pipeline.json",
+  "sha256_original": "3beae351a8c26a927b84cf37a5e8a915c596c8d34af65668346301fbe02ce0a9",
+  "sha256_copy": "3beae351a8c26a927b84cf37a5e8a915c596c8d34af65668346301fbe02ce0a9",
+  "sanitized": false,
+  "bytes": 8563,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/config/project.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/project.yaml",
+  "sha256_original": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sha256_copy": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sanitized": false,
+  "bytes": 405,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/config/production.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/production.yaml",
+  "sha256_original": "a3b07cbe219513c7592f7bcdefe7e3440a293da799828e5ad3bd1f569d82cb52",
+  "sha256_copy": "a3b07cbe219513c7592f7bcdefe7e3440a293da799828e5ad3bd1f569d82cb52",
+  "sanitized": false,
+  "bytes": 1744,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/config/production.unsupported_request.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/production.unsupported_request.yaml",
+  "sha256_original": "15eebd1120f71eec2c9bd3a5bd612127a50af1ca3956dca1ff1931d57b58fde9",
+  "sha256_copy": "15eebd1120f71eec2c9bd3a5bd612127a50af1ca3956dca1ff1931d57b58fde9",
+  "sanitized": false,
+  "bytes": 1846,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/config/story.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/story.yaml",
+  "sha256_original": "bc80d1c74ad943119aeff0ea6bf668814f187402c03f3966ad4b529674991834",
+  "sha256_copy": "bc80d1c74ad943119aeff0ea6bf668814f187402c03f3966ad4b529674991834",
+  "sanitized": false,
+  "bytes": 2149,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/plan.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/plan.json",
+  "sha256_original": "64dcd722a90b741aba49eac012acb72c3c57e2df3eb5f36d1959d3eb5ebae820",
+  "sha256_copy": "bc95eebffc5744f5d3fc3e3bc8c72e37bd1511a8b7fcab6769b3fc8cff833f0b",
+  "sanitized": true,
+  "bytes": 11355,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/kamera.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/kamera.json",
+  "sha256_original": "9ce99b0dd536bfcdc2a2475348c6b412d4e4410322dbb8e1764031ee49cf6b26",
+  "sha256_copy": "9ce99b0dd536bfcdc2a2475348c6b412d4e4410322dbb8e1764031ee49cf6b26",
+  "sanitized": false,
+  "bytes": 36112,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/interaksi.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/interaksi.json",
+  "sha256_original": "9dc0a6570a88f367586de5cb40bea3457e34da1cc71a7c035e3cfe292a0199ae",
+  "sha256_copy": "9dc0a6570a88f367586de5cb40bea3457e34da1cc71a7c035e3cfe292a0199ae",
+  "sanitized": false,
+  "bytes": 1221,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/grade_auto.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/grade_auto.json",
+  "sha256_original": "386bd4b2a5013a3b4464445495f7958fe5049ed0f834f8110769716a1b71af09",
+  "sha256_copy": "8776d866ad3aff9b6e4f8c1017d212b827b2148e809bf1cd3a44d48c096deae9",
+  "sanitized": true,
+  "bytes": 5161,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/manifest.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/manifest.json",
+  "sha256_original": "7c7b72b86e7323cabd6fcc8e3162f44b2daa68e8a8696cca11e209a7f0acd86c",
+  "sha256_copy": "7c7b72b86e7323cabd6fcc8e3162f44b2daa68e8a8696cca11e209a7f0acd86c",
+  "sanitized": false,
+  "bytes": 1377,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/captions.ass",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/captions.ass",
+  "sha256_original": "57972386b2f53b1677f38d796c4611f4b58a4d131e362abceaedb3dc63a912fc",
+  "sha256_copy": "57972386b2f53b1677f38d796c4611f4b58a4d131e362abceaedb3dc63a912fc",
+  "sanitized": false,
+  "bytes": 5535,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/audio_timeline.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/audio/timeline.json",
+  "sha256_original": "93a46a06abddcc77b6d7af3d45ba4f4570ced1870ccb4ec2ed3bfc904e248fbc",
+  "sha256_copy": "1f7960abdfa121e19a821c5855cd29df5f4df6978aa197da4163eb18a2b07b06",
+  "sanitized": true,
+  "bytes": 4481,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/studio_validasi.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/studio_validasi.json",
+  "sha256_original": "41a6f750b49301d5a436095f560c4030ae14346921c14646085a0c78396a5b4a",
+  "sha256_copy": "41a6f750b49301d5a436095f560c4030ae14346921c14646085a0c78396a5b4a",
+  "sanitized": false,
+  "bytes": 3237,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/build_records/validasi_kamera.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/validasi_kamera.json",
+  "sha256_original": "51200873548c9868be96cffe40e506a078e670e22170709b50e6869d9fe0921d",
+  "sha256_copy": "51200873548c9868be96cffe40e506a078e670e22170709b50e6869d9fe0921d",
+  "sanitized": false,
+  "bytes": 1126,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/qc/brief_the_umbrella/report_P4-b398d0ee63.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/qc/report_P4-b398d0ee63.json",
+  "sha256_original": "0363e26dd3e96c49e313fd1229628830b23bf93991c04b66556c3d53e0836c38",
+  "sha256_copy": "0363e26dd3e96c49e313fd1229628830b23bf93991c04b66556c3d53e0836c38",
+  "sanitized": false,
+  "bytes": 9538,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/qc/brief_the_umbrella/report_P4-b398d0ee63.md",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/qc/report_P4-b398d0ee63.md",
+  "sha256_original": "6d5354e8d82e05a367009708f6739029b417916b2ab0c2f5e029292e086496c9",
+  "sha256_copy": "6d5354e8d82e05a367009708f6739029b417916b2ab0c2f5e029292e086496c9",
+  "sanitized": false,
+  "bytes": 1027,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/qc/brief_the_umbrella/review_P4-8a2b832adc.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/qc/review_P4-8a2b832adc.json",
+  "sha256_original": "95e1e1f52d5d85ddb3c414ace2d887d8be9e4441361c4c73a97722fc1f244dc9",
+  "sha256_copy": "95e1e1f52d5d85ddb3c414ace2d887d8be9e4441361c4c73a97722fc1f244dc9",
+  "sanitized": false,
+  "bytes": 898,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/qc/brief_the_umbrella/review_P4-b398d0ee63.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/qc/review_P4-b398d0ee63.json",
+  "sha256_original": "6dc3ab3789b2ec592982ac75cf64189d5e3bd4d8e93fa71fc65a4d2dddb525cf",
+  "sha256_copy": "6dc3ab3789b2ec592982ac75cf64189d5e3bd4d8e93fa71fc65a4d2dddb525cf",
+  "sanitized": false,
+  "bytes": 822,
+  "note": ""
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100358_lighting_rain_user_approved/production.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100358_lighting_rain_user_approved/production.yaml",
+  "sha256_original": "8333c95dc86d5950fe61f47bf7859f859060699c156f1c9b68bf484f927a1322",
+  "sha256_copy": "8333c95dc86d5950fe61f47bf7859f859060699c156f1c9b68bf484f927a1322",
+  "sanitized": false,
+  "bytes": 2052,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100358_lighting_rain_user_approved/project.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100358_lighting_rain_user_approved/project.yaml",
+  "sha256_original": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sha256_copy": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sanitized": false,
+  "bytes": 405,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100358_lighting_rain_user_approved/story.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100358_lighting_rain_user_approved/story.yaml",
+  "sha256_original": "167133dce5d1aa58e64e59bc82e34d5bd697f77df1c590425e6e0a5cf675f0fe",
+  "sha256_copy": "167133dce5d1aa58e64e59bc82e34d5bd697f77df1c590425e6e0a5cf675f0fe",
+  "sanitized": false,
+  "bytes": 2097,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100400_shot2_compose/production.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100400_shot2_compose/production.yaml",
+  "sha256_original": "03618877bde3c55257734f9a087f6833bebc919d59926656c93f64ee03829218",
+  "sha256_copy": "03618877bde3c55257734f9a087f6833bebc919d59926656c93f64ee03829218",
+  "sanitized": false,
+  "bytes": 1730,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100400_shot2_compose/project.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100400_shot2_compose/project.yaml",
+  "sha256_original": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sha256_copy": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sanitized": false,
+  "bytes": 405,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_100400_shot2_compose/story.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_100400_shot2_compose/story.yaml",
+  "sha256_original": "167133dce5d1aa58e64e59bc82e34d5bd697f77df1c590425e6e0a5cf675f0fe",
+  "sha256_copy": "167133dce5d1aa58e64e59bc82e34d5bd697f77df1c590425e6e0a5cf675f0fe",
+  "sanitized": false,
+  "bytes": 2097,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_101411_shot2_compare/production.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_101411_shot2_compare/production.yaml",
+  "sha256_original": "59a95e0e8d063d3014b0c8ae448b3d636cb5a2807fe7278166c6692ae00a7801",
+  "sha256_copy": "59a95e0e8d063d3014b0c8ae448b3d636cb5a2807fe7278166c6692ae00a7801",
+  "sanitized": false,
+  "bytes": 1746,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_101411_shot2_compare/project.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_101411_shot2_compare/project.yaml",
+  "sha256_original": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sha256_copy": "159bf4dcf0f4daf99a28d4dbff1a2ad751d7b5c66bd4ff0aac9896d4f0cce677",
+  "sanitized": false,
+  "bytes": 405,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "13_GENERALIZATION/brief_the_umbrella/snapshots/20261128_101411_shot2_compare/story.yaml",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/snapshots/20261128_101411_shot2_compare/story.yaml",
+  "sha256_original": "1e137fe1404c58e4755d66e91142c74c2c6367e83e3c74f1c7ad6eadd9d32f33",
+  "sha256_copy": "1e137fe1404c58e4755d66e91142c74c2c6367e83e3c74f1c7ad6eadd9d32f33",
+  "sanitized": false,
+  "bytes": 2150,
+  "note": "pre-edit snapshot taken by the edit tool (state BEFORE the named change)"
+ },
+ {
+  "dest": "12_PERFORMANCE/ledger_brief_the_umbrella.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/ledger.json",
+  "sha256_original": "2033dbc05dc5300a9624403df5cad255af3b72b434dd01b9d8d1591aac7151e4",
+  "sha256_copy": "2033dbc05dc5300a9624403df5cad255af3b72b434dd01b9d8d1591aac7151e4",
+  "sanitized": false,
+  "bytes": 1544,
+  "note": ""
+ },
+ {
+  "dest": "12_PERFORMANCE/pipeline_runs_brief_the_umbrella.json",
+  "source": "~/Documents/2d-animation/projects/brief_the_umbrella/studio/pipeline.json",
+  "sha256_original": "53063916a45f301d6031064debfad4fa848db9330182de7b395923a17f5de8e9",
+  "sha256_copy": "53063916a45f301d6031064debfad4fa848db9330182de7b395923a17f5de8e9",
+  "sanitized": false,
+  "bytes": 4827,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/manifest.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/manifest.json",
+  "sha256_original": "849781c40164f789f4737df762df51e1bd31bbc37ee0f9c75e77aad69408acce",
+  "sha256_copy": "849781c40164f789f4737df762df51e1bd31bbc37ee0f9c75e77aad69408acce",
+  "sanitized": false,
+  "bytes": 1823,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/provenance_1_642.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/provenance_1_642.json",
+  "sha256_original": "670263bf6e2429e3efda650ed62b9a1301b6b1fc4e553007cd00321fffb6e65f",
+  "sha256_copy": "670263bf6e2429e3efda650ed62b9a1301b6b1fc4e553007cd00321fffb6e65f",
+  "sanitized": false,
+  "bytes": 145813,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/video_checksum.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/video_checksum.json",
+  "sha256_original": "9e86d7890de0e059255b355e18d9cb75f97ec801e17cf8904514b1fc495f0ead",
+  "sha256_copy": "51e62e5021b4ff53bda28ef3f0d9921fd61232650efb52632b1f56bf01f9e75e",
+  "sanitized": true,
+  "bytes": 827,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0001-0120_20261128103418_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0001-0120_20261128103418_colab_77116.json",
+  "sha256_original": "76a11ae3e17bb98922f8cff3a80d9b5ee98202a81b68a2e3b4723f6605cfe2e0",
+  "sha256_copy": "41baa9624a2aa5d1fee291360ecdecaaee4f54f94ef563b608146b3e031f391a",
+  "sanitized": true,
+  "bytes": 10838,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0001-0642_20261128105554_reuse_89771.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0001-0642_20261128105554_reuse_89771.json",
+  "sha256_original": "d6aa22020fe21643c5519d7ddec0de9389171bb03b48c8a1e4e636f29da4da3b",
+  "sha256_copy": "7a0173998d4341dc216e8bf8701c19466fa3eb25fa5620b0e036899edca30094",
+  "sanitized": true,
+  "bytes": 111624,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0121-0240_20261128103726_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0121-0240_20261128103726_colab_77116.json",
+  "sha256_original": "c154cb2855dec21baa3267d88745d89366225ce20e5ef1a09c60151d64e311b0",
+  "sha256_copy": "feef4502f3cbfc17fd7bcbb476cebcbc905611952678bd94a086a55d7e191638",
+  "sanitized": true,
+  "bytes": 11056,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0241-0360_20261128104036_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0241-0360_20261128104036_colab_77116.json",
+  "sha256_original": "67333075dd43d5deb575f2533e0d3f43377c399c5822a671b8d14ab8773e411e",
+  "sha256_copy": "fb91276f2b722e8c975d7654b68e27b0d36f2af6c4353e88845a290e64241c83",
+  "sanitized": true,
+  "bytes": 11056,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0361-0480_20261128104408_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0361-0480_20261128104408_colab_77116.json",
+  "sha256_original": "a9ae8e51ecde9bcba65178c2c6b3df839187dcfc5b756ed550ac3dfab07637b9",
+  "sha256_copy": "a4a9e89ba5090c07139bee84b46f4f2abffbd9433248b96ecff268248750c252",
+  "sanitized": true,
+  "bytes": 11056,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0481-0600_20261128104743_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0481-0600_20261128104743_colab_77116.json",
+  "sha256_original": "0e5c414deb93e46e37883204edffe941605f4c69b5d8f15e18efa98a4fd23e75",
+  "sha256_copy": "130204a9d1579d550cc0e8853b19def064ebcd68480e03fe79661e5f92fa5461",
+  "sanitized": true,
+  "bytes": 11056,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/frame_chunks/0601-0642_20261128104911_colab_77116.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/frames_penuh/chunks/0601-0642_20261128104911_colab_77116.json",
+  "sha256_original": "ffe2e313f8bd8e810a25ac085517c5ee49d76596f8a406f9cb7c85a0a33aada9",
+  "sha256_copy": "a5ae5501f791c1183dc6991c73f41504b0bf6275510607663bf4e9b56903f39e",
+  "sanitized": true,
+  "bytes": 4504,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-1551dfe22a.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-1551dfe22a.json",
+  "sha256_original": "745f6943974f854802a02c7ea807aaf7e5044e6ab0e2179e442627a72770c6cc",
+  "sha256_copy": "745f6943974f854802a02c7ea807aaf7e5044e6ab0e2179e442627a72770c6cc",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-209fd24445.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-209fd24445.json",
+  "sha256_original": "bea38900b298d305a167f0524d85e0be76e03ffab0ad908a42871fdd942fd985",
+  "sha256_copy": "bea38900b298d305a167f0524d85e0be76e03ffab0ad908a42871fdd942fd985",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-48fc762d87.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-48fc762d87.json",
+  "sha256_original": "e1a5b268ff497613aae4c3f27c7b95c085db1c63df41376456c6d9ebba793aa2",
+  "sha256_copy": "e1a5b268ff497613aae4c3f27c7b95c085db1c63df41376456c6d9ebba793aa2",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-7a4b73f066.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-7a4b73f066.json",
+  "sha256_original": "4047b7497757741f3327b08ff5eba3720ba19e56f2dfa6be26446f5b500f39ff",
+  "sha256_copy": "4047b7497757741f3327b08ff5eba3720ba19e56f2dfa6be26446f5b500f39ff",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-9ee4e5807b.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-9ee4e5807b.json",
+  "sha256_original": "ba96d4b7927876ca11255a2013cc97bc88a1bb0e3e034dc7c39ea473637d368b",
+  "sha256_copy": "ba96d4b7927876ca11255a2013cc97bc88a1bb0e3e034dc7c39ea473637d368b",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-ac73423d85.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-ac73423d85.json",
+  "sha256_original": "47b3e132b192affe5d2c45440b93d61e575800cd4dc209756a03e60ab65391c2",
+  "sha256_copy": "47b3e132b192affe5d2c45440b93d61e575800cd4dc209756a03e60ab65391c2",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-c1465e29ac.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-c1465e29ac.json",
+  "sha256_original": "361ca69992eb5930b082b423dfb102ad6adbad6f62b38a10cf76c2ea333f1216",
+  "sha256_copy": "361ca69992eb5930b082b423dfb102ad6adbad6f62b38a10cf76c2ea333f1216",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "15_PROVENANCE/fingerprints/P4-cb78050260.json",
+  "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/fingerprints/P4-cb78050260.json",
+  "sha256_original": "42f13fae92edcabbe111d2b4425be998622e5307406a575b8eace025b11e97a7",
+  "sha256_copy": "42f13fae92edcabbe111d2b4425be998622e5307406a575b8eace025b11e97a7",
+  "sanitized": false,
+  "bytes": 23507,
+  "note": ""
+ },
+ {
+  "dest": "12_PERFORMANCE/render_pilot_console.log",
+  "source": "<scratchpad>/render_pilot.log",
+  "sha256_original": "999deaddff91fd69d261bd51f9c23fba51425179c5f306be191538946d976e39",
+  "sha256_copy": "f46f74626c6d4b403db54ec8f1f783fb3cdc5cdc1f508e12fd18de324a4126f4",
+  "sanitized": true,
+  "bytes": 2391,
+  "note": "console output of `python -m studio render pilot_spare_cup` (first, BLOCKER-stopped run)"
+ },
+ {
+  "dest": "12_PERFORMANCE/throughput.json",
+  "source": "~/Documents/2d-animation/cache/throughput.json",
+  "sha256_original": "3d966644a8ee22d5098cc2413bff544b51004a88200b13cc0507996d3647922c",
+  "sha256_copy": "3d966644a8ee22d5098cc2413bff544b51004a88200b13cc0507996d3647922c",
+  "sanitized": false,
+  "bytes": 87,
+  "note": "measured s/frame per backend used by render.estimate"
+ },
+ {
+  "dest": "03_SKILLS/claude_md/CLAUDE.md",
+  "source": "~/Documents/2d-animation/CLAUDE.md",
+  "sha256_original": "1f5225bdd6b22a3dabc9ec037bb6de0025f2838e170e1eb7113f6008543ee11e",
+  "sha256_copy": "1f5225bdd6b22a3dabc9ec037bb6de0025f2838e170e1eb7113f6008543ee11e",
+  "sanitized": false,
+  "bytes": 2858,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/art-direction/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/art-direction/SKILL.md",
+  "sha256_original": "9539c45d0980357382c2806bf93620f0dbe0c26c25844b57b4c43e86d81ff9eb",
+  "sha256_copy": "9539c45d0980357382c2806bf93620f0dbe0c26c25844b57b4c43e86d81ff9eb",
+  "sanitized": false,
+  "bytes": 1399,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/character-animation/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/character-animation/SKILL.md",
+  "sha256_original": "6d8eefff71277460d1f9ec21a5d879fc07e45a1f5404b1abac63defb258aad28",
+  "sha256_copy": "6d8eefff71277460d1f9ec21a5d879fc07e45a1f5404b1abac63defb258aad28",
+  "sanitized": false,
+  "bytes": 1357,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/character-design/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/character-design/SKILL.md",
+  "sha256_original": "2d84f20c5a6edd8b8e10bcac612c167cf550f4cb4485191d7916c527edbe2f41",
+  "sha256_copy": "2d84f20c5a6edd8b8e10bcac612c167cf550f4cb4485191d7916c527edbe2f41",
+  "sanitized": false,
+  "bytes": 1230,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/cinematography/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/cinematography/SKILL.md",
+  "sha256_original": "369f8ae841930b6800efb7f5b2992b38cc214d78d4d0ce84ee37be1e08956669",
+  "sha256_copy": "369f8ae841930b6800efb7f5b2992b38cc214d78d4d0ce84ee37be1e08956669",
+  "sanitized": false,
+  "bytes": 1372,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/direction-and-storyboard/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/direction-and-storyboard/SKILL.md",
+  "sha256_original": "156ff7274b6ae95e466ca39142f93ba5c7a7a75e1932dce971f5f50314240446",
+  "sha256_copy": "156ff7274b6ae95e466ca39142f93ba5c7a7a75e1932dce971f5f50314240446",
+  "sanitized": false,
+  "bytes": 1441,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/environment-design/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/environment-design/SKILL.md",
+  "sha256_original": "0341308cdfc8b993496ca672f71fb7bf762b540e0aaaa425481e7700c0fdc006",
+  "sha256_copy": "0341308cdfc8b993496ca672f71fb7bf762b540e0aaaa425481e7700c0fdc006",
+  "sanitized": false,
+  "bytes": 1612,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/lighting-design/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/lighting-design/SKILL.md",
+  "sha256_original": "e214b0c6c535cf7c65624208042cbe9c05c0be0692a995bca21d26a93eca5cc8",
+  "sha256_copy": "e214b0c6c535cf7c65624208042cbe9c05c0be0692a995bca21d26a93eca5cc8",
+  "sanitized": false,
+  "bytes": 931,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/physical-interaction/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/physical-interaction/SKILL.md",
+  "sha256_original": "d7079b15ba2b6eda6a61e5df9aba07b812ec912f48346c1c8ed3f1762f6a4b63",
+  "sha256_copy": "d7079b15ba2b6eda6a61e5df9aba07b812ec912f48346c1c8ed3f1762f6a4b63",
+  "sanitized": false,
+  "bytes": 1137,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/post-production/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/post-production/SKILL.md",
+  "sha256_original": "42e4dc1ddbb28c876cd84d1a2ffc9b2b91e7ac2edaf0045eee6a99cd4f4c398a",
+  "sha256_copy": "42e4dc1ddbb28c876cd84d1a2ffc9b2b91e7ac2edaf0045eee6a99cd4f4c398a",
+  "sanitized": false,
+  "bytes": 1117,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/quality-control/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/quality-control/SKILL.md",
+  "sha256_original": "a2fa1408415cd2f0924b03dfd5ff6044eadd01da2c6918e35986a9bc8d9c3790",
+  "sha256_copy": "a2fa1408415cd2f0924b03dfd5ff6044eadd01da2c6918e35986a9bc8d9c3790",
+  "sanitized": false,
+  "bytes": 1248,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/render-optimization/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/render-optimization/SKILL.md",
+  "sha256_original": "3f4caf4b93a6d731b25036b1cd000a186023e7dd2cae0fa00dac2f9cbd6cac36",
+  "sha256_copy": "3f4caf4b93a6d731b25036b1cd000a186023e7dd2cae0fa00dac2f9cbd6cac36",
+  "sanitized": false,
+  "bytes": 1378,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/research-and-script/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/research-and-script/SKILL.md",
+  "sha256_original": "cb1c4a0e2c6d7ccdc10e3b52403aadb51b7bf24cba4ba1662cb800518a5e35bd",
+  "sha256_copy": "cb1c4a0e2c6d7ccdc10e3b52403aadb51b7bf24cba4ba1662cb800518a5e35bd",
+  "sanitized": false,
+  "bytes": 1749,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/studio-production/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/studio-production/SKILL.md",
+  "sha256_original": "5b97d564cbad5140536ffbda93c5d3c2cf8464103829679d0d558de98222297f",
+  "sha256_copy": "5b97d564cbad5140536ffbda93c5d3c2cf8464103829679d0d558de98222297f",
+  "sanitized": false,
+  "bytes": 3077,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/skills/targeted-repair/SKILL.md",
+  "source": "~/Documents/2d-animation/.claude/skills/targeted-repair/SKILL.md",
+  "sha256_original": "6c6cb4349c42d2e95398f51a2fcaedb071b77ceb5c3fa1c4f1f7d51d8cab6bc0",
+  "sha256_copy": "6c6cb4349c42d2e95398f51a2fcaedb071b77ceb5c3fa1c4f1f7d51d8cab6bc0",
+  "sanitized": false,
+  "bytes": 998,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/agents/qc-reviewer.md",
+  "source": "~/Documents/2d-animation/.claude/agents/qc-reviewer.md",
+  "sha256_original": "bf22fdb089f8644329c9564b829e9c94723727f52b431926b4463a58bd024284",
+  "sha256_copy": "bf22fdb089f8644329c9564b829e9c94723727f52b431926b4463a58bd024284",
+  "sanitized": false,
+  "bytes": 836,
+  "note": ""
+ },
+ {
+  "dest": "03_SKILLS/agents/researcher.md",
+  "source": "~/Documents/2d-animation/.claude/agents/researcher.md",
+  "sha256_original": "c8a6c1d361b2c9f97b396ffc33772d743b9b26fb9f5ae9a00e402295973bef3e",
+  "sha256_copy": "c8a6c1d361b2c9f97b396ffc33772d743b9b26fb9f5ae9a00e402295973bef3e",
+  "sanitized": false,
+  "bytes": 599,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/ART_DIRECTION.md",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/ART_DIRECTION.md",
+  "sha256_original": "41adcbbdcabf46b8ecadde0a7450ab9cb8b4d4519ac00d33ef6091daf1a2caf6",
+  "sha256_copy": "41adcbbdcabf46b8ecadde0a7450ab9cb8b4d4519ac00d33ef6091daf1a2caf6",
+  "sanitized": false,
+  "bytes": 2271,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/cameras/coverage.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/cameras/coverage.yaml",
+  "sha256_original": "7e8386e1bd1db4a3098e839e7fdc0de72fc1e0a09d1b8ecbc470e25863a3f6cd",
+  "sha256_copy": "7e8386e1bd1db4a3098e839e7fdc0de72fc1e0a09d1b8ecbc470e25863a3f6cd",
+  "sanitized": false,
+  "bytes": 875,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/capabilities.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/capabilities.yaml",
+  "sha256_original": "5f3d715e903a7bf066dd48c6cc633ba7cf0e4e6319dda4039fab8b4313d181d8",
+  "sha256_copy": "5f3d715e903a7bf066dd48c6cc633ba7cf0e4e6319dda4039fab8b4313d181d8",
+  "sanitized": false,
+  "bytes": 12321,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/characters/presets.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/characters/presets.yaml",
+  "sha256_original": "f83a60383cf22ce2667b135714ef192ebdb9a720d11c8ddcfd6649223e67c960",
+  "sha256_copy": "f83a60383cf22ce2667b135714ef192ebdb9a720d11c8ddcfd6649223e67c960",
+  "sanitized": false,
+  "bytes": 2814,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/lighting/presets.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/lighting/presets.yaml",
+  "sha256_original": "1001f82e440897489f75e770e73d383dc3d6a053c448e15e750eed9992fda305",
+  "sha256_copy": "1001f82e440897489f75e770e73d383dc3d6a053c448e15e750eed9992fda305",
+  "sanitized": false,
+  "bytes": 1149,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/qc/profile.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/qc/profile.yaml",
+  "sha256_original": "8f92c8f7abb45aa22fd2c4f4f7851e6b894a37c66b6820c55919d647add8e6f5",
+  "sha256_copy": "8f92c8f7abb45aa22fd2c4f4f7851e6b894a37c66b6820c55919d647add8e6f5",
+  "sanitized": false,
+  "bytes": 912,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/hybrid_cartoon/style.yaml",
+  "source": "~/Documents/2d-animation/styles/hybrid_cartoon/style.yaml",
+  "sha256_original": "0081eb655a8fba75cb8f0347a024cf9af633f38bf00de9f4cf39c7ee617e4d3c",
+  "sha256_copy": "0081eb655a8fba75cb8f0347a024cf9af633f38bf00de9f4cf39c7ee617e4d3c",
+  "sanitized": false,
+  "bytes": 1708,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/stickman/README.md",
+  "source": "~/Documents/2d-animation/styles/stickman/README.md",
+  "sha256_original": "fc68b6eb66a57d8e7cca42cac75df7e52ecff63d6e721a7f06725d87211189ee",
+  "sha256_copy": "fc68b6eb66a57d8e7cca42cac75df7e52ecff63d6e721a7f06725d87211189ee",
+  "sanitized": false,
+  "bytes": 1740,
+  "note": ""
+ },
+ {
+  "dest": "05_STYLES/style_packs/stickman/style.yaml",
+  "source": "~/Documents/2d-animation/styles/stickman/style.yaml",
+  "sha256_original": "af31e957bae4698e102fefd6ad9041a966f2b12e668196677168e19dd47b4db0",
+  "sha256_copy": "af31e957bae4698e102fefd6ad9041a966f2b12e668196677168e19dd47b4db0",
+  "sanitized": false,
+  "bytes": 1447,
+  "note": ""
+ },
+ {
+  "dest": "06_ASSETS/assets.yaml",
+  "source": "~/Documents/2d-animation/assets/catalog/assets.yaml",
+  "sha256_original": "0ae2526605217232cacef4180b71a1d1256a34b046f86041f768acce084919ae",
+  "sha256_copy": "0ae2526605217232cacef4180b71a1d1256a34b046f86041f768acce084919ae",
+  "sanitized": false,
+  "bytes": 1482,
+  "note": ""
+ },
+ {
+  "dest": "06_ASSETS/external/LISENSI_ASET.md",
+  "source": "~/Documents/2d-animation/assets/external/LISENSI_ASET.md",
+  "sha256_original": "8c7786d96d3480f5f2a73d89b48e54f0d32e5aabba114e9fa8a52e3494864a5f",
+  "sha256_copy": "8c7786d96d3480f5f2a73d89b48e54f0d32e5aabba114e9fa8a52e3494864a5f",
+  "sanitized": false,
+  "bytes": 2623,
+  "note": ""
+ },
+ {
+  "dest": "06_ASSETS/external/aset.json",
+  "source": "~/Documents/2d-animation/assets/external/aset.json",
+  "sha256_original": "57c42af21291f3fd43060fdfeaca3b68e7ceea60a5c5c0f354ec85e695e2a443",
+  "sha256_copy": "57c42af21291f3fd43060fdfeaca3b68e7ceea60a5c5c0f354ec85e695e2a443",
+  "sanitized": false,
+  "bytes": 4798,
+  "note": ""
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "generated_for_review": true,
+ "method": "engine/chars.draw_human (PIL, CPU), same as character.preview",
+ "seconds": 270.6,
+ "chars_version": 21,
+ "sheets": [
+  {
+   "file": "05_STYLES/character_sheets/presets_1.jpg",
+   "bytes": 527238,
+   "sha256": "20fee1d82497add07a2c8b574680a8fda4bbefdaff6fb511e5af13be7d360301",
+   "rows": [
+    "urban_creative",
+    "young_professional",
+    "office_blazer",
+    "business_casual",
+    "student",
+    "healthcare_worker"
+   ]
+  },
+  {
+   "file": "05_STYLES/character_sheets/presets_2.jpg",
+   "bytes": 516903,
+   "sha256": "c69ac7bf472e28504bb8825546e9d63b71c894f43f29213de7d577b52309f49d",
+   "rows": [
+    "barista",
+    "hijab_casual",
+    "grandparent",
+    "bearded_dad",
+    "child",
+    "teen_ponytail"
+   ]
+  },
+  {
+   "file": "05_STYLES/character_sheets/production_cast.jpg",
+   "bytes": 340769,
+   "sha256": "906de20bdededbeea7e5907976d3097a67b489d5f06f5f1013a7636437d767aa",
+   "rows": [
+    "sam (pilot)",
+    "priya (pilot)",
+    "maya (brief)",
+    "leo (brief)"
+   ]
+  }
+ ]
+}

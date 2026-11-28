@@ -1,0 +1,128 @@
+test_bad_schema (tests.test_studio.Compile.test_bad_schema) ... ok
+test_compile (tests.test_studio.Compile.test_compile) ... ok
+test_build_id_ignores_git_commit (tests.test_studio.Determinism.test_build_id_ignores_git_commit) ... ok
+test_kit_seed_is_stable (tests.test_studio.Determinism.test_kit_seed_is_stable) ... ok
+test_recompile_keeps_story_bytes (tests.test_studio.Determinism.test_recompile_keeps_story_bytes)
+Recompiling an unchanged production must not touch story.yaml (its hash is part of the build id). ... ok
+test_argument_validation (tests.test_studio.Registry.test_argument_validation) ... ok
+test_metadata_complete (tests.test_studio.Registry.test_metadata_complete) ... ok
+test_placeholders_never_pass (tests.test_studio.Registry.test_placeholders_never_pass) ... ok
+test_skills_reference_real_tools (tests.test_studio.Registry.test_skills_reference_real_tools) ... ok
+test_empty_result_is_not_pass (tests.test_studio.Results.test_empty_result_is_not_pass) ... ok
+test_json_contract (tests.test_studio.Results.test_json_contract) ... ok
+test_worst (tests.test_studio.Results.test_worst) ... ok
+test_capability_actions_map_to_engine (tests.test_studio.Styles.test_capability_actions_map_to_engine) ... ok
+test_capability_locations_exist_in_engine (tests.test_studio.Styles.test_capability_locations_exist_in_engine) ... ok
+test_capability_props_exist_in_engine (tests.test_studio.Styles.test_capability_props_exist_in_engine) ... ok
+test_presets_compile (tests.test_studio.Styles.test_presets_compile) ... ok
+test_seat_and_table_props (tests.test_studio.Styles.test_seat_and_table_props) ... ok
+test_stickman_reserved (tests.test_studio.Styles.test_stickman_reserved) ... ok
+test_factual_needs_sources (tests.test_studio.Validate.test_factual_needs_sources) ... ok
+test_unsupported_action_blocks_with_fallback (tests.test_studio.Validate.test_unsupported_action_blocks_with_fallback) ... ok
+test_valid_production (tests.test_studio.Validate.test_valid_production) ... ok
+test_adjacent_lines_both_speakers (tests.test_dialogue.TestAdjacentDialogue.test_adjacent_lines_both_speakers) ... ok
+test_invalid_range_rejected (tests.test_dialogue.TestAdjacentDialogue.test_invalid_range_rejected) ... ok
+test_numeric_start_on_exact_boundary (tests.test_dialogue.TestAdjacentDialogue.test_numeric_start_on_exact_boundary) ... ok
+test_word_cue_start (tests.test_dialogue.TestAdjacentDialogue.test_word_cue_start) ... ok
+test_all_benchmark_dialogue (tests.test_dialogue.TestBenchmark.test_all_benchmark_dialogue) ... ok
+test_float_artifact_reproduced (tests.test_dialogue.TestTimeBase.test_float_artifact_reproduced)
+dokumentasi bug: perbandingan float lama memasukkan awal n4 ke interval n3 ... ok
+test_frame_rounding_rule (tests.test_dialogue.TestTimeBase.test_frame_rounding_rule) ... ok
+test_line_at_half_open (tests.test_dialogue.TestTimeBase.test_line_at_half_open) ... ok
+test_line_end_after_start (tests.test_dialogue.TestTimeBase.test_line_end_after_start) ... ok
+test_line_of_from_cue_id (tests.test_dialogue.TestTimeBase.test_line_of_from_cue_id) ... ok
+test_normalized_boundaries_are_contiguous (tests.test_dialogue.TestTimeBase.test_normalized_boundaries_are_contiguous) ... ok
+test_hand_angle_pinch_points_fingers_along_axis (tests.test_phase4.TestGrip.test_hand_angle_pinch_points_fingers_along_axis) ... ok
+test_hand_angle_power_is_axis_independent_of_sign (tests.test_phase4.TestGrip.test_hand_angle_power_is_axis_independent_of_sign) ... ok
+test_profiles_exist_for_spec_props (tests.test_phase4.TestGrip.test_profiles_exist_for_spec_props) ... ok
+test_unknown_prop_has_default (tests.test_phase4.TestGrip.test_unknown_prop_has_default) ... ok
+test_blinks_in_every_open_eyed_emotion (tests.test_phase4.TestPerformance.test_blinks_in_every_open_eyed_emotion) ... ok
+test_listener_reacts_and_speaker_gestures_with_free_hand_only (tests.test_phase4.TestPerformance.test_listener_reacts_and_speaker_gestures_with_free_hand_only) ... ok
+test_nod_curve (tests.test_phase4.TestPerformance.test_nod_curve) ... ok
+test_seeded (tests.test_phase4.TestPerformance.test_seeded) ... ok
+test_cycle_at_normalized (tests.test_phase4.TestSchedule.test_cycle_at_normalized) ... ok
+test_eat_cycles_cover_span_exactly (tests.test_phase4.TestSchedule.test_eat_cycles_cover_span_exactly) ... ok
+test_eat_cycles_seeded (tests.test_phase4.TestSchedule.test_eat_cycles_seeded) ... ok
+test_fit_phase (tests.test_phase4.TestSchedule.test_fit_phase) ... ok
+test_place_window_never_straddles_cut (tests.test_phase4.TestSchedule.test_place_window_never_straddles_cut) ... ok
+test_find (tests.test_phase4.TestSeats.test_find) ... ok
+test_kursi_anchor_height_and_facing (tests.test_phase4.TestSeats.test_kursi_anchor_height_and_facing) ... ok
+test_multi_slot (tests.test_phase4.TestSeats.test_multi_slot) ... ok
+test_all_eye_states_distinct (tests.test_phase41.TestEyeStatesAndProfile41.test_all_eye_states_distinct) ... ok
+test_focus_down_is_open_not_sleepy (tests.test_phase41.TestEyeStatesAndProfile41.test_focus_down_is_open_not_sleepy) ... ok
+test_rig_declares_new_states_and_profile (tests.test_phase41.TestEyeStatesAndProfile41.test_rig_declares_new_states_and_profile) ... ok
+test_sad_expression_uses_sad_eyes (tests.test_phase41.TestEyeStatesAndProfile41.test_sad_expression_uses_sad_eyes) ... ok
+test_dof_declared_for_grips_with_free_parameter (tests.test_phase41.TestGripProfiles41.test_dof_declared_for_grips_with_free_parameter) ... ok
+test_physical_size_constant_for_plates_and_cups (tests.test_phase41.TestGripProfiles41.test_physical_size_constant_for_plates_and_cups) ... ok
+test_signed_power_grip_tip_on_thumb_side (tests.test_phase41.TestGripProfiles41.test_signed_power_grip_tip_on_thumb_side) ... ok
+test_tolerances_per_grip_type (tests.test_phase41.TestGripProfiles41.test_tolerances_per_grip_type) ... ok
+test_handover_0148m_fails (tests.test_phase41.TestKnownFailuresAreDetected.test_handover_0148m_fails) ... ok
+test_handover_reachable_continuous_passes (tests.test_phase41.TestKnownFailuresAreDetected.test_handover_reachable_continuous_passes) ... ok
+test_orientation_single_spike_warns_not_passes (tests.test_phase41.TestKnownFailuresAreDetected.test_orientation_single_spike_warns_not_passes) ... ok
+test_orientation_within_tolerance_passes (tests.test_phase41.TestKnownFailuresAreDetected.test_orientation_within_tolerance_passes) ... ok
+test_pick_jump_fails (tests.test_phase41.TestKnownFailuresAreDetected.test_pick_jump_fails) ... ok
+test_plate_scale_074_fails (tests.test_phase41.TestKnownFailuresAreDetected.test_plate_scale_074_fails) ... ok
+test_plate_scale_one_passes (tests.test_phase41.TestKnownFailuresAreDetected.test_plate_scale_one_passes) ... ok
+test_utensil_orientation_40deg_fails (tests.test_phase41.TestKnownFailuresAreDetected.test_utensil_orientation_40deg_fails) ... ok
+test_wrist_bend_at_limit_fails (tests.test_phase41.TestKnownFailuresAreDetected.test_wrist_bend_at_limit_fails) ... ok
+test_not_applicable_vs_not_tested (tests.test_phase41.TestStatusSeparation.test_not_applicable_vs_not_tested) ... ok
+test_only_visible_frames_count (tests.test_phase41.TestStatusSeparation.test_only_visible_frames_count) ... ok
+test_summary_counts_all_statuses (tests.test_phase41.TestStatusSeparation.test_summary_counts_all_statuses) ... ok
+test_composition_out_of_band (tests.test_phase42.TestCameraRules.test_composition_out_of_band) ... ok
+test_face_occluded_by_other_head_fails (tests.test_phase42.TestCameraRules.test_face_occluded_by_other_head_fails) ... ok
+test_face_turned_away_fails_profile_passes (tests.test_phase42.TestCameraRules.test_face_turned_away_fails_profile_passes) ... ok
+test_handover_in_single_closeup_warns (tests.test_phase42.TestCameraRules.test_handover_in_single_closeup_warns) ... ok
+test_contact_only_judged_in_contact_phase (tests.test_phase42.TestContactAndPresentation.test_contact_only_judged_in_contact_phase) ... ok
+test_contact_wrist (tests.test_phase42.TestContactAndPresentation.test_contact_wrist) ... ok
+test_elbow_branch (tests.test_phase42.TestContactAndPresentation.test_elbow_branch) ... ok
+test_handover_collision (tests.test_phase42.TestContactAndPresentation.test_handover_collision) ... ok
+test_plate_in_table_fails (tests.test_phase42.TestContactAndPresentation.test_plate_in_table_fails) ... ok
+test_spoon_at_chin_fails (tests.test_phase42.TestContactAndPresentation.test_spoon_at_chin_fails)
+f240 Phase 4.1: pusat cekung ~70 px di bawah mulut (lebar cekung 35 px) ... ok
+test_spoon_in_mouth_passes (tests.test_phase42.TestContactAndPresentation.test_spoon_in_mouth_passes) ... ok
+test_unbounded_plate_shift_fails (tests.test_phase42.TestContactAndPresentation.test_unbounded_plate_shift_fails) ... ok
+test_contact_at_mouth_and_mouth_open (tests.test_phase42.TestEatPrimitive.test_contact_at_mouth_and_mouth_open) ... ok
+test_contact_frames (tests.test_phase42.TestEatPrimitive.test_contact_frames) ... ok
+test_drink_lip_contact_phase (tests.test_phase42.TestEatPrimitive.test_drink_lip_contact_phase) ... ok
+test_phases_cover_cycle (tests.test_phase42.TestEatPrimitive.test_phases_cover_cycle) ... ok
+test_spoon_levelled_before_it_rises (tests.test_phase42.TestEatPrimitive.test_spoon_levelled_before_it_rises)
+akar masalah f240: tangan mendahului cekung ke wajah. Orientasi 'di mulut' harus tercapai lebih dulu. ... ok
+test_eating_shot_without_bite_warns (tests.test_phase42.TestEatShotRule.test_eating_shot_without_bite_warns) ... ok
+test_contact_anchored_into_eater_shot (tests.test_phase42.TestEatVisibility.test_contact_anchored_into_eater_shot) ... ok
+test_no_change_when_already_visible (tests.test_phase42.TestEatVisibility.test_no_change_when_already_visible) ... ok
+test_signature_accepts_avoid (tests.test_phase42.TestHousePlantsAvoid.test_signature_accepts_avoid) ... ~/Documents/2d-animation/tests/test_phase42.py:184: ResourceWarning: unclosed file <_io.TextIOWrapper name='engine/sets/kit.py' mode='r' encoding='UTF-8'>
+  src = open("engine/sets/kit.py").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+~/Documents/2d-animation/tests/test_phase42.py:186: ResourceWarning: unclosed file <_io.TextIOWrapper name='engine/sets/gang_kampung.py' mode='r' encoding='UTF-8'>
+  self.assertIn("avoid=avoid", open("engine/sets/gang_kampung.py").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_clean_chunk_passes (tests.test_phase42.TestProvenanceHardening.test_clean_chunk_passes) ... ok
+test_config_hash_change_fails (tests.test_phase42.TestProvenanceHardening.test_config_hash_change_fails) ... ok
+test_missing_scene_identity_is_fail_not_pass (tests.test_phase42.TestProvenanceHardening.test_missing_scene_identity_is_fail_not_pass) ... ok
+test_bench_exposes_box_and_support_exceeds_radius (tests.test_phase42.TestSeatFootprint.test_bench_exposes_box_and_support_exceeds_radius) ... ok
+test_end_slot_footprint_includes_offset (tests.test_phase42.TestSeatFootprint.test_end_slot_footprint_includes_offset) ... ok
+test_round_stool_unchanged (tests.test_phase42.TestSeatFootprint.test_round_stool_unchanged) ... ok
+test_grip_inversion_rule (tests.test_phase42.TestSignedGrip.test_grip_inversion_rule) ... ok
+test_phase41_flip_without_mirror_is_inversion (tests.test_phase42.TestSignedGrip.test_phase41_flip_without_mirror_is_inversion)
+Phase 4.1: theta = th + 180 TANPA cermin -> ibu jari menjauhi ujung alat (inversi tidak sah) ... ok
+test_thumb_side_matches_tip_for_both_variants (tests.test_phase42.TestSignedGrip.test_thumb_side_matches_tip_for_both_variants)
+untuk setiap arah alat & sisi tubuh: varian pronasi (theta = hand_angle) dan supinasi (theta + 180, ... ok
+test_utensil_profile_declares_forearm_rotation (tests.test_phase42.TestSignedGrip.test_utensil_profile_declares_forearm_rotation) ... ok
+test_alternating_luma_warns (tests.test_phase42.TestTemporalFlicker.test_alternating_luma_warns) ... ok
+test_cut_ignored (tests.test_phase42.TestTemporalFlicker.test_cut_ignored) ... ok
+test_smooth_ramp_passes (tests.test_phase42.TestTemporalFlicker.test_smooth_ramp_passes) ... ok
+test_blush_never_outside_skin (tests.test_phase42_b.TestSkinMask.test_blush_never_outside_skin) ... ok
+test_unmasked_hijab_overflows (tests.test_phase42_b.TestSkinMask.test_unmasked_hijab_overflows)
+reproduksi Phase 4.1: tanpa mask, blush tokoh berhijab keluar dari kulit pada sedikitnya satu tampak ... ok
+test_aligned_voice_passes (tests.test_qa_render.TestDialogueSync.test_aligned_voice_passes) ... ok
+test_animation_word_event_offset_fails (tests.test_qa_render.TestDialogueSync.test_animation_word_event_offset_fails) ... ok
+test_shifted_voice_fails (tests.test_qa_render.TestDialogueSync.test_shifted_voice_fails) ... ok
+test_flicker_detected (tests.test_qa_render.TestFlickerAndFrames.test_flicker_detected) ... ok
+test_missing_frame_fails (tests.test_qa_render.TestFlickerAndFrames.test_missing_frame_fails) ... ok
+test_steady_passes (tests.test_qa_render.TestFlickerAndFrames.test_steady_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 110 tests in 22.519s
+
+OK

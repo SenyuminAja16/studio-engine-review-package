@@ -1,0 +1,929 @@
+{
+ "video_sha256": "ed0ef1688d4884c9660b30c6f75cb424171af4c27e348df62b96de688dd8cec7",
+ "build_id": "P4-ac73423d85",
+ "files": [
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_01_f0001-f0076.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 1-76",
+   "jpeg_quality": 85,
+   "bytes": 395666,
+   "sha256": "740c39286db9b909e36fccd80e8d50a2d824c256dd3acb060a100a37a796f5b3",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_02_f0081-f0156.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 81-156",
+   "jpeg_quality": 85,
+   "bytes": 442493,
+   "sha256": "db1fb844d9c795d69ca385d162500d9742893334be1e476b90f83fd3fd1a44d3",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_03_f0161-f0236.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 161-236",
+   "jpeg_quality": 85,
+   "bytes": 419675,
+   "sha256": "895efbfc1a79e9f2811de552bf93898cd57e9a163f052222ba887be7906c3f7c",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_04_f0241-f0316.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 241-316",
+   "jpeg_quality": 85,
+   "bytes": 429272,
+   "sha256": "c2cb920ca75ced934b8fe95559532353ceec13fd95750d1c0edf6bf7e854d8bf",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_05_f0321-f0396.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 321-396",
+   "jpeg_quality": 85,
+   "bytes": 414855,
+   "sha256": "2554ba4155ddc8f32c7eeb92528021a6dfcb6085d301d9a171658f149a6bc7d2",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_06_f0401-f0476.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 401-476",
+   "jpeg_quality": 85,
+   "bytes": 327517,
+   "sha256": "c11eba706a3b3a4b77d18c8045d685ca154b70b678bf2b82a178da5209f87adf",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_07_f0481-f0556.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 481-556",
+   "jpeg_quality": 85,
+   "bytes": 359707,
+   "sha256": "0cecf45479f8ee4c1cfcc17f7027bef789b70bf76461772c6413e9d42682aa6d",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_08_f0561-f0636.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 561-636",
+   "jpeg_quality": 85,
+   "bytes": 389476,
+   "sha256": "f964716cbe37a7289630437b4c6be9ddbbe585bcd9543ddec69a042724bbef9f",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/sequential_contact_sheets/seq_09_f0641-f0641.jpg",
+   "kind": "sequential_contact_sheet",
+   "source": "final MP4 sha256 ed0ef1688d4884c9",
+   "note": "every 5th frame; labels: frame, timecode, shot, build; frames 641-641",
+   "jpeg_quality": 85,
+   "bytes": 19861,
+   "sha256": "d42c6ffb203df09ef09e838ee4909d08efc549663449ec279e4f54d5613f26b5",
+   "size": [
+    2160,
+    1048
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_001_first_f0001.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 1 (establishing)",
+   "jpeg_quality": 85,
+   "bytes": 18056,
+   "sha256": "7cf28562ea0e699a0e569986185d263649200c3a907e13a444ea3981a8e18a6d",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_001_mid_f0076.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 1 (establishing)",
+   "jpeg_quality": 85,
+   "bytes": 356649,
+   "sha256": "a924834fce10ca5615a1ef5edf0581bb8537c3e633ec97d2d632306f6c3a68a2",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_001_last_f0151.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 1 (establishing)",
+   "jpeg_quality": 85,
+   "bytes": 366412,
+   "sha256": "8afa4b4975427c289cdd6319781766eb1ada8950da729c4d6672ad88fefcdb87",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_002_first_f0152.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 2 (medium)",
+   "jpeg_quality": 85,
+   "bytes": 310182,
+   "sha256": "e510fee265c68d3e070639b0bd48748d8bce782a9343a261df506205698ebdfe",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_002_mid_f0188.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 2 (medium)",
+   "jpeg_quality": 85,
+   "bytes": 305078,
+   "sha256": "e7966c92878e94a4df6dc10d63ff1fbd23e1681e01e887627cf391c88e78834e",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_002_last_f0224.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 2 (medium)",
+   "jpeg_quality": 85,
+   "bytes": 290705,
+   "sha256": "38dc137094011675ce717b57586125e408bf87d9b24e611e4070f9660ff0fd73",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_003_first_f0225.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 3 (full)",
+   "jpeg_quality": 85,
+   "bytes": 280773,
+   "sha256": "4ea0fd9f09d1603071646ec56c686f9a211e20310468b2efe72d9f97d93f93d6",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_003_mid_f0277.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 3 (full)",
+   "jpeg_quality": 85,
+   "bytes": 292080,
+   "sha256": "9ffad22b1c47c7e814cd9f164a4b7cabbdc08a5206fb000c4f1874bb89d58426",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_003_last_f0329.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 3 (full)",
+   "jpeg_quality": 85,
+   "bytes": 279253,
+   "sha256": "71ba8cc80317eec848f02565413162daf9b126a95b6b5db16893183c930bb1a2",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_004_first_f0330.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 4 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 290839,
+   "sha256": "41d9935b24dcfec9fa1693b178533bfd19f38d141171b53ce12ddb3c2866b9f5",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_004_mid_f0377.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 4 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 281974,
+   "sha256": "626fa7a100c8d5671894c47e6c6a84c910cb8f8b796a3783098040a29d70327f",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_004_last_f0425.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 4 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 274528,
+   "sha256": "5a9116dcc9d4c9052e5f38b03c24d9a702800a82c67b1d09870d7982c0d07937",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_005_first_f0426.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 5 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 213037,
+   "sha256": "936a1e81825d8e1feb9ca0db7979f27cfedd2a7125fe9d82ef52db9ca2137f5f",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_005_mid_f0467.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 5 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 207261,
+   "sha256": "daddbe7563e31290735dbabb30913980cc5b9bc9b88db43199d91431bdd8afdc",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_005_last_f0508.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 5 (ots)",
+   "jpeg_quality": 85,
+   "bytes": 222412,
+   "sha256": "4d01ace7f313f80c58cce03a3fd286bda7a643c35776aa5648160b8f4e78ef8b",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_006_first_f0509.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 6 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 282600,
+   "sha256": "79bb1dbc6ad659c7c7f265440fd99a97647185843baf69a6391c9442d1fb1140",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_006_mid_f0533.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 6 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 272774,
+   "sha256": "8a97234bee5c8770255c718abc106860bd697fe61ffbd3c2b49b6065f22128cf",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_006_last_f0557.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 6 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 254903,
+   "sha256": "9419e15135051aefaed7c54ea2828527a8ca556b4aa5bbcfa8898f139f6e7a93",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_007_first_f0558.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 7 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 273687,
+   "sha256": "985c716ee55e65867e4c41a6ddfb8434c16aed74fc8f15c45330c51a49f775ba",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_007_mid_f0582.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 7 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 273821,
+   "sha256": "3c3a44a8b5337e6e39a3f40183ad27e06c10cf9db5264dc3b89945ead59d559c",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_007_last_f0606.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 7 (mcu)",
+   "jpeg_quality": 85,
+   "bytes": 265911,
+   "sha256": "917f2dd9bcbfb5f20d53ddccf8740dddd8760cd1844d7682511b80a4cc5c7099",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_008_first_f0607.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "first frame of shot 8 (ending)",
+   "jpeg_quality": 85,
+   "bytes": 347656,
+   "sha256": "a3e7f33c075929a5a1f66791e5ec8f3eea3b459726eebf89807d14944817185b",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_008_mid_f0624.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "mid frame of shot 8 (ending)",
+   "jpeg_quality": 85,
+   "bytes": 247461,
+   "sha256": "c327d1fb3624440715625537532659472cb24559e71221f2a3ff8e92f209bb82",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/per_shot_frames/shot_008_last_f0642.jpg",
+   "kind": "per_shot_frame",
+   "source": "final MP4 (graded + subtitles)",
+   "note": "last frame of shot 8 (ending)",
+   "jpeg_quality": 85,
+   "bytes": 18138,
+   "sha256": "b2a7aa91c1edf2570c393908d54716e718c558369d6faf220c4745d9c79db7a5",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_001_f0076.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0076.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 165807,
+   "sha256": "c1d6de1bcc0c46f6b85cd633e366b83f6e6f0553adb18ccf339e673426e33268",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_002_f0188.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0188.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 141957,
+   "sha256": "360643c240a717b9b0e1d020a3e0dbb711d0217c1f64c6264d9ee6b427312b53",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_003_f0277.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0277.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 142472,
+   "sha256": "e1aad7ac645f5a6b032179b0df203ed0b3e17af739fc173d36a4259fa65f643e",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_004_f0377.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0377.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 133323,
+   "sha256": "6c8c6b527b3a75531108b5a3811a122baa73f2caa793c1ed80ffee5eae77ffe5",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_005_f0467.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0467.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 82450,
+   "sha256": "1adff5fa24743e69a85d4cc745b6d0683788f70d4a71045e2f741f026bbb5d36",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_006_f0533.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0533.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 130762,
+   "sha256": "e08e1365bdb50f549390d462178e3fc73d719e25cdd1e17db0839154ecb1fb28",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_007_f0582.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0582.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 131422,
+   "sha256": "3c1e7d61a21295d7ce6180c1c1180500ea097b214ac4123245fee9dd90160344",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/raw_vs_graded/shot_008_f0624.jpg",
+   "kind": "raw_vs_graded",
+   "source": "build/frames_penuh/f_0624.png + final MP4",
+   "note": "grade per shot: build/grade_auto.json",
+   "jpeg_quality": 85,
+   "bytes": 149560,
+   "sha256": "1300758cc3d7b087dc257b17bfcba8ed327a1a76be0425e66aea5d5c638696ab",
+   "size": [
+    1090,
+    1000
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/interactions/pick_cup_f156-f180.jpg",
+   "kind": "interaction_sequence",
+   "source": "final MP4",
+   "note": "phases from build/interaksi.json 'fase'; handover f390 is recorded there as 'tidak_terjangkau' (unreachable, residual 13.1 px)",
+   "jpeg_quality": 85,
+   "bytes": 272265,
+   "sha256": "63c94ad0a0861e740ab748b91a58b8b242afd05c75af2139ccbddc5f9e3d2bc2",
+   "size": [
+    2160,
+    794
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/interactions/handover_f376-f396.jpg",
+   "kind": "interaction_sequence",
+   "source": "final MP4",
+   "note": "phases from build/interaksi.json 'fase'; handover f390 is recorded there as 'tidak_terjangkau' (unreachable, residual 13.1 px)",
+   "jpeg_quality": 85,
+   "bytes": 261504,
+   "sha256": "1ed8b058836fbf9b1457f21b91b48b7185dbac2261b453c082bafc15cb1b1d11",
+   "size": [
+    2160,
+    794
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/interactions/drink_f485-f523.jpg",
+   "kind": "interaction_sequence",
+   "source": "final MP4",
+   "note": "phases from build/interaksi.json 'fase'; handover f390 is recorded there as 'tidak_terjangkau' (unreachable, residual 13.1 px)",
+   "jpeg_quality": 85,
+   "bytes": 205289,
+   "sha256": "c65e567d90016d5309268ccdd52e051ae37b61e79d0dfa0244fd1b4977b797a3",
+   "size": [
+    2160,
+    794
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/interactions/accepted_collision_f168-f172.jpg",
+   "kind": "interaction_sequence",
+   "source": "final MP4",
+   "note": "phases from build/interaksi.json 'fase'; handover f390 is recorded there as 'tidak_terjangkau' (unreachable, residual 13.1 px)",
+   "jpeg_quality": 85,
+   "bytes": 271975,
+   "sha256": "3d98e284c962bc793d26eb99899650aba9ea858c3fb2549f5d56de460f900755",
+   "size": [
+    2160,
+    794
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/interactions/handover_closeup_f390_f396_f402.jpg",
+   "kind": "interaction_closeup",
+   "source": "final MP4, crop x440-980 y900-1400",
+   "note": "f390 cup still in Sam's other hand at hip while the reaching hand is empty; f396 cup floats unheld near the floor; f402 hidden behind Priya. interaksi.json: handover f390 'tidak_terjangkau'. Final qc.grip did not flag it (QC false negative).",
+   "jpeg_quality": 85,
+   "bytes": 146560,
+   "sha256": "6d05e63c8032545328f3b7e49f65b4edf134bdf8cc6bd5ca5be897221ba29d25",
+   "size": [
+    1650,
+    526
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/contact_sheets_current/pilot_contact_sheet_P4-48fc762d87.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+   "note": "contact sheet of last preview build (P4-48fc762d87; same scene content as final)",
+   "jpeg_quality": 85,
+   "bytes": 190451,
+   "sha256": "266668ce7a2ca66603e80af111a100e8e4254a11ae2b2f807e5c04a6c7fb963a",
+   "size": [
+    2160,
+    480
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/contact_sheets_current/brief_contact_sheet_P4-b398d0ee63.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/output/brief_the_umbrella_cek.png",
+   "note": "second brief, preview only",
+   "jpeg_quality": 85,
+   "bytes": 142579,
+   "sha256": "fc86582a8595679836402a5010c9d21c733cf2b8c723f6ce04ad452a889b1c55",
+   "size": [
+    1620,
+    480
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/camera_comparison/brief_shot002_candidates.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/output/camera_compare_shot002.png",
+   "note": "camera.compare: 3 candidates, [2] applied",
+   "jpeg_quality": 85,
+   "bytes": 128504,
+   "sha256": "9bb1695dc45ba00df6b3118b00ad433d1d0d49ac08cd1fa14cd7ed24d5a23668",
+   "size": [
+    1296,
+    838
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/accepted_collision_still_f0170_raw.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/still_raw/f_0170.png",
+   "note": "QC still rendered during repair (cup/island overlap hidden)",
+   "jpeg_quality": 85,
+   "bytes": 176333,
+   "sha256": "df260b694a748a0c5b6c76c371e75413d3b610cd51d1a60fa407886d1d1ed90c",
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_01.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_01.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 90964,
+   "sha256": "64d87769a79792edcb351a1321b9a56aadf089b0b7dd1c8790063382c740b0f8",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_02.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_02.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 81498,
+   "sha256": "8a505f51e5362019cea1972d38040bc0c76d83c2775e9a95a4820d75dd441b6a",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_03.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_03.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 76058,
+   "sha256": "d970c3fb94fc6019171d07ae26bbfc2b201ebffc432453c119cf29c7020bcff6",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_04.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_04.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 72989,
+   "sha256": "d9db669c4c2ac399d635072d2ff9cea7e4eca3523328eb851b05eefbed687239",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_05.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_05.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 36879,
+   "sha256": "4c41980e7e083a30d9437bd5c54410d63bab6f40e3f6658536981287fa16e15f",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_06.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_06.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 63789,
+   "sha256": "78e0cfd93c30828ab65da2741d2885e9bd2f6b88ea0b248cb540c97702e43069",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_07.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_07.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 63686,
+   "sha256": "e91d50fb5685a38e569b5e152532cb829e5ef90196719d78c98479d57a2e53db",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/pilot_modern_apartment_graded_08.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/pilot_spare_cup/build/cek/graded_08.png",
+   "note": "pilot preview still (graded), build P4-48fc762d87",
+   "jpeg_quality": 85,
+   "bytes": 95449,
+   "sha256": "8fda34222773479b3aa0cad0a4f69a535da7dd48cd5afb04debf3cee98629eeb",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_01.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_01.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 66395,
+   "sha256": "68a626dcc0b969377ab8b97641ee676df77d24d529927fe2ad0b45228554074e",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_02.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_02.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 74915,
+   "sha256": "71656b67be27080a002ce6d0243d7246effa9c32595a0ed353495d469dca10de",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_03.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_03.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 87677,
+   "sha256": "3e2e205cda0b239391dd16ebf243025b520cab1c72d55dcfae425fd7d9387870",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_04.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_04.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 79250,
+   "sha256": "d7f85e2056c701bba8bd431b7bc51e715ec41f4b42684d55b40023a5212af38c",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_05.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_05.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 69721,
+   "sha256": "5ab542423fa5b4fead26f5144e428f74be534883146d04836684832f5bdd6de6",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/environments/brief_city_street_night_rain_graded_06.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "~/Documents/2d-animation/projects/brief_the_umbrella/build/cek/graded_06.png",
+   "note": "brief preview still (graded), build P4-b398d0ee63",
+   "jpeg_quality": 85,
+   "bytes": 67308,
+   "sha256": "dd3e5ac8baaae973bdb1b109d397cdc30ae19e3db0d06d54f6f1202dda118044",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/rim_light_diagnosis_base.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/rimdiag/base.png",
+   "note": "A/B diagnostic still, shot 2 f188, build P4-cb78050260 (scratch render during diagnosis)",
+   "jpeg_quality": 85,
+   "bytes": 70839,
+   "sha256": "f86fac9d848ed19f452baadf9d99da898a185e6c8c2dacbe9737a3ff924b27ca",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/rim_light_diagnosis_norim.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/rimdiag/norim.png",
+   "note": "A/B diagnostic still, shot 2 f188, build P4-cb78050260 (scratch render during diagnosis)",
+   "jpeg_quality": 85,
+   "bytes": 70490,
+   "sha256": "635bd12e3890e8dc7425f146954775189334ce9966703cf8e949df3b5d19ad02",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/rim_light_diagnosis_noshadow.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/rimdiag/noshadow.png",
+   "note": "A/B diagnostic still, shot 2 f188, build P4-cb78050260 (scratch render during diagnosis)",
+   "jpeg_quality": 85,
+   "bytes": 60823,
+   "sha256": "426fa85d7a561693b4d510dc63e25344d073b51540ae3765a512da45705160d0",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/rim_light_diagnosis_hisamp.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/rimdiag/hisamp.png",
+   "note": "A/B diagnostic still, shot 2 f188, build P4-cb78050260 (scratch render during diagnosis)",
+   "jpeg_quality": 85,
+   "bytes": 60948,
+   "sha256": "f36fdf0af4ad1f418990aad96f52e1de3c16a35aebf316214dece91129ba6b9c",
+   "size": [
+    540,
+    960
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/rim_light_diagnosis_compare.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/rimdiag/compare.png",
+   "note": "A/B diagnostic still, shot 2 f188, build P4-cb78050260 (scratch render during diagnosis)",
+   "jpeg_quality": 85,
+   "bytes": 71700,
+   "sha256": "32c3b9ef9249e2fec9ef00f5bc1313cdef2040452cd297d29f7837577480d2bb",
+   "size": [
+    1542,
+    318
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/arms_raw.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/arms_raw.png",
+   "note": "raw arm sprite layers (no blotches in the source art)",
+   "jpeg_quality": 85,
+   "bytes": 35297,
+   "sha256": "b273560cbb7e97e178d5db5fb62d3e2501b7e31db5fa6064777477ad1e34415e",
+   "size": [
+    835,
+    597
+   ]
+  },
+  {
+   "file": "08_VISUAL_EVIDENCE/repairs/after.jpg",
+   "kind": "existing_artifact_copy",
+   "source": "<scratchpad>/after.png",
+   "note": "after rim fix (left) + Maya bob after fix (right)",
+   "jpeg_quality": 85,
+   "bytes": 40153,
+   "sha256": "f43090cabdcad9c507c2e3e4004048750f70a44cf726bd2dc5de22c55bb86ce2",
+   "size": [
+    766,
+    288
+   ]
+  }
+ ]
+}

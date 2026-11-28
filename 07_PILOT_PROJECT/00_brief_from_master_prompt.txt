@@ -1,0 +1,31 @@
+
+Use existing geometry and procedural kits where appropriate.
+
+### Priority D — Production proof
+
+Produce one small original English-language pilot episode using the new production workflow.
+
+Prefer a simple 20–30 second story with clear visual storytelling.
+
+Use a modern international environment and the existing hybrid cartoon style.
+
+Choose supported actions.
+
+Do not deliberately create an excessively difficult technical stress-test story.
+
+Generate a low-cost preview.
+
+Fix only significant production problems within the authorized budget.
+
+If final rendering is within the configured budget and permitted, produce the final MP4.
+
+Otherwise, provide a complete validated production plan and preview, and document the rendering blocker.
+
+Also compile a second, different creative brief to demonstrate that the workflow is not hardcoded to the first episode.
+
+The second episode does not require a full render.
+
+### Priority E — Future expansion
+
+Document deferred:
+

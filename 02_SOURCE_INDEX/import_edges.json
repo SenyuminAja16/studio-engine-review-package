@@ -1,0 +1,302 @@
+[
+ {
+  "from": "engine.audio",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "engine.chars",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "engine.chars",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "engine.chars",
+  "to": "engine.palette",
+  "imports": 1
+ },
+ {
+  "from": "engine.colab",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "engine.manifest",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "engine.manifest",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "engine.plan",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "engine.plan",
+  "to": "engine.chars",
+  "imports": 2
+ },
+ {
+  "from": "engine.plan",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "engine.plan",
+  "to": "engine.locations",
+  "imports": 1
+ },
+ {
+  "from": "engine.plan",
+  "to": "engine.rig2d",
+  "imports": 1
+ },
+ {
+  "from": "engine.rig2d",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "engine.rig2d",
+  "to": "engine.chars",
+  "imports": 1
+ },
+ {
+  "from": "engine.tts",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "make",
+  "to": "engine",
+  "imports": 6
+ },
+ {
+  "from": "make",
+  "to": "engine.colab",
+  "imports": 2
+ },
+ {
+  "from": "make",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "scripts.dev",
+  "to": "engine",
+  "imports": 9
+ },
+ {
+  "from": "scripts.dev",
+  "to": "engine.colab",
+  "imports": 2
+ },
+ {
+  "from": "scripts.dev",
+  "to": "engine.common",
+  "imports": 4
+ },
+ {
+  "from": "scripts.dev",
+  "to": "engine.tts",
+  "imports": 1
+ },
+ {
+  "from": "scripts.dev",
+  "to": "make",
+  "imports": 2
+ },
+ {
+  "from": "studio.__main__",
+  "to": "studio.cli",
+  "imports": 1
+ },
+ {
+  "from": "studio.backends",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "studio.backends",
+  "to": "engine.colab",
+  "imports": 1
+ },
+ {
+  "from": "studio.backends",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "studio.backends",
+  "to": "make",
+  "imports": 1
+ },
+ {
+  "from": "studio.cli",
+  "to": "engine.colab",
+  "imports": 1
+ },
+ {
+  "from": "studio.cli",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "studio.cli",
+  "to": "make",
+  "imports": 1
+ },
+ {
+  "from": "studio.cli",
+  "to": "studio.core",
+  "imports": 2
+ },
+ {
+  "from": "studio.cli",
+  "to": "studio.registry",
+  "imports": 3
+ },
+ {
+  "from": "studio.core",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "studio.core",
+  "to": "engine.common",
+  "imports": 6
+ },
+ {
+  "from": "studio.core",
+  "to": "studio.registry",
+  "imports": 3
+ },
+ {
+  "from": "studio.gendocs",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "studio.gendocs",
+  "to": "studio.core",
+  "imports": 1
+ },
+ {
+  "from": "studio.gendocs",
+  "to": "studio.registry",
+  "imports": 1
+ },
+ {
+  "from": "studio.registry",
+  "to": "engine.common",
+  "imports": 4
+ },
+ {
+  "from": "studio.registry",
+  "to": "studio",
+  "imports": 1
+ },
+ {
+  "from": "studio.registry",
+  "to": "studio.core",
+  "imports": 1
+ },
+ {
+  "from": "studio.tools",
+  "to": "engine",
+  "imports": 10
+ },
+ {
+  "from": "studio.tools",
+  "to": "engine.common",
+  "imports": 9
+ },
+ {
+  "from": "studio.tools",
+  "to": "make",
+  "imports": 4
+ },
+ {
+  "from": "studio.tools",
+  "to": "studio.backends",
+  "imports": 3
+ },
+ {
+  "from": "studio.tools",
+  "to": "studio.core",
+  "imports": 32
+ },
+ {
+  "from": "studio.tools",
+  "to": "studio.registry",
+  "imports": 25
+ },
+ {
+  "from": "tests.run_regression",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "tests.run_regression",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "tests.test_dialogue",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "tests.test_dialogue",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "tests.test_phase4",
+  "to": "engine",
+  "imports": 4
+ },
+ {
+  "from": "tests.test_phase41",
+  "to": "engine",
+  "imports": 6
+ },
+ {
+  "from": "tests.test_phase42",
+  "to": "engine",
+  "imports": 17
+ },
+ {
+  "from": "tests.test_phase42_b",
+  "to": "engine",
+  "imports": 1
+ },
+ {
+  "from": "tests.test_studio",
+  "to": "engine",
+  "imports": 4
+ },
+ {
+  "from": "tests.test_studio",
+  "to": "engine.common",
+  "imports": 1
+ },
+ {
+  "from": "tests.test_studio",
+  "to": "studio.core",
+  "imports": 3
+ },
+ {
+  "from": "tests.test_studio",
+  "to": "studio.registry",
+  "imports": 1
+ }
+]

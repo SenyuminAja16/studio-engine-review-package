@@ -1,0 +1,59 @@
+{
+ "tool_id": "project.status",
+ "status": "OK",
+ "qc_status": "NOT_APPLICABLE",
+ "project_id": "pilot_spare_cup",
+ "shot_ids": [],
+ "build_id": "P4-ac73423d85",
+ "summary": "pilot_spare_cup: next missing = scene (inputs changed since the last scene build: rebuild before rendering/delivery)",
+ "metrics": {},
+ "findings": [],
+ "artifacts": [],
+ "warnings": [],
+ "errors": [],
+ "suggested_repairs": [],
+ "resource_usage": {},
+ "data": {
+  "artifacts": {
+   "production.yaml": true,
+   "story.yaml": true,
+   "timeline": true,
+   "characters": true,
+   "plan": true,
+   "scene": true,
+   "contact_sheet": true,
+   "build_id": "P4-ac73423d85",
+   "frames_rendered": 642,
+   "frames_total": 642,
+   "audio_mix": true,
+   "final_video": true,
+   "scene_current": false
+  },
+  "budget": {
+   "gpu_local_minutes": {
+    "used": 2.62,
+    "limit": 30
+   },
+   "gpu_remote_minutes": {
+    "used": 27.12,
+    "limit": 60
+   },
+   "cpu_heavy_minutes": {
+    "used": 5.31,
+    "limit": null
+   },
+   "full_renders": {
+    "used": 1,
+    "limit": 1
+   },
+   "repair_attempts": {
+    "action0:collision:held_prop_world": 1,
+    "shot_005:continuity:180_line": 1,
+    "shot_006:contact_sheet": 1,
+    "shot_007:contact_sheet": 1,
+    "sam:collision:held_prop_world": 1
+   }
+  },
+  "next": "scene (inputs changed since the last scene build: rebuild before rendering/delivery)"
+ }
+}

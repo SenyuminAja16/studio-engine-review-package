@@ -1,0 +1,34 @@
+[
+ {
+  "scope": "arms",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "sleeve blotches gone after engine fix (rim only where an inked silhouette edge lies between fill and transparency); thin rim line remains on the outer arm edge as intended. Diagnosed with A/B stills: base / no-rim / no-shadow / 128spp -> only no-rim removed them",
+  "shot_ids": [
+   "shot_002",
+   "shot_004",
+   "shot_006",
+   "shot_007"
+  ],
+  "evidence": "projects/pilot_spare_cup/build/cek/graded_02.png",
+  "at": "2026-11-28T10:16:49"
+ },
+ {
+  "scope": "contact_sheet",
+  "status": "PASS",
+  "severity": "INFO",
+  "note": "all 8 shots read; faces in frame; screen direction 4->5 consistent; window sun restored",
+  "shot_ids": [
+   "shot_001",
+   "shot_002",
+   "shot_003",
+   "shot_004",
+   "shot_005",
+   "shot_006",
+   "shot_007",
+   "shot_008"
+  ],
+  "evidence": "projects/pilot_spare_cup/output/pilot_spare_cup_cek.png",
+  "at": "2026-11-28T10:16:50"
+ }
+]

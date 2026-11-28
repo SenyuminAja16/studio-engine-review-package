@@ -1,0 +1,63 @@
+{
+ "cerita": "pilot_spare_cup",
+ "build_id": "P4-ac73423d85",
+ "ringkas": {
+  "WARN": 1,
+  "PASS": 2,
+  "NOT_APPLICABLE": 1
+ },
+ "cek": {
+  "komposisi_pita": {
+   "status": "WARN",
+   "kunci_diuji": 12,
+   "di_luar_pita": [
+    {
+     "shot": 1,
+     "frame": 151,
+     "metrik": "tinggi",
+     "nilai": 0.179,
+     "pita": [
+      0.34,
+      0.6
+     ],
+     "status": "WARN",
+     "alasan": "dibatasi_lebar_kelompok (lebar 1.67 NDC, termasuk tokoh lain di bingkai)"
+    },
+    {
+     "shot": 8,
+     "frame": 607,
+     "metrik": "tinggi",
+     "nilai": 0.258,
+     "pita": [
+      0.3,
+      0.6
+     ],
+     "status": "WARN",
+     "alasan": "dibatasi_lebar_kelompok (lebar 2.29 NDC, termasuk tokoh lain di bingkai)"
+    }
+   ]
+  },
+  "wajah_subjek": {
+   "status": "PASS",
+   "shot_diuji": 3,
+   "masalah": []
+  },
+  "aksi_dalam_shot": {
+   "status": "PASS",
+   "aksi": [
+    {
+     "frame": 390,
+     "benda": "kopi_sam_0",
+     "shot": 4,
+     "kamera": "ots",
+     "status": "PASS"
+    }
+   ],
+   "catatan": "heuristik berbasis daftar shot; bukti visual = still/klip"
+  },
+  "suapan_dalam_shot": {
+   "status": "NOT_APPLICABLE",
+   "alasan": "tidak ada shot pemakan yang tumpang tindih dgn makan/minum"
+  }
+ }
+}

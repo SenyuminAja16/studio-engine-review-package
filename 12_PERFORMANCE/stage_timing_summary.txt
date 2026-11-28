@@ -1,0 +1,28 @@
+== pilot_spare_cup: 12 pipeline runs
+  render     runs= 1 total=  27.1 min  max= 1627.1 s  mean=1627.1 s
+  qc         runs= 2 total=   8.3 min  max=  252.2 s  mean= 250.3 s
+  scene      runs= 9 total=   5.9 min  max=   46.7 s  mean=  39.1 s
+  characters runs= 5 total=   3.6 min  max=   88.3 s  mean=  43.2 s
+  contact    runs= 6 total=   2.0 min  max=   23.8 s  mean=  20.1 s
+  video      runs= 2 total=   2.0 min  max=   61.8 s  mean=  59.5 s
+  voice      runs= 5 total=   0.2 min  max=    8.6 s  mean=   2.1 s
+  audio      runs= 6 total=   0.0 min  max=    0.5 s  mean=   0.5 s
+  validate   runs= 7 total=   0.0 min  max=    0.2 s  mean=   0.2 s
+  plan       runs=10 total=   0.0 min  max=    0.2 s  mean=   0.1 s
+  subtitles  runs= 6 total=   0.0 min  max=    0.0 s  mean=   0.0 s
+== brief_the_umbrella: 5 pipeline runs
+  scene      runs= 3 total=   6.1 min  max=  127.0 s  mean= 122.7 s
+  characters runs= 5 total=   2.7 min  max=   83.7 s  mean=  32.4 s
+  contact    runs= 3 total=   1.2 min  max=   25.7 s  mean=  24.6 s
+  voice      runs= 5 total=   0.1 min  max=    7.7 s  mean=   1.8 s
+  audio      runs= 3 total=   0.0 min  max=    0.5 s  mean=   0.5 s
+  validate   runs= 9 total=   0.0 min  max=    0.2 s  mean=   0.1 s
+  plan       runs= 5 total=   0.0 min  max=    0.1 s  mean=   0.0 s
+  subtitles  runs= 3 total=   0.0 min  max=    0.0 s  mean=   0.0 s
+== storage (du)
+   1.6G	projects/pilot_spare_cup
+   1.4G	projects/pilot_spare_cup/build/frames_penuh
+   46M	projects/pilot_spare_cup/build/scene.blend
+   114M	projects/pilot_spare_cup/output
+   125M	projects/brief_the_umbrella
+   8.0K	cache

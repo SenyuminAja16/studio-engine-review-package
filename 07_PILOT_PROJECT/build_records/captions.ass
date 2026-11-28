@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,2,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:00.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Every{\c&HFFFFFF&} morning
+Dialogue: 0,0:00:00.55,0:00:01.25,Cap,,0,0,0,,Every {\c&H0000D4FF&}morning{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.25,0:00:01.51,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Sam{\c&HFFFFFF&} made two
+Dialogue: 0,0:00:01.51,0:00:01.77,Cap,,0,0,0,,Sam {\c&H0000D4FF&}made{\c&HFFFFFF&} two
+Dialogue: 0,0:00:01.77,0:00:01.98,Cap,,0,0,0,,Sam made {\c&H0000D4FF&}two{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.98,0:00:02.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}cups{\c&HFFFFFF&} of coffee.
+Dialogue: 0,0:00:02.26,0:00:02.35,Cap,,0,0,0,,cups {\c&H0000D4FF&}of{\c&HFFFFFF&} coffee.
+Dialogue: 0,0:00:02.35,0:00:03.09,Cap,,0,0,0,,cups of {\c&H0000D4FF&}coffee.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.80,0:00:04.02,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}One{\c&HFFFFFF&} to drink
+Dialogue: 0,0:00:04.02,0:00:04.07,Cap,,0,0,0,,One {\c&H0000D4FF&}to{\c&HFFFFFF&} drink
+Dialogue: 0,0:00:04.07,0:00:04.76,Cap,,0,0,0,,One to {\c&H0000D4FF&}drink{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.76,0:00:04.89,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}and{\c&HFFFFFF&} one spare.
+Dialogue: 0,0:00:04.89,0:00:05.05,Cap,,0,0,0,,and {\c&H0000D4FF&}one{\c&HFFFFFF&} spare.
+Dialogue: 0,0:00:05.05,0:00:05.84,Cap,,0,0,0,,and one {\c&H0000D4FF&}spare.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.84,0:00:06.12,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Just{\c&HFFFFFF&} in case.
+Dialogue: 0,0:00:06.12,0:00:06.24,Cap,,0,0,0,,Just {\c&H0000D4FF&}in{\c&HFFFFFF&} case.
+Dialogue: 0,0:00:06.24,0:00:06.99,Cap,,0,0,0,,Just in {\c&H0000D4FF&}case.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.71,0:00:08.05,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}First{\c&HFFFFFF&} day at
+Dialogue: 0,0:00:08.05,0:00:08.18,Cap,,0,0,0,,First {\c&H0000D4FF&}day{\c&HFFFFFF&} at
+Dialogue: 0,0:00:08.18,0:00:08.27,Cap,,0,0,0,,First day {\c&H0000D4FF&}at{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.27,0:00:08.34,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}the{\c&HFFFFFF&} new job
+Dialogue: 0,0:00:08.34,0:00:08.48,Cap,,0,0,0,,the {\c&H0000D4FF&}new{\c&HFFFFFF&} job
+Dialogue: 0,0:00:08.48,0:00:09.00,Cap,,0,0,0,,the new {\c&H0000D4FF&}job{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.00,0:00:09.10,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}and{\c&HFFFFFF&} I can't
+Dialogue: 0,0:00:09.10,0:00:09.17,Cap,,0,0,0,,and {\c&H0000D4FF&}I{\c&HFFFFFF&} can't
+Dialogue: 0,0:00:09.17,0:00:09.42,Cap,,0,0,0,,and I {\c&H0000D4FF&}can't{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.42,0:00:09.64,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}find{\c&HFFFFFF&} my keys!
+Dialogue: 0,0:00:09.64,0:00:09.76,Cap,,0,0,0,,find {\c&H0000D4FF&}my{\c&HFFFFFF&} keys!
+Dialogue: 0,0:00:09.76,0:00:10.50,Cap,,0,0,0,,find my {\c&H0000D4FF&}keys!{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.21,0:00:11.48,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Keys{\c&HFFFFFF&} are by
+Dialogue: 0,0:00:11.48,0:00:11.57,Cap,,0,0,0,,Keys {\c&H0000D4FF&}are{\c&HFFFFFF&} by
+Dialogue: 0,0:00:11.57,0:00:11.72,Cap,,0,0,0,,Keys are {\c&H0000D4FF&}by{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.72,0:00:11.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}the{\c&HFFFFFF&} door.
+Dialogue: 0,0:00:11.83,0:00:12.50,Cap,,0,0,0,,the {\c&H0000D4FF&}door.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.50,0:00:12.98,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Coffee's{\c&HFFFFFF&} right here.
+Dialogue: 0,0:00:12.98,0:00:13.18,Cap,,0,0,0,,Coffee's {\c&H0000D4FF&}right{\c&HFFFFFF&} here.
+Dialogue: 0,0:00:13.18,0:00:13.73,Cap,,0,0,0,,Coffee's right {\c&H0000D4FF&}here.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.42,0:00:14.64,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}She{\c&HFFFFFF&} took the
+Dialogue: 0,0:00:14.64,0:00:14.82,Cap,,0,0,0,,She {\c&H0000D4FF&}took{\c&HFFFFFF&} the
+Dialogue: 0,0:00:14.82,0:00:14.89,Cap,,0,0,0,,She took {\c&H0000D4FF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.89,0:00:15.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}spare{\c&HFFFFFF&} cup
+Dialogue: 0,0:00:15.21,0:00:15.86,Cap,,0,0,0,,spare {\c&H0000D4FF&}cup{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.86,0:00:15.92,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}and{\c&HFFFFFF&} for a
+Dialogue: 0,0:00:15.92,0:00:16.09,Cap,,0,0,0,,and {\c&H0000D4FF&}for{\c&HFFFFFF&} a
+Dialogue: 0,0:00:16.09,0:00:16.14,Cap,,0,0,0,,and for {\c&H0000D4FF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.14,0:00:16.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}moment{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.83,0:00:16.92,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}the{\c&HFFFFFF&} nerves went
+Dialogue: 0,0:00:16.92,0:00:17.24,Cap,,0,0,0,,the {\c&H0000D4FF&}nerves{\c&HFFFFFF&} went
+Dialogue: 0,0:00:17.24,0:00:17.39,Cap,,0,0,0,,the nerves {\c&H0000D4FF&}went{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.39,0:00:18.09,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}quiet.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.81,0:00:19.04,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Thank{\c&HFFFFFF&} you.
+Dialogue: 0,0:00:19.04,0:00:19.66,Cap,,0,0,0,,Thank {\c&H0000D4FF&}you.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.66,0:00:19.98,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H0000D4FF&}Same{\c&HFFFFFF&} time tomorrow?
+Dialogue: 0,0:00:19.98,0:00:20.21,Cap,,0,0,0,,Same {\c&H0000D4FF&}time{\c&HFFFFFF&} tomorrow?
+Dialogue: 0,0:00:20.21,0:00:20.91,Cap,,0,0,0,,Same time {\c&H0000D4FF&}tomorrow?{\c&HFFFFFF&}

@@ -1,0 +1,5209 @@
+{
+ "rentang": [
+  1,
+  642
+ ],
+ "build_id": "P4-ac73423d85",
+ "status": "PASS",
+ "cek": {
+  "frame_lengkap": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "metadata_potongan": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "checksum_keluaran": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "build_id_sama": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "checksum_adegan_sama": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "source_hash_sama": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "setelan_render_seragam": {
+   "status": "PASS",
+   "varian": [
+    "{\"alpha_tokoh\": \"scene\", \"engine\": \"EEVEE\", \"glare\": \"scene\", \"resolution\": [1080, 1920], \"samples\": 32}"
+   ]
+  },
+  "config_hash_sama": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  },
+  "identitas_potongan_lengkap": {
+   "status": "PASS",
+   "jumlah": 0,
+   "contoh": []
+  }
+ },
+ "chunks": [
+  "0001-0642_20261128105554_reuse_89771.json"
+ ],
+ "potongan_tumpang_tindih": {
+  "1": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "2": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "3": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "4": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "5": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "6": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "7": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "8": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "9": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "10": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "11": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "12": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "13": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "14": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "15": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "16": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "17": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "18": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "19": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "20": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "21": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "22": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "23": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "24": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "25": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "26": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "27": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "28": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "29": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "30": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "31": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "32": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "33": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "34": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "35": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "36": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "37": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "38": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "39": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "40": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "41": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "42": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "43": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "44": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "45": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "46": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "47": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "48": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "49": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "50": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "51": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "52": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "53": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "54": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "55": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "56": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "57": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "58": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "59": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "60": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "61": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "62": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "63": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "64": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "65": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "66": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "67": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "68": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "69": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "70": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "71": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "72": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "73": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "74": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "75": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "76": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "77": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "78": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "79": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "80": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "81": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "82": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "83": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "84": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "85": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "86": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "87": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "88": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "89": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "90": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "91": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "92": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "93": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "94": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "95": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "96": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "97": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "98": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "99": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "100": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "101": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "102": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "103": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "104": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "105": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "106": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "107": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "108": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "109": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "110": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "111": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "112": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "113": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "114": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "115": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "116": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "117": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "118": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "119": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "120": {
+   "kandidat": [
+    "0001-0120_20261128103418_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "121": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "122": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "123": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "124": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "125": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "126": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "127": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "128": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "129": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "130": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "131": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "132": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "133": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "134": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "135": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "136": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "137": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "138": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "139": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "140": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "141": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "142": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "143": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "144": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "145": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "146": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "147": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "148": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "149": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "150": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "151": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "152": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "153": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "154": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "155": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "156": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "157": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "158": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "159": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "160": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "161": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "162": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "163": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "164": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "165": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "166": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "167": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "168": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "169": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "170": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "171": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "172": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "173": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "174": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "175": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "176": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "177": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "178": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "179": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "180": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "181": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "182": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "183": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "184": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "185": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "186": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "187": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "188": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "189": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "190": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "191": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "192": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "193": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "194": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "195": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "196": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "197": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "198": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "199": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "200": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "201": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "202": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "203": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "204": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "205": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "206": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "207": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "208": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "209": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "210": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "211": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "212": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "213": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "214": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "215": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "216": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "217": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "218": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "219": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "220": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "221": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "222": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "223": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "224": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "225": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "226": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "227": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "228": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "229": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "230": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "231": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "232": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "233": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "234": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "235": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "236": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "237": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "238": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "239": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "240": {
+   "kandidat": [
+    "0121-0240_20261128103726_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "241": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "242": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "243": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "244": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "245": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "246": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "247": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "248": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "249": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "250": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "251": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "252": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "253": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "254": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "255": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "256": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "257": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "258": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "259": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "260": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "261": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "262": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "263": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "264": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "265": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "266": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "267": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "268": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "269": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "270": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "271": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "272": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "273": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "274": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "275": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "276": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "277": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "278": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "279": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "280": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "281": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "282": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "283": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "284": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "285": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "286": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "287": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "288": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "289": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "290": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "291": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "292": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "293": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "294": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "295": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "296": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "297": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "298": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "299": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "300": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "301": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "302": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "303": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "304": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "305": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "306": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "307": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "308": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "309": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "310": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "311": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "312": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "313": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "314": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "315": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "316": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "317": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "318": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "319": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "320": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "321": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "322": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "323": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "324": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "325": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "326": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "327": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "328": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "329": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "330": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "331": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "332": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "333": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "334": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "335": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "336": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "337": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "338": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "339": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "340": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "341": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "342": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "343": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "344": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "345": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "346": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "347": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "348": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "349": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "350": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "351": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "352": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "353": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "354": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "355": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "356": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "357": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "358": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "359": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "360": {
+   "kandidat": [
+    "0241-0360_20261128104036_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "361": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "362": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "363": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "364": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "365": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "366": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "367": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "368": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "369": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "370": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "371": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "372": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "373": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "374": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "375": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "376": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "377": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "378": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "379": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "380": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "381": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "382": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "383": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "384": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "385": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "386": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "387": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "388": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "389": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "390": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "391": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "392": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "393": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "394": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "395": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "396": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "397": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "398": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "399": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "400": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "401": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "402": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "403": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "404": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "405": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "406": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "407": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "408": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "409": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "410": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "411": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "412": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "413": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "414": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "415": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "416": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "417": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "418": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "419": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "420": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "421": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "422": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "423": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "424": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "425": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "426": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "427": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "428": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "429": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "430": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "431": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "432": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "433": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "434": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "435": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "436": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "437": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "438": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "439": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "440": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "441": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "442": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "443": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "444": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "445": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "446": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "447": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "448": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "449": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "450": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "451": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "452": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "453": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "454": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "455": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "456": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "457": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "458": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "459": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "460": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "461": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "462": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "463": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "464": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "465": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "466": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "467": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "468": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "469": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "470": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "471": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "472": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "473": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "474": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "475": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "476": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "477": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "478": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "479": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "480": {
+   "kandidat": [
+    "0361-0480_20261128104408_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "481": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "482": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "483": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "484": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "485": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "486": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "487": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "488": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "489": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "490": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "491": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "492": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "493": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "494": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "495": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "496": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "497": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "498": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "499": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "500": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "501": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "502": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "503": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "504": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "505": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "506": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "507": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "508": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "509": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "510": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "511": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "512": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "513": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "514": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "515": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "516": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "517": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "518": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "519": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "520": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "521": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "522": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "523": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "524": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "525": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "526": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "527": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "528": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "529": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "530": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "531": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "532": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "533": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "534": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "535": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "536": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "537": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "538": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "539": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "540": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "541": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "542": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "543": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "544": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "545": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "546": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "547": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "548": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "549": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "550": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "551": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "552": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "553": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "554": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "555": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "556": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "557": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "558": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "559": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "560": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "561": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "562": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "563": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "564": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "565": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "566": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "567": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "568": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "569": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "570": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "571": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "572": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "573": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "574": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "575": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "576": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "577": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "578": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "579": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "580": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "581": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "582": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "583": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "584": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "585": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "586": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "587": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "588": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "589": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "590": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "591": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "592": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "593": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "594": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "595": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "596": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "597": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "598": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "599": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "600": {
+   "kandidat": [
+    "0481-0600_20261128104743_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "601": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "602": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "603": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "604": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "605": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "606": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "607": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "608": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "609": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "610": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "611": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "612": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "613": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "614": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "615": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "616": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "617": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "618": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "619": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "620": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "621": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "622": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "623": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "624": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "625": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "626": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "627": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "628": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "629": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "630": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "631": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "632": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "633": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "634": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "635": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "636": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "637": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "638": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "639": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "640": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "641": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  },
+  "642": {
+   "kandidat": [
+    "0601-0642_20261128104911_colab_77116.json",
+    "0001-0642_20261128105554_reuse_89771.json"
+   ],
+   "dipilih": "0001-0642_20261128105554_reuse_89771.json",
+   "alasan": "checksum cocok"
+  }
+ },
+ "pemulihan_manual": [
+  {
+   "chunk": "0001-0642_20261128105554_reuse_89771.json",
+   "peristiwa": "reuse_fingerprint",
+   "catatan": "frame identical by scene fingerprint (studio/backends/bl_fingerprint.py); not re-rendered",
+   "frames": [
+    1,
+    642
+   ]
+  }
+ ],
+ "catatan": "PASS hanya bila SEMUA cek PASS; pemulihan manual tidak menggagalkan bila checksum & identitas cocok, tetapi selalu dilaporkan."
+}

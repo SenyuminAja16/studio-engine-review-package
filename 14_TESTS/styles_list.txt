@@ -1,0 +1,2 @@
+[OK/NOT_APPLICABLE] style.list
+  hybrid_cartoon (active), stickman (reserved)

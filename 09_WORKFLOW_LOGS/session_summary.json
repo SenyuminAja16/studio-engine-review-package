@@ -1,0 +1,22 @@
+{
+ "transcript": "Claude Code session 389c857e (single session incl. two context compactions)",
+ "first_event_utc": "2026-11-28T01:37:37.479Z",
+ "last_event_utc": "2026-11-28T05:07:13.848Z",
+ "agent_tool_calls_by_type": {
+  "Bash": 770,
+  "Write": 80,
+  "Read": 44,
+  "Edit": 10,
+  "ToolSearch": 2,
+  "Monitor": 3,
+  "TaskStop": 2
+ },
+ "token_usage_sum": {
+  "input_tokens": 1092,
+  "cache_creation_input_tokens": 1417235,
+  "cache_read_input_tokens": 114745302,
+  "output_tokens": 555437
+ },
+ "studio_cli_bash_calls": 66,
+ "note": "token usage = sum of per-response usage fields, de-duplicated by message id; includes the review-package work (split by phase in 12_PERFORMANCE/agent_token_usage_by_phase.txt)"
+}
